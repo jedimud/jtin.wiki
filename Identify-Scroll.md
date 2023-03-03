@@ -2,7 +2,7 @@ Capture output from `scroll of identify` to long-running log file. Items are add
 
 <br/> 
 
-## Usage
+# Usage
 
 `jt data-logs identify <state>`
 
@@ -28,7 +28,7 @@ It can hold approximately 50 units of liquid.
 
 <br/> 
 
-## Update Data
+# Update Data
 
 | Description | Script | Output |
 | ----------- | ------ | ------ |
