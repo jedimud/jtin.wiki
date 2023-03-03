@@ -3,7 +3,7 @@
 - Data Logs
   - [Identify Scroll](Identify-Scroll)
   - [Item Brief](Item-Brief)
-  - [Log Log](Log-Log)
+  - [Loot Log](Loot-Log)
   - [Kill Log](Kill-Log)
 - Auto-Tank
   - [Auto Buff](Auto-Buff)
