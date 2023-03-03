@@ -6,6 +6,6 @@
   - Log Log
   - Kill Log
 - Auto-Tank
-  - Auto-Disarm
+  - [Auto-Buff](Auto-Buff)
 
 
