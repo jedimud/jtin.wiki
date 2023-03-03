@@ -10,4 +10,4 @@ Perform disarm when:
 
 **`state`**
 * `enabled`: perform auto-disarm
-* `disbaled`: or don't
+* `disabled`: or don't
