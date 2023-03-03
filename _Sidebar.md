@@ -7,5 +7,6 @@
   - [Kill Log](Kill-Log)
 - Auto-Tank
   - [Auto Buff](Auto-Buff)
+  - [Auto Pummel](Auto-Pummel)
 
 
