@@ -63,8 +63,8 @@ Small unicode maps loaded into the right panel using `#split`.
 
 Total: **135** maps, **6297** Rooms, **13600+** paths
 
-| Zone | Map | Status | temp |
-| ---- | --- | ------ | --- |
+| Zone | Map | Status |
+| ---- | --- | ------ | 
 | Abandoned Cathedral | - | :x: Not Found |
 | Abandoned Ship and Deep Forest | abandoned-ship | :white_check_mark: Complete |
 | Abyss | abyss | :white_check_mark: Complete |
