@@ -4,7 +4,7 @@ Comma-delimited log of items looted from corpses.
 
 <br/>
 
-### Usage
+# Usage
 
 `jt data-logs loot <state>`
 
@@ -14,14 +14,14 @@ Comma-delimited log of items looted from corpses.
 
 <br/>
 
-### Log Format
+# Log Format
 
 `{npc},{item},{map}`
 > Note: If corpse is empty, then `{item}` is logged empty
 
 > Note: if `jt map` is not enabled, then `{map}` will be logged as `unknown`
 
-### Sample Output
+# Sample Output
 
 `logs/loot.log`
 
