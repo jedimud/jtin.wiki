@@ -1,6 +1,6 @@
 Small unicode maps loaded into the right panel using `#split`. 
 
-![](docs/midgaard.png)
+![](https://github.com/jedimud/jtin/blob/main/docs/midgaard.png)
 
 <br/> 
 
