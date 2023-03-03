@@ -8,5 +8,6 @@
 - Auto-Tank
   - [Auto Buff](Auto-Buff)
   - [Auto Pummel](Auto-Pummel)
+  - [Auto Disarm](Auto-Disarm)
 
 
