@@ -1,5 +1,5 @@
 - [Getting Started](Getting-Started)
-- [Unicode Maps](Unicode Maps)
+- [Unicode Maps](Unicode-Maps)
 - Data Logs
   - [Identify Scroll](Identify-Scroll)
   - [Item Brief](Item-Brief)
