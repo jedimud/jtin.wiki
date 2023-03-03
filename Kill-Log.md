@@ -4,7 +4,7 @@ Comma-delimited log of NPC deaths.
 
 <br/>
 
-### Usage
+# Usage
 
 `jt data-logs kill <state>`
 
@@ -14,7 +14,7 @@ Comma-delimited log of NPC deaths.
 
 <br/>
 
-### Log Format
+# Log Format
 
 `{npc},{map}`
 
@@ -22,7 +22,7 @@ Comma-delimited log of NPC deaths.
 
 <br/>
 
-### Sample Output
+# Sample Output
 
 `logs/kill.log`
 
@@ -38,4 +38,3 @@ Izumo No Okumi,midgaard-ninja-guild
 A citizen of Midgaard,midgaard
 Welmar's Ranger,midgaard
 ````
-<br/>
