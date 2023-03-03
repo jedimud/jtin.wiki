@@ -4,7 +4,7 @@ Small unicode maps loaded into the right panel using `#split`.
 
 <br/> 
 
-## Usage
+# Usage
 
 `jt map <state>`
 
@@ -14,7 +14,7 @@ Small unicode maps loaded into the right panel using `#split`.
 
 <br/> 
 
-## Legend
+# Legend
 
 | Symbol              | Description   |
 | ------------------- | ------------- |
@@ -32,7 +32,7 @@ Small unicode maps loaded into the right panel using `#split`.
 
 <br/> 
 
-## Aliases
+# Aliases
 
 | Alias                          | Description |
 | ------------------------------ | ----------- |
@@ -59,7 +59,7 @@ Small unicode maps loaded into the right panel using `#split`.
 
 <br/> 
 
-## Status
+# Status
 
 Total: **135** maps, **6297** Rooms, **13600+** paths
 
