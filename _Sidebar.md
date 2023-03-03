@@ -9,5 +9,8 @@
   - [Auto Buff](Auto-Buff)
   - [Auto Pummel](Auto-Pummel)
   - [Auto Disarm](Auto-Disarm)
+  - Auto-Grapple
+  - Auto-Rescue
+
 
 
