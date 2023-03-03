@@ -2,7 +2,7 @@ Capture output from `scroll of identify` to long-running log file. Items are add
 
 <br/> 
 
-### Usage
+## Usage
 
 `jt data-logs identify <state>`
 
@@ -28,7 +28,7 @@ It can hold approximately 50 units of liquid.
 
 <br/> 
 
-### Update Data
+## Update Data
 
 | Description | Script | Output |
 | ----------- | ------ | ------ |
@@ -36,5 +36,3 @@ It can hold approximately 50 units of liquid.
 | Convert items into distinct map of short descriptions. Used by `jt item-brief` to markup items inline. | `py/item_brief.py` | `data/item-briefs.json` |
 | Convert wearbable items into `csv` for importing into Excel. | `py/item_wearable_csv.py` | `data/item-wearables.csv` |
 | Convert items into `csv`, with emphasis on sac value only. Useful for importing into Excel. | `py/item_sac_csv.py` | `data/item-sac.csv` |
-
-<br/> 
