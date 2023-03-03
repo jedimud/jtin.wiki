@@ -5,4 +5,7 @@
   - Item Brief
   - Log Log
   - Kill Log
+- Auto-Tank
+  - Auto-Disarm
+
 
