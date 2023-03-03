@@ -4,7 +4,7 @@ In-line stats on items equipped, in inventory, or within a container.
 
 <br/>
 
-## Usage
+# Usage
 
 `jt item-brief <state>`
 
