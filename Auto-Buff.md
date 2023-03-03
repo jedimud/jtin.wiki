@@ -13,6 +13,8 @@ Notify when buff/debuff changes and prevent combat when tank buffs are missing.
 
 > Note: `group` is slower than `console` due to combat and spell lag. 
 
+<br/> 
+
 # Configure
 
 `jt auto-tank auto-buff set <buff> <state>`
