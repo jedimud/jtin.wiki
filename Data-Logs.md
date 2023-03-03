@@ -1,7 +1,8 @@
-
 ## Identify Scroll
 
 Capture output from `scroll of identify` to long-running log file. Items are additionally tested for wearable, holdable, wieldable attributes. The log can be parsed to both `json` and `csv`.
+
+<br/> 
 
 ### Usage
 
@@ -27,6 +28,8 @@ It can hold approximately 50 units of liquid.
 ````
 > Items are delimited by `-----`
 
+<br/> 
+
 ### Update Data
 
 | Description | Script | Output |
@@ -36,12 +39,15 @@ It can hold approximately 50 units of liquid.
 | Convert wearbable items into `csv` for importing into Excel. | `py/item_wearable_csv.py` | `data/item-wearables.csv` |
 | Convert items into `csv`, with emphasis on sac value only. Useful for importing into Excel. | `py/item_sac_csv.py` | `data/item-sac.csv` |
 
+<br/> 
 
 ## Kill Log
 
 Comma-delimited log of NPC deaths. 
 
 > Note: if multi-boxing, enable loot logging only on one `#session`, otherwise duplicate log entries will occur.
+
+<br/>
 
 ### Usage
 
@@ -51,11 +57,15 @@ Comma-delimited log of NPC deaths.
 * `enabled`: log NPC deaths
 * `disabled`: or don't
 
+<br/>
+
 ### Log Format
 
 `{npc},{map}`
 
 > Note: if `jt map` is not enabled, then `{map}` will be logged as `unknown`
+
+<br/>
 
 ### Sample Output
 
@@ -73,12 +83,15 @@ Izumo No Okumi,midgaard-ninja-guild
 A citizen of Midgaard,midgaard
 Welmar's Ranger,midgaard
 ````
+<br/>
 
 ## Loot Log
 
 Comma-delimited log of items looted from corpses.
 
 > Note: can be used by both `#session` while multi-boxing
+
+<br/>
 
 ### Usage
 
@@ -87,6 +100,8 @@ Comma-delimited log of items looted from corpses.
 **`state`**
 * `enabled`: log corpse loot
 * `disabled`: or don't
+
+<br/>
 
 ### Log Format
 
