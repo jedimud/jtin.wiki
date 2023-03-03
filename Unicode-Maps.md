@@ -2,6 +2,8 @@ Small unicode maps loaded into the right panel using `#split`.
 
 ![](docs/midgaard.png)
 
+<br/> 
+
 ## Usage
 
 `jt map <state>`
@@ -9,6 +11,8 @@ Small unicode maps loaded into the right panel using `#split`.
 **`state`**
 * `enabled`: Allow maps to be loaded
 * `disabled`: Close and unload mapping features
+
+<br/> 
 
 ## Legend
 
@@ -25,6 +29,8 @@ Small unicode maps loaded into the right panel using `#split`.
 | `[ ]+`              |  Exit up      |
 | `[ ]-`              |  Exit down    |
 | `↖ ↑ ↗ ← → ↙ ↓ ↘` | One-way path  |
+
+<br/> 
 
 ## Aliases
 
@@ -50,6 +56,8 @@ Small unicode maps loaded into the right panel using `#split`.
 | `room recall`                  | Change current room to recall symbol |
 | `room donation`                | Change current room to donation symbol |
 | `room aggro`                   | Change current room to aggro color |
+
+<br/> 
 
 ## Status
 
