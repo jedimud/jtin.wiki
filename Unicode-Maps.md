@@ -81,104 +81,96 @@ Map features can be called with `room` or `map` aliases.
 
 # Status
 
-Total: **111** maps, **6030** Rooms, **12858+** paths
+Total: **113** maps, **6078** Rooms, **12954** paths
 
 | Zone | Map | Status |
-| :--- | :-- | :----- | 
-| Abandoned Cathedral | `The Abandoned Cathedral` | :o: |
-| Abandoned Ship and Deep Forest | `The Abandoned Ship and the Deep Forest` | :white_check_mark: |
-| Abyss | `the Abyss` | :white_check_mark: |
-| Algodon's Pyramid of Doom | `Pyramid of DOOM!` | :link:|
-| Amber Forest of Arden | `the Amber Forest` | :link:|
-| Amusement Park | amusement-park | :white_check_mark: |
-| Andrus' Toy Land | `Andrus Toy Land` | :o: |
-| Anthill | `The Ant Hill` | :link:|
-| Arachnos | `Arachnos` | :o: |
-| Aralu | `Aralu` | :link:| 
-| Arcadia | `Arcadia` | :link:|
-| Arctic Empire | `the Arctic Empire`| :white_check_mark: |
-| Arctica | arctica | :o: |
-| Area Near Skara Brae | `the area near Skara Brae` | :white_check_mark: |
-| Balor's Domain | `The Balor` | :white_check_mark: |
-| Bardic Colleges | `The Bardic Colleges` | :link:|
-| Camelot | `Camelot` | :white_check_mark: |
-| Castle Mistamere | `Castle Mistamere` | :link:|
-| Cedar Estate Mansion | `Cedar Estate Mansion` | :o: |
-| Cheer's Bar | `Cheers` | :white_check_mark: |
-| Corsair Citadel | `The Corsair Citadel` | :link:|
-| Crystal Caves | `The Crystal Caves` | :o: |
-| Dark Haon-Dor | `dark Haon-Dor` | :white_check_mark: |
-| Darkspine Mountains | `The Darkspine Mountains` | :white_check_mark: |
-| Donner's Den | donners-den | :white_check_mark: |
-| Dragon City | dragon-city | :o: |
-| Dragon Sea | `the Dragon Sea` | :o: |
-| Drake Isle | drake-isle<br>drake-isle-fortress<br>drake-isle-interior |:white_check_mark:<br>:white_check_mark:<br>:o: |
-| Drow City | drow-city | :white_check_mark: | 
-| Dwarven Kingdom | `the Dwarven Kingdom` | :white_check_mark: |
-| Elven Village Ruins | old-elven-village | :link:|
-| Emerald Maze | `The Emerald Maze` | :link:|
-| Enfan City | enfan-city | :white_check_mark: |
-| Floodlands | floodlands | :white_check_mark: |
-| Forest of Haon-Dor | `Haon-Dor` | :white_check_mark: | 
-| Froboz's Factory | froboz-factory | :link:|
-| Galaxy | `the Galaxy` | :white_check_mark: |
-| Goblinsville Under the Mountain | goblinsville | :white_check_mark: |
-| Golden Pagoda | - | :x: |
-| Goth Camps | - | :x: |
-| Great Chessboard | `The Chess Board` | :white_check_mark: |
-| Great Eastern Desert | `the Great Eastern Desert` | :o: |
-| Great Pyramid | `The Great Pyramid` |  :link:|
-| Gyles Keep | gyles-keep | :white_check_mark: |
-| Hell | - | :x: |
-| Hellas | `Hellas` | :white_check_mark: |
-| High Tower of Sorcery | high-tower-of-sorcery | :link:|
-| Imperial Ravenna | `Imperial Ravenna` | :o: |
-| King Welmar's Castle | `King Welmars Castle` | :white_check_mark: |
-| Lich's Tower | lich-tower | :white_check_mark: |
-| Limbo | `Limbo` | :white_check_mark: |
-| Lost Isle of Shaedar | `Lost Isle of Shaedar` | :white_check_mark: |
-| Lower Moria | `Lower Moria` | :o: |
-| Mahn-Tor | `Mahn-Tor` | :link:|
-| Metro | metro | :link:|
-| Miden'Nir | `MidenNir` | :white_check_mark: |
-| Miden'Nir Extension | `MidenNir Extension` | :white_check_mark: |
-| Midgaard | `Midgaard`<br>`Midgaard Anti-Paladin Guild`<br>`Midgaard Bard Guild`<br>`Midgaard Cleric Guild`<br>`Midgaard Jedi Guild`<br>`Midgaard Mage Guild`<br>`Midgaard Ninja Guild`<br>`Midgaard Paladin Guild`<br>`Midgaard Sohei Guild`<br>`Midgaard Thief Guild`<br>`Midgaard Warrior Guild` | :white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br> |
-| Midgaard Sewers | midgaard-sewers | :white_check_mark: |
-| Midgaard Temple Complex | midgaard-temple | :white_check_mark: |
-| Midgaard Zoo | midgaard-zoo | :white_check_mark: |
-| Mines of Moria | `Moria` | :o: |
-| Monastery | monastery | :white_check_mark: |
-| New Thalos | `the grand city of New Thalos`<br>trails-around-new-thalos<br>trails-near-new-thalos<br>`New Thalos Jails`<br>`New Thalos Palace`<br>new-thalos-perrywinkle-drive<br>`New Thalos Thief Guild`<br>`New Thalos Cleric Guild`<br>`New Thalos Paladin Guild`<br>`New Thalos Anti-Paladin Guild`<br>`New Thalos Jedi Guild`<br>`New Thalos Sohei Guild`<br>`New Thalos Ninja Guild`<br>`New Thalos Bard Guild`<br>`New Thalos Mage Guild`<br>`New Thalos Warrior Guild` | :white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark: |
-| Nightmire | nightmire | :o: |
-| Northern Plains | northern-plains | :white_check_mark: |
-| Old Thalos | old-thalos | :white_check_mark: |
-| Parliament of Owls | owlery | :o: |
-| Player's Keeps | midgaard-home-of-bravoman<br>midgaard-soothesayers-shop<br>midgaard-dark-tower<br>midgaard-peaceful-grove<br>midgaard-tabard-inn | :white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br> |
-| Refuge and Asylum | `Refuge and Asylum` | :link:|
-| Rhyoden Kingdom | - | :x: |
-| River Island of Minos | `River Island Of Minos` | :link:|
-| Rome | `Rome` | :link:|
-| Sanctuary City | `the city of Sanctuary` | :o: |
-| Scipio Dreaming | - | :x: |
-| Sea of Dreams | - | :x: |
-| Sesame Street | `Sesame Street and Muppet Theatre` | :link:|
-| Shadow Rift | - | :x: |
-| Shadow Storm | - | :x: |
-| Shire Village | `Shire Village` | :white_check_mark: |
-| Sieged Castle | sieged-castle | :white_check_mark: |
-| Skara Brae | `Skara Brae`<br>skara-brae-antipaladin-guild<br>skara-brae-cleric-guild<br>skara-brae-ninja-guild<br>skara-brae-paladin-guild<br>skara-brae-thief-guild<br>skara-brae-mage-guild<br>skara-brae-sohe-guild<br>skara-brae-jedi-guild<br>skara-brae-warrior-guild | :white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark:<br>:white_check_mark: |
-| Southern Part of Midgaard | southern-midgaard | :white_check_mark: |
-| Star Wars | `Star Wars` | :o: |
-| Straight Path | straight-path | :white_check_mark: |
-| Three of Swords | three-of-swords | :o: |
-| Trails Around Midgaard | trails-around-midgaard | :white_check_mark: |
-| Trails Near Midgaard | trails-near-midgaard | :white_check_mark: |
-| Training Grounds | training-grounds | :white_check_mark: |
-| Troglodyte Caves | trog-caves-and-outpost | :o: |
-| Underworld | underworld | :white_check_mark: |
-| Valhalla | valhalla | :link:|
-| Wamphyri Aerie | wamphyri-aerie | :white_check_mark: |
-| Wandering Greza Ship | wandering-ship | :white_check_mark: |
-| Weeden | weeden | :white_check_mark: |
-| Weeden Undeground | weeden-underground | :white_check_mark: |
-| Werith's Wayhouse | wayhouse | :white_check_mark: |
+| :--- | :-- | :----- |
+| Abandoned Cathedral | `The Abandoned Cathedral.map` | :o: |
+| Abandoned Ship and the Deep Forest | `The Abandoned Ship and the Deep Forest.map` | :white_check_mark: |
+| Abyss | `the Abyss.map` | :o: |
+| Amber Forest | `the Amber Forest.map` | :o: |
+| Amusement Park | `Amusement Park.map` | :white_check_mark: |
+| Andrus Toy Land | `Andrus Toy Land.map` | :o: |
+| Ant Hill | `The Ant Hill.map` | :o: |
+| Arachnos | `Arachnos.map` | :o: |
+| Aralu | `Aralu.map` | :link: |
+| Arcadia | `Arcadia.map` | :o: |
+| Arctic Empire | `the Arctic Empire.map` | :o: |
+| Arctica | `Arctica.map` | :o: |
+| Area Near Skara Brae | `the area near Skara Brae.map` | :white_check_mark: |
+| Balor | `the Balor.map` | :white_check_mark: |
+| Bardic Colleges | `The Bardic Colleges.map` | :white_check_mark: |
+| Camelot | `Camelot.map` | :o: |
+| Castle Mistamere | `Castle Mistamere.map` | :link: |
+| Cedar Estate Mansion | `Cedar Estate Mansion.map` | :o: |
+| Cheers | `Cheers.map` | :white_check_mark: |
+| Chess Board | `The Chess Board.map` | :o: |
+| City of Sanctuary | `the city of Sanctuary.map` | :o: |
+| Corsair Citadel | `The Corsair Citadel.map` | :white_check_mark: |
+| Crystal Caves | `the Crystal Caves.map` | :white_check_mark: |
+| Dark Haon-dor | `dark Haon-Dor.map` | :white_check_mark: |
+| Darkspine Mountains | `The Darkspine Mountains.map` | :white_check_mark: |
+| Dragon City | `Dragon City.map` | :link: |
+| Dragon Sea | `the Dragon Sea.map` | :o: |
+| Drake Isle | `Drake Isle.map` <br> `Drake Isle - Fortress.map` <br> `Drake Isle - Interior.map` | :white_check_mark: <br> :white_check_mark: <br> :link: |
+| Drow City | `Drow City.map` | :white_check_mark: |
+| Dwarven Kingdom | `the Dwarven Kingdom.map` | :white_check_mark: |
+| Emerald Maze | `The Emerald Maze.map` | :link: |
+| Enfan City | `Enfan City.map` | :white_check_mark: |
+| Floodland | `Floodland.map` | :o: |
+| Frobozs Factory | `Frobozs Factory.map` | :white_check_mark: |
+| Galaxy | `the Galaxy.map` | :o: |
+| Goblinsville | `Goblinsville.map` | :white_check_mark: |
+| Grand City of New Thalos | `the grand city of New Thalos.map` <br> `the grand city of New Thalos - Anti-Paladin Guild.map` <br> `the grand city of New Thalos - Bard Guild.map` <br> `the grand city of New Thalos - Cleric Guild.map` <br> `the grand city of New Thalos - Jails.map` <br> `the grand city of New Thalos - Jedi Guild.map` <br> `the grand city of New Thalos - Mage Guild.map` <br> `the grand city of New Thalos - Ninja Guild.map` <br> `the grand city of New Thalos - Palace.map` <br> `the grand city of New Thalos - Paladin Guild.map` <br> `the grand city of New Thalos - Sohei Guild.map` <br> `the grand city of New Thalos - Thief Guild.map` <br> `the grand city of New Thalos - Warrior Guild.map` | :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :o: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: |
+| Great Eastern Desert | `the Great Eastern Desert.map` | :white_check_mark: |
+| Great Pyramid | `The Great Pyramid.map` | :o: |
+| Gyles Keep | `Gyles Keep.map` | :white_check_mark: |
+| Haon-dor | `Haon-Dor.map` | :white_check_mark: |
+| Hellas | `Hellas.map` | :o: |
+| High Tower of Sorcery | `the High Tower of Sorcery.map` | :o: |
+| Imperial Ravenna | `Imperial Ravenna.map` | :link: |
+| King Welmars Castle | `King Welmars Castle.map` | :white_check_mark: |
+| Lichs Tower | `the Lichs Tower.map` | :white_check_mark: |
+| Limbo | `Limbo.map` | :white_check_mark: |
+| Lost City of Old Thalos | `the lost city of Old Thalos.map` | :white_check_mark: |
+| Lost Isle of Shaedar | `Lost Isle of Shaedar.map` | :white_check_mark: |
+| Lower Moria | `Lower Moria.map` | :o: |
+| Mahn-tor | `Mahn-Tor.map` | :o: |
+| Midennir | `MidenNir.map` | :white_check_mark: |
+| Midennir Extension | `MidenNir Extension.map` | :white_check_mark: |
+| Midgaard | `Midgaard.map` <br> `Midgaard - Anti-Paladin Guild.map` <br> `Midgaard - Bard Guild.map` <br> `Midgaard - Cleric Guild.map` <br> `Midgaard - Jedi Guild.map` <br> `Midgaard - Mage Guild.map` <br> `Midgaard - Ninja Guild.map` <br> `Midgaard - Paladin Guild.map` <br> `Midgaard - Sohei Guild.map` <br> `Midgaard - Thief Guild.map` <br> `Midgaard - Warrior Guild.map` | :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: |
+| Midgaard Sewers | `The Midgaard Sewers.map` | :white_check_mark: |
+| Midgaard Temple | `the Midgaard Temple.map` | :o: |
+| Midgaard Zoo | `the Midgaard Zoo.map` | :white_check_mark: |
+| Monastery | `The Monastery.map` | :white_check_mark: |
+| Moria | `Moria.map` | :o: |
+| Nightmire | `The Nightmire.map` | :o: |
+| Northern Plains | `the northern plains.map` | :white_check_mark: |
+| Old Elven Village | `The Old Elven Village.map` | :o: |
+| Owlery | `the Owlery.map` | :o: |
+| Players Keeps | `The Players Keeps.map` | :o: |
+| Pyramid of Doom! | `Pyramid of DOOM!.map` | :o: |
+| Refuge and Asylum | `Refuge and Asylum.map` | :link: |
+| River Island Of Minos | `River Island Of Minos.map` | :link: |
+| Rome | `Rome.map` | :o: |
+| Sesame Street and Muppet Theatre | `Sesame Street and Muppet Theatre.map` | :white_check_mark: |
+| Shire Village | `Shire Village.map` | :white_check_mark: |
+| Sieged Castle | `the Sieged Castle.map` | :white_check_mark: |
+| Skara Brae | `Skara Brae.map` | :o: |
+| Southern Part of Midgaard | `the southern part of Midgaard.map` | :white_check_mark: |
+| Star Wars | `Star Wars.map` | :o: |
+| Straight Path | `The Straight Path.map` | :white_check_mark: |
+| Three of Swords | `Three of Swords.map` | :o: |
+| Trails Around Midgaard | `the trails around Midgaard.map` | :white_check_mark: |
+| Trails Near Midgaard | `the trails near Midgaard.map` | :white_check_mark: |
+| Training Grounds | `The Training Grounds.map` | :white_check_mark: |
+| Trog Caves and Outpost | `the Trog Caves and Outpost.map` | :o: |
+| Underworld | `The Underworld.map` | :white_check_mark: |
+| Valhalla | `Valhalla.map` | :o: |
+| Wamphyri Aerie | `Wamphyri Aerie.map` | :white_check_mark: |
+| Wandering Ship | `the Wandering Ship.map` | :white_check_mark: |
+| Watch Tower | `the watch tower.map` | :white_check_mark: |
+| Wayhouse | `the Wayhouse.map` | :white_check_mark: |
+| Wedding Shops | `the Wedding Shops.map` | :o: |
+| Weeden Underground | `Weeden Underground.map` | :white_check_mark: |
+| Weeden and the Western Forest | `Weeden and the Western Forest.map` | :white_check_mark: |
