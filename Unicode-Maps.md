@@ -81,7 +81,7 @@ Map features can be called with `room` or `map` aliases.
 
 # Status
 
-Total: **118** maps, **6120** Rooms, **13021** paths
+Total: **127** maps, **6191** Rooms, **13122** paths
 
 | Zone | Map | Status |
 | :--- | :-- | :----- |
@@ -137,6 +137,7 @@ Total: **118** maps, **6120** Rooms, **13021** paths
 | Lost Isle of Shaedar | `Lost Isle of Shaedar.map` | :white_check_mark: |
 | Lower Moria | `Lower Moria.map` | :o: |
 | Mahn-tor | `Mahn-Tor.map` | :o: |
+| Metro | `The Metro.map` | :white_check_mark: |
 | Midennir | `MidenNir.map` | :white_check_mark: |
 | Midennir Extension | `MidenNir Extension.map` | :white_check_mark: |
 | Midgaard | `Midgaard.map` <br> `Midgaard - Anti-Paladin Guild.map` <br> `Midgaard - Bard Guild.map` <br> `Midgaard - Cleric Guild.map` <br> `Midgaard - Jedi Guild.map` <br> `Midgaard - Mage Guild.map` <br> `Midgaard - Ninja Guild.map` <br> `Midgaard - Paladin Guild.map` <br> `Midgaard - Sohei Guild.map` <br> `Midgaard - Thief Guild.map` <br> `Midgaard - Warrior Guild.map` | :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: |
@@ -157,7 +158,7 @@ Total: **118** maps, **6120** Rooms, **13021** paths
 | Sesame Street and Muppet Theatre | `Sesame Street and Muppet Theatre.map` | :white_check_mark: |
 | Shire Village | `Shire Village.map` | :white_check_mark: |
 | Sieged Castle | `the Sieged Castle.map` | :white_check_mark: |
-| Skara Brae | `Skara Brae.map` <br> `Skara Brae - Bard Guild.map` <br> `Skara Brae - Mage Guild.map` <br> `Skara Brae - Ninja Guild.map` <br> `Skara Brae - Thief Guild.map` | :o: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: |
+| Skara Brae | `Skara Brae.map` <br> `Skara Brae - Anti-Paladin Guild.map` <br> `Skara Brae - Bard Guild.map` <br> `Skara Brae - Cleric Guild.map` <br> `Skara Brae - Green Lung Bar.map` <br> `Skara Brae - Jedi Guild.map` <br> `Skara Brae - Mage Guild.map` <br> `Skara Brae - Ninja Guild.map` <br> `Skara Brae - Paladin Guild.map` <br> `Skara Brae - Sohei Guild.map` <br> `Skara Brae - Thief Guild.map` <br> `Skara Brae - Warrior Guild.map` <br> `Skara Brae - Welcome Center.map` | :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: |
 | Southern Part of Midgaard | `the southern part of Midgaard.map` | :white_check_mark: |
 | Star Wars | `Star Wars.map` | :o: |
 | Straight Path | `The Straight Path.map` | :white_check_mark: |
