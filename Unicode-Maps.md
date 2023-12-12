@@ -81,7 +81,7 @@ Map features can be called with `room` or `map` aliases.
 
 # Status
 
-Total: **113** maps, **6078** Rooms, **12954** paths
+Total: **118** maps, **6120** Rooms, **13021** paths
 
 | Zone | Map | Status |
 | :--- | :-- | :----- |
@@ -110,6 +110,7 @@ Total: **113** maps, **6078** Rooms, **12954** paths
 | Crystal Caves | `the Crystal Caves.map` | :white_check_mark: |
 | Dark Haon-dor | `dark Haon-Dor.map` | :white_check_mark: |
 | Darkspine Mountains | `The Darkspine Mountains.map` | :white_check_mark: |
+| Donners Den of Iniquity | `Donners Den of Iniquity.map` | :white_check_mark: |
 | Dragon City | `Dragon City.map` | :link: |
 | Dragon Sea | `the Dragon Sea.map` | :o: |
 | Drake Isle | `Drake Isle.map` <br> `Drake Isle - Fortress.map` <br> `Drake Isle - Interior.map` | :white_check_mark: <br> :white_check_mark: <br> :link: |
@@ -156,7 +157,7 @@ Total: **113** maps, **6078** Rooms, **12954** paths
 | Sesame Street and Muppet Theatre | `Sesame Street and Muppet Theatre.map` | :white_check_mark: |
 | Shire Village | `Shire Village.map` | :white_check_mark: |
 | Sieged Castle | `the Sieged Castle.map` | :white_check_mark: |
-| Skara Brae | `Skara Brae.map` | :o: |
+| Skara Brae | `Skara Brae.map` <br> `Skara Brae - Bard Guild.map` <br> `Skara Brae - Mage Guild.map` <br> `Skara Brae - Ninja Guild.map` <br> `Skara Brae - Thief Guild.map` | :o: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: |
 | Southern Part of Midgaard | `the southern part of Midgaard.map` | :white_check_mark: |
 | Star Wars | `Star Wars.map` | :o: |
 | Straight Path | `The Straight Path.map` | :white_check_mark: |
