@@ -45,7 +45,7 @@ Map features can be called with `room` or `map` aliases.
 | `room lock <dir>`              | Create locked door at `<dir>` |
 | `room fog <dir>`               | Change room at `<dir>` to undiscovered |
 | `room dt <dir>`                | Change room at `<dir>` to death trap |
-| `room void <dir>`              | Create void room at `<dir>`, effectively gap between rooms |
+| `room void <dir>`              | Create void room at `<dir>`, effectively inserting a gap between rooms |
 | `room unvoid <dir>`            | Remove void room at `<dir>` |
 | `room link <dir> <map> <room>` | Link current room to another `<room>` on a different `<map>` at `<dir>` |
 | `room shop`                    | Change current room to shop symbol |
