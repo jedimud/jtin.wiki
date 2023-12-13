@@ -47,9 +47,7 @@ Map features can be called with `room` or `map` aliases.
 | `room dt <dir>`                | Change room at `<dir>` to death trap |
 | `room void <dir>`              | Create void room at `<dir>`, effectively gap between rooms |
 | `room unvoid <dir>`            | Remove void room at `<dir>` |
-| `room loop <dir>`              | Create infinite-loop at `<dir>` |
 | `room link <dir> <map> <room>` | Link current room to another `<room>` on a different `<map>` at `<dir>` |
-| `room exit`                    | Change current room to one-way path |
 | `room shop`                    | Change current room to shop symbol |
 | `room inn`                     | Change current room to innkeeper symbol |
 | `room master`                  | Change current room to guild master symbol |
@@ -57,8 +55,6 @@ Map features can be called with `room` or `map` aliases.
 | `room bank`                    | Change current room to bank symbol |
 | `room path`                    | Change current room to path symbol |
 | `room donation`                | Change current room to donation symbol |
-| `room aggro`                   | Change current room to aggro color |
-| `room water`                   | Change current room to fountain symbol |
 
 <br/> 
 
@@ -66,8 +62,8 @@ Map features can be called with `room` or `map` aliases.
 
 | Symbol              | Description   |
 | :------------------ | :------------ |
-| `[ ]`               | Basic Path    |
-| `[$]`               | Bank          |
+| <code><span style="color:#ffffff">[</span> <span style="color:#ffffff">]</span> | Basic Room    |
+| <code><span style="color:#ffffff">[</span><span style="color:#55ff55">$</span><span style="color:#ffffff">]</span> | Bank          |
 | `[M]`               | Guild Master  |
 | `[*]`               | Path Point    |
 | `[&]`               | Innkeeper     |
@@ -76,6 +72,20 @@ Map features can be called with `room` or `map` aliases.
 | `[%]`               | Fountain      |
 | `[ ]+`              | Exit up       |
 | `[ ]-`              | Exit down     |
+
+# Terrain
+
+| Symbol | Terrain |
+| :----- | :------ |
+| <code><span style="color:#F03A2E">= | CITY |
+| <code><span style="color:#9A7D0A">· | FIELD |
+| <code><span style="color:#0B5345">⍋ | FOREST |
+| <code><span style="color:#7D6608">︵ | HILLS |
+| <code><span style="color:#922B21">≡ | INSIDE |
+| <code><span style="color:#6C3483">⊰ | MIDAIR |
+| <code><span style="color:#935116">◮ | MOUNTAINS |
+| <code><span style="color:#21618C">~ | NOSWIM |
+| <code><span style="color:#21618C">~ | SWIM |
 
 <br/> 
 
