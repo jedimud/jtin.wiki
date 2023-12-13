@@ -81,7 +81,7 @@ Map features can be called with `room` or `map` aliases.
 
 # Status
 
-Total: **127** maps, **6191** Rooms, **13122** paths
+Total: **128** maps, **6212** Rooms, **13137** paths
 
 | Zone | Map | Status |
 | :--- | :-- | :----- |
@@ -153,7 +153,7 @@ Total: **127** maps, **6191** Rooms, **13122** paths
 | Players Keeps | `The Players Keeps.map` | :o: |
 | Pyramid of Doom! | `Pyramid of DOOM!.map` | :o: |
 | Refuge and Asylum | `Refuge and Asylum.map` | :link: |
-| River Island Of Minos | `River Island Of Minos.map` | :link: |
+| River Island Of Minos | `River Island Of Minos.map` <br> `River Island Of Minos - The Sea of Dreams.map` | :white_check_mark: <br> :link: |
 | Rome | `Rome.map` | :o: |
 | Sesame Street and Muppet Theatre | `Sesame Street and Muppet Theatre.map` | :white_check_mark: |
 | Shire Village | `Shire Village.map` | :white_check_mark: |
