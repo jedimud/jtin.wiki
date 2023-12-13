@@ -62,8 +62,8 @@ Map features can be called with `room` or `map` aliases.
 
 | Symbol              | Description   |
 | :------------------ | :------------ |
-| <code><span style="color:#ffffff">[</span> <span style="color:#ffffff">]</span> | Basic Room    |
-| <code><span style="color:#ffffff">[</span><span style="color:#55ff55">$</span><span style="color:#ffffff">]</span> | Bank          |
+| `[ ]`               | Basic Path    |
+| `[$]`               | Bank          |
 | `[M]`               | Guild Master  |
 | `[*]`               | Path Point    |
 | `[&]`               | Innkeeper     |
@@ -73,19 +73,21 @@ Map features can be called with `room` or `map` aliases.
 | `[ ]+`              | Exit up       |
 | `[ ]-`              | Exit down     |
 
+<br/>
+
 # Terrain
 
 | Symbol | Terrain |
 | :----- | :------ |
-| <code><span style="color:#F03A2E">= | CITY |
-| <code><span style="color:#9A7D0A">· | FIELD |
-| <code><span style="color:#0B5345">⍋ | FOREST |
-| <code><span style="color:#7D6608">︵ | HILLS |
-| <code><span style="color:#922B21">≡ | INSIDE |
-| <code><span style="color:#6C3483">⊰ | MIDAIR |
-| <code><span style="color:#935116">◮ | MOUNTAINS |
-| <code><span style="color:#21618C">~ | NOSWIM |
-| <code><span style="color:#21618C">~ | SWIM |
+| `=` | CITY |
+| `·` | FIELD |
+| `⍋` | FOREST |
+| `︵` | HILLS |
+| `≡` | INSIDE |
+| `⊰` | MIDAIR |
+| `◮` | MOUNTAINS |
+| `~` | NOSWIM |
+| `~` | SWIM |
 
 <br/> 
 
