@@ -63,6 +63,7 @@ Map features can be called with `room` or `map` aliases.
 | Symbol              | Description   |
 | :------------------ | :------------ |
 | `[ ]`               | Basic Path    |
+| `DT`                | Death Trap    |
 | `[$]`               | Bank          |
 | `[M]`               | Guild Master  |
 | `[*]`               | Path Point    |
