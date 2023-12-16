@@ -24,4 +24,8 @@ For quick re-alignment, evil players can visit the Temple Library , or good play
 
 # Items
 
+| Item | ML | Class | Stats | Type | Drop | 
+| :--- | -: | :---- | :---- | :--- | :--- |
+| shimmering sandals | 15 | `!mtwpanjs` | `+2wis +8mnR +4ac` | `ARMOR(FEET)` | the slimey greza doctor |
+
 # NPC
