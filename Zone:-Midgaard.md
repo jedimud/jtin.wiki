@@ -17,8 +17,12 @@ Midgaard is the most populous of the hometowns on JediMUD and is strongly recomm
 
 ## Items
 
-| Item | ML | Class | Stats | Type | Drop | 
-| :--- | -: | :---- | :---- | :--- | :--- |
-| [shimmering sandals](https://github.com/jedimud/jtin/wiki/Item:-shimmering-sandals) | 15 | `!mtwpanjs` | `+2wis +8mnR +4ac` | [`ARMOR(FEET)`](https://github.com/jedimud/jtin/wiki/Item:-shimmering-sandals) | [the slimey greza doctor]() |
+| Item | ML | Class | Stats | Type | Drop | Room |
+| :--- | -: | :---- | :---- | :--- | :--- | :--- | 
+| [shimmering sandals](https://github.com/jedimud/jtin/wiki/Item:-shimmering-sandals) | 15 | `!mtwpanjs` | `+2wis +8mnR +4ac` | [`ARMOR(FEET)`](https://github.com/jedimud/jtin/wiki/Item:-shimmering-sandals) | [the slimey greza doctor]() | Doctor's Quarters(5537) |
 
 ## NPC
+
+| Name | Room | Drop | 
+| :--- | :--- | :--- |
+| [the slimey greza doctor]()<br><br> | Doctor's Quarters(3102)<br><br> | - [shimmering sandals]()<br>- a Kabuto |
