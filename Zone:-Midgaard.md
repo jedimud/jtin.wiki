@@ -26,6 +26,6 @@ For quick re-alignment, evil players can visit the Temple Library , or good play
 
 | Item | ML | Class | Stats | Type | Drop | 
 | :--- | -: | :---- | :---- | :--- | :--- |
-| [shimmering sandals](https://github.com/jedimud/jtin/wiki/Item:-shimmering-sandals) | 15 | `!mtwpanjs` | `+2wis +8mnR +4ac` | `ARMOR(FEET)` | the slimey greza doctor |
+| [shimmering sandals](https://github.com/jedimud/jtin/wiki/Item:-shimmering-sandals) | 15 | `!mtwpanjs` | `+2wis +8mnR +4ac` | [`ARMOR(FEET)`](Type:ARMOR(FEET)) | the slimey greza doctor |
 
 # NPC
