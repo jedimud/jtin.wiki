@@ -16,4 +16,4 @@
 
 | NPC | Zone | Room |
 | :-- | :--- | :--- |
-| [the slimey greza doctor]() | [the Wandering Ship]() | [Doctor's Quarters(5537)]() | 
+| [the slimey greza doctor]() | [the Wandering Ship]() | Doctor's Quarters(5537) | 
