@@ -21,7 +21,7 @@ Midgaard is the most populous of the hometowns on JediMUD and is strongly recomm
 | :--- | -: | :---- | :------ | :--- | :--- |
 | [shimmering sandals](https://github.com/jedimud/jtin/wiki/Item:-shimmering-sandals) | 15 | `!mtwpanjs` | `+2wis +8mnR +4ac` | [`ARMOR(FEET)`](https://github.com/jedimud/jtin/wiki/Item:-shimmering-sandals) | [the slimey greza doctor]() |
 
-## NPC
+## NPCs
 
 | Name | Room | Drop | 
 | :--- | :--- | :--- |
