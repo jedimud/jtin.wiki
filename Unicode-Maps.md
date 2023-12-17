@@ -94,7 +94,7 @@ Map features can be called with `room` or `map` aliases.
 
 # Status
 
-Total: **128** maps, **6212** Rooms, **13137** paths
+Total: **129** maps, **6738** Rooms, **14496** paths
 
 | Zone | Map | Status |
 | :--- | :-- | :----- |
@@ -135,6 +135,7 @@ Total: **128** maps, **6212** Rooms, **13137** paths
 | Frobozs Factory | `Frobozs Factory.map` | :white_check_mark: |
 | Galaxy | `the Galaxy.map` | :o: |
 | Goblinsville | `Goblinsville.map` | :white_check_mark: |
+| God Complex | `the God Complex.map` | :link: |
 | Grand City of New Thalos | `the grand city of New Thalos.map` <br> `the grand city of New Thalos - Anti-Paladin Guild.map` <br> `the grand city of New Thalos - Bard Guild.map` <br> `the grand city of New Thalos - Cleric Guild.map` <br> `the grand city of New Thalos - Jails.map` <br> `the grand city of New Thalos - Jedi Guild.map` <br> `the grand city of New Thalos - Mage Guild.map` <br> `the grand city of New Thalos - Ninja Guild.map` <br> `the grand city of New Thalos - Palace.map` <br> `the grand city of New Thalos - Paladin Guild.map` <br> `the grand city of New Thalos - Sohei Guild.map` <br> `the grand city of New Thalos - Thief Guild.map` <br> `the grand city of New Thalos - Warrior Guild.map` | :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :o: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: |
 | Great Eastern Desert | `the Great Eastern Desert.map` | :white_check_mark: |
 | Great Pyramid | `The Great Pyramid.map` | :o: |
@@ -142,7 +143,7 @@ Total: **128** maps, **6212** Rooms, **13137** paths
 | Haon-dor | `Haon-Dor.map` | :white_check_mark: |
 | Hellas | `Hellas.map` | :o: |
 | High Tower of Sorcery | `the High Tower of Sorcery.map` | :o: |
-| Imperial Ravenna | `Imperial Ravenna.map` | :link: |
+| Imperial Ravenna | `Imperial Ravenna.map` | :o: |
 | King Welmars Castle | `King Welmars Castle.map` | :white_check_mark: |
 | Lichs Tower | `the Lichs Tower.map` | :white_check_mark: |
 | Limbo | `Limbo.map` | :white_check_mark: |
