@@ -1,7 +1,7 @@
 ## Details
 
-| ML | Class | Stats | Type | Spells | 
-| -: | :---- | :---- | :--- | :----- |
+| ML | Rests | Affects | Type | Spells | 
+| -: | :---- | :------ | :--- | :----- |
 | 15 | `!mtwpanjs` | `+2wis +8mnR +4ac` | `ARMOR(FEET)` | `regenerate` |
 
 ## Tag Line
