@@ -1,5 +1,3 @@
-# shimmering sandals
-
 | ML | Class | Stats | Type | 
 | -: | :---- | :---- | :--- | 
 | 15 | `!mtwpanjs` | `+2wis +8mnR +4ac` | `ARMOR(FEET)` |
