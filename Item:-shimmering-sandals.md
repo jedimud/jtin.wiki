@@ -2,6 +2,13 @@
 | -: | :---- | :---- | :--- | 
 | 15 | `!mtwpanjs` | `+2wis +8mnR +4ac` | `ARMOR(FEET)` |
 
+<br/>
+
+## Tag Line
+
+`ml 15 !mtwpanjs +2wis +8mnR +4ac ARMOR(FEET)`
+
+<br/>
 
 ## Loot Log
 
