@@ -2,4 +2,4 @@ No description
 
 ## Connected Zones
 
-- [Zone: Midgaard](https://github.com/jedimud/jtin/wiki/Zone:-Midgaard)
+- [Midgaard](https://github.com/jedimud/jtin/wiki/Zone:-Midgaard)

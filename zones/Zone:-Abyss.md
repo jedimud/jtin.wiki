@@ -2,5 +2,5 @@ No description
 
 ## Connected Zones
 
-- [Zone: Balor](https://github.com/jedimud/jtin/wiki/Zone:-Balor)
-- [Zone: Midgaard](https://github.com/jedimud/jtin/wiki/Zone:-Midgaard)
+- [Balor](https://github.com/jedimud/jtin/wiki/Zone:-Balor)
+- [Midgaard](https://github.com/jedimud/jtin/wiki/Zone:-Midgaard)
