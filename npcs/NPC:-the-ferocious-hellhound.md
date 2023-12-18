@@ -1,5 +1,3 @@
-# NPC: the ferocious hellhound
-
 ## Kill Log
 
 | Zone | Room | Count |

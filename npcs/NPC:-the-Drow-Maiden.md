@@ -1,5 +1,3 @@
-# NPC: the Drow Maiden
-
 ## Kill Log
 
 | Zone | Room | Count |

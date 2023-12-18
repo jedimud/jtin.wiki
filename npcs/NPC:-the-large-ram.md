@@ -1,5 +1,3 @@
-# NPC: the large ram
-
 ## Kill Log
 
 | Zone | Room | Count |

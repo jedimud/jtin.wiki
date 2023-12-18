@@ -1,5 +1,3 @@
-# NPC: the dwarf
-
 ## Kill Log
 
 | Zone | Room | Count |

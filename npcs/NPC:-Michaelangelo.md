@@ -1,5 +1,3 @@
-# NPC: Michaelangelo
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Sibyl
-
 ## Kill Log
 
 | Zone | Room | Count |

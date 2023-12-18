@@ -1,5 +1,3 @@
-# NPC: the weaponsmaster
-
 ## Kill Log
 
 | Zone | Room | Count |

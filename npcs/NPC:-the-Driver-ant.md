@@ -1,5 +1,3 @@
-# NPC: the Driver ant
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Fenris
-
 ## Kill Log
 
 | Zone | Room | Count |

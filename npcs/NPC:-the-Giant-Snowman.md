@@ -1,5 +1,3 @@
-# NPC: the Giant Snowman
-
 ## Kill Log
 
 | Zone | Room | Count |

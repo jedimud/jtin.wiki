@@ -1,5 +1,3 @@
-# NPC: the Balor
-
 ## Kill Log
 
 | Zone | Room | Count |

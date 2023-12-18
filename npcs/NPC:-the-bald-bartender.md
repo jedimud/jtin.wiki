@@ -1,5 +1,3 @@
-# NPC: the bald bartender
-
 ## Kill Log
 
 | Zone | Room | Count |

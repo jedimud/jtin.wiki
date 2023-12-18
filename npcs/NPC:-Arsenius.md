@@ -1,5 +1,3 @@
-# NPC: Arsenius
-
 ## Kill Log
 
 | Zone | Room | Count |

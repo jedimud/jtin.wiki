@@ -1,5 +1,3 @@
-# NPC: Benita the cleric guild shopkeeper
-
 ## Kill Log
 
 | Zone | Room | Count |

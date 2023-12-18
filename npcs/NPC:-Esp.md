@@ -1,5 +1,3 @@
-# NPC: Esp
-
 ## Kill Log
 
 | Zone | Room | Count |

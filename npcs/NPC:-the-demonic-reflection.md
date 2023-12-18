@@ -1,5 +1,3 @@
-# NPC: the demonic reflection
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Leonardo
-
 ## Kill Log
 
 | Zone | Room | Count |

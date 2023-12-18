@@ -1,5 +1,3 @@
-# NPC: a leech
-
 ## Kill Log
 
 | Zone | Room | Count |

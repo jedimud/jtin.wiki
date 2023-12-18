@@ -1,5 +1,3 @@
-# NPC: a wavy reflection
-
 ## Kill Log
 
 | Zone | Room | Count |

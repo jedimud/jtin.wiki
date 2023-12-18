@@ -1,5 +1,3 @@
-# NPC: the local priest
-
 ## Kill Log
 
 | Zone | Room | Count |

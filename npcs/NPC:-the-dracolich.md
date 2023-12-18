@@ -1,5 +1,3 @@
-# NPC: the dracolich
-
 ## Kill Log
 
 | Zone | Room | Count |

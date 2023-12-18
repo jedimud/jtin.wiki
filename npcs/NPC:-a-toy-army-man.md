@@ -1,5 +1,3 @@
-# NPC: a toy army man
-
 ## Kill Log
 
 | Zone | Room | Count |

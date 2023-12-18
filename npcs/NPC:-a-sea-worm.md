@@ -1,5 +1,3 @@
-# NPC: a sea worm
-
 ## Kill Log
 
 | Zone | Room | Count |

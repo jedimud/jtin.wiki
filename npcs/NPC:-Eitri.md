@@ -1,5 +1,3 @@
-# NPC: Eitri
-
 ## Kill Log
 
 | Zone | Room | Count |

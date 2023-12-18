@@ -1,5 +1,3 @@
-# NPC: the Holy Swordsmaster
-
 ## Kill Log
 
 | Zone | Room | Count |

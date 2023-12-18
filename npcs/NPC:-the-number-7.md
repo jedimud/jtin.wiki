@@ -1,5 +1,3 @@
-# NPC: the number 7
-
 ## Kill Log
 
 | Zone | Room | Count |

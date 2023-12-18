@@ -1,5 +1,3 @@
-# NPC: a native man
-
 ## Kill Log
 
 | Zone | Room | Count |

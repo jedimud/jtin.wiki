@@ -1,5 +1,3 @@
-# NPC: the message bot
-
 ## Kill Log
 
 | Zone | Room | Count |

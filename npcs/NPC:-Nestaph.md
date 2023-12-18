@@ -1,5 +1,3 @@
-# NPC: Nestaph
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Robin the Frog
-
 ## Kill Log
 
 | Zone | Room | Count |

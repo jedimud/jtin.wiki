@@ -1,5 +1,3 @@
-# NPC: Lascula Longtooth
-
 ## Kill Log
 
 | Zone | Room | Count |

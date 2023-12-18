@@ -1,5 +1,3 @@
-# NPC: a Chamber Guard
-
 ## Kill Log
 
 | Zone | Room | Count |

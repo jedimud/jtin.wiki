@@ -1,5 +1,3 @@
-# NPC: a bulldog ant
-
 ## Kill Log
 
 | Zone | Room | Count |

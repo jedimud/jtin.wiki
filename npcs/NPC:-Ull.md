@@ -1,5 +1,3 @@
-# NPC: Ull
-
 ## Kill Log
 
 | Zone | Room | Count |

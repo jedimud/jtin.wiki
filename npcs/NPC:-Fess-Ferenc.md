@@ -1,5 +1,3 @@
-# NPC: Fess Ferenc
-
 ## Kill Log
 
 | Zone | Room | Count |

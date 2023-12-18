@@ -1,5 +1,3 @@
-# NPC: Pipeye
-
 ## Kill Log
 
 | Zone | Room | Count |

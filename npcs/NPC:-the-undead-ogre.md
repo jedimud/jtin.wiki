@@ -1,5 +1,3 @@
-# NPC: the undead ogre
-
 ## Kill Log
 
 | Zone | Room | Count |

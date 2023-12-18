@@ -1,5 +1,3 @@
-# NPC: Bragi
-
 ## Kill Log
 
 | Zone | Room | Count |

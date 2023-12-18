@@ -1,5 +1,3 @@
-# NPC: Sorbus the Hermit
-
 ## Kill Log
 
 | Zone | Room | Count |

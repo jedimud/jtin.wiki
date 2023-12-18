@@ -1,5 +1,3 @@
-# NPC: a toy army captain
-
 ## Kill Log
 
 | Zone | Room | Count |

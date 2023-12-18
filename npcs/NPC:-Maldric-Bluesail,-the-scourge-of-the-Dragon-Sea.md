@@ -1,5 +1,3 @@
-# NPC: Maldric Bluesail, the scourge of the Dragon Sea
-
 ## Kill Log
 
 | Zone | Room | Count |

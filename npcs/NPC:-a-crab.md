@@ -1,5 +1,3 @@
-# NPC: a crab
-
 ## Kill Log
 
 | Zone | Room | Count |

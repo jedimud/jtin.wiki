@@ -1,5 +1,3 @@
-# NPC: Brother Haeckel
-
 ## Kill Log
 
 | Zone | Room | Count |

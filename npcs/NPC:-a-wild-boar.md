@@ -1,5 +1,3 @@
-# NPC: a wild boar
-
 ## Kill Log
 
 | Zone | Room | Count |

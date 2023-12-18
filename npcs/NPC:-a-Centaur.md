@@ -1,5 +1,3 @@
-# NPC: a Centaur
-
 ## Kill Log
 
 | Zone | Room | Count |

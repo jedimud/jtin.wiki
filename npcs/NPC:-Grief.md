@@ -1,5 +1,3 @@
-# NPC: Grief
-
 ## Kill Log
 
 | Zone | Room | Count |

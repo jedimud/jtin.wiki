@@ -1,5 +1,3 @@
-# NPC: Tom, the King's Lifeguard
-
 ## Kill Log
 
 | Zone | Room | Count |

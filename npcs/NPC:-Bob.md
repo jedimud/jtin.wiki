@@ -1,5 +1,3 @@
-# NPC: Bob
-
 ## Kill Log
 
 | Zone | Room | Count |

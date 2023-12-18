@@ -1,5 +1,3 @@
-# NPC: the mazekeeper
-
 ## Kill Log
 
 | Zone | Room | Count |

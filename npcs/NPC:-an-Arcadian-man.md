@@ -1,5 +1,3 @@
-# NPC: an Arcadian man
-
 ## Kill Log
 
 | Zone | Room | Count |

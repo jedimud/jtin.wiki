@@ -1,5 +1,3 @@
-# NPC: the Black King
-
 ## Kill Log
 
 | Zone | Room | Count |

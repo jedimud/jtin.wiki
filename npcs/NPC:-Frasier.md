@@ -1,5 +1,3 @@
-# NPC: Frasier
-
 ## Kill Log
 
 | Zone | Room | Count |

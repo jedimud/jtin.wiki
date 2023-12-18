@@ -1,5 +1,3 @@
-# NPC: Deloria
-
 ## Kill Log
 
 | Zone | Room | Count |

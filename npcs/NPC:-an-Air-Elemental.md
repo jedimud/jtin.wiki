@@ -1,5 +1,3 @@
-# NPC: an Air Elemental
-
 ## Kill Log
 
 | Zone | Room | Count |

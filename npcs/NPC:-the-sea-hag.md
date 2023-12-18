@@ -1,5 +1,3 @@
-# NPC: the sea hag
-
 ## Kill Log
 
 | Zone | Room | Count |

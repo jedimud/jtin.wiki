@@ -1,5 +1,3 @@
-# NPC: Bertram the Royal guard
-
 ## Kill Log
 
 | Zone | Room | Count |

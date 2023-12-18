@@ -1,5 +1,3 @@
-# NPC: a male restroom attendant
-
 ## Kill Log
 
 | Zone | Room | Count |

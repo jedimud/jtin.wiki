@@ -1,5 +1,3 @@
-# NPC: Bilbert the Black
-
 ## Kill Log
 
 | Zone | Room | Count |

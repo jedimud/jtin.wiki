@@ -1,5 +1,3 @@
-# NPC: the black knight
-
 ## Kill Log
 
 | Zone | Room | Count |

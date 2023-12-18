@@ -1,5 +1,3 @@
-# NPC: Link Hogthrob
-
 ## Kill Log
 
 | Zone | Room | Count |

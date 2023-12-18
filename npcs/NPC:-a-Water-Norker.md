@@ -1,5 +1,3 @@
-# NPC: a Water Norker
-
 ## Kill Log
 
 | Zone | Room | Count |

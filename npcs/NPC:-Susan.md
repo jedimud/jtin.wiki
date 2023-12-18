@@ -1,5 +1,3 @@
-# NPC: Susan
-
 ## Kill Log
 
 | Zone | Room | Count |

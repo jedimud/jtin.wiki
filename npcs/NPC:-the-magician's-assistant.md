@@ -1,5 +1,3 @@
-# NPC: the magician's assistant
-
 ## Kill Log
 
 | Zone | Room | Count |

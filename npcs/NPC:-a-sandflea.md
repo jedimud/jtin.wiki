@@ -1,5 +1,3 @@
-# NPC: a sandflea
-
 ## Kill Log
 
 | Zone | Room | Count |

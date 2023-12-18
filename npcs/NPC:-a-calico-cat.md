@@ -1,5 +1,3 @@
-# NPC: a calico cat
-
 ## Kill Log
 
 | Zone | Room | Count |

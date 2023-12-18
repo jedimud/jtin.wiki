@@ -1,5 +1,3 @@
-# NPC: Forgetful Jones
-
 ## Kill Log
 
 | Zone | Room | Count |

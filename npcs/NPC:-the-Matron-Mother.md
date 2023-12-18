@@ -1,5 +1,3 @@
-# NPC: the Matron Mother
-
 ## Kill Log
 
 | Zone | Room | Count |

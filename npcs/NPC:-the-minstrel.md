@@ -1,5 +1,3 @@
-# NPC: the minstrel
-
 ## Kill Log
 
 | Zone | Room | Count |

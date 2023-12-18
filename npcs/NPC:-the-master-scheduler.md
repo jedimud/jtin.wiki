@@ -1,5 +1,3 @@
-# NPC: the master scheduler
-
 ## Kill Log
 
 | Zone | Room | Count |

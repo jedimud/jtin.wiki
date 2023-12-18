@@ -1,5 +1,3 @@
-# NPC: the chocolate chip cookie
-
 ## Kill Log
 
 | Zone | Room | Count |

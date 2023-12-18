@@ -1,5 +1,3 @@
-# NPC: the master of illusions
-
 ## Kill Log
 
 | Zone | Room | Count |

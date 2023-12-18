@@ -1,10 +1,10 @@
 ## Details:
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
-| 0 | `!rests` |  | `potion` | `[regenerate, blindness, waterwalk]` |
+| 0 | `!rests` |  | `potion` | `[blindness, waterwalk, regenerate]` |
 
 ## Tag Line:
-`a ceramic flask: mL 0 !rests potion [regenerate, blindness, waterwalk]`
+`a ceramic flask: mL 0 !rests potion [blindness, waterwalk, regenerate]`
 
 ## Sac Line:
 `a ceramic flask: 0 sac`

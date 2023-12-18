@@ -1,5 +1,3 @@
-# NPC: the sultan's guard
-
 ## Kill Log
 
 | Zone | Room | Count |

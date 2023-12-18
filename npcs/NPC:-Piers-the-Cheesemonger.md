@@ -1,5 +1,3 @@
-# NPC: Piers the Cheesemonger
-
 ## Kill Log
 
 | Zone | Room | Count |

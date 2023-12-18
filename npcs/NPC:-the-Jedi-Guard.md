@@ -1,5 +1,3 @@
-# NPC: the Jedi Guard
-
 ## Kill Log
 
 | Zone | Room | Count |

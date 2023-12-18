@@ -1,5 +1,3 @@
-# NPC: the Mystic Dragon
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the brown stirge
-
 ## Kill Log
 
 | Zone | Room | Count |

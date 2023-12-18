@@ -1,5 +1,3 @@
-# NPC: an exhausted apprentice magician
-
 ## Kill Log
 
 | Zone | Room | Count |

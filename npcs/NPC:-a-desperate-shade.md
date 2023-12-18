@@ -1,5 +1,3 @@
-# NPC: a desperate shade
-
 ## Kill Log
 
 | Zone | Room | Count |

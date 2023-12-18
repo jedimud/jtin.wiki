@@ -1,5 +1,3 @@
-# NPC: Aruncus the Druid
-
 ## Kill Log
 
 | Zone | Room | Count |

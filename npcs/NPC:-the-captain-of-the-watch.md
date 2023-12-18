@@ -1,5 +1,3 @@
-# NPC: the captain of the watch
-
 ## Kill Log
 
 | Zone | Room | Count |

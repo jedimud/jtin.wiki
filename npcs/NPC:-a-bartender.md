@@ -1,5 +1,3 @@
-# NPC: a bartender
-
 ## Kill Log
 
 | Zone | Room | Count |

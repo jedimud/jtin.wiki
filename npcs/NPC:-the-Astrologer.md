@@ -1,5 +1,3 @@
-# NPC: the Astrologer
-
 ## Kill Log
 
 | Zone | Room | Count |

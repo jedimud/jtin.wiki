@@ -1,5 +1,3 @@
-# NPC: Mordred
-
 ## Kill Log
 
 | Zone | Room | Count |

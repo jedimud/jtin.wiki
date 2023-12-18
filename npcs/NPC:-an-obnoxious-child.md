@@ -1,5 +1,3 @@
-# NPC: an obnoxious child
-
 ## Kill Log
 
 | Zone | Room | Count |

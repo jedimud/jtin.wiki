@@ -1,5 +1,3 @@
-# NPC: a baboon
-
 ## Kill Log
 
 | Zone | Room | Count |

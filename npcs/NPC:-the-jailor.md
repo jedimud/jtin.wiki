@@ -1,5 +1,3 @@
-# NPC: the jailor
-
 ## Kill Log
 
 | Zone | Room | Count |

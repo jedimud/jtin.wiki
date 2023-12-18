@@ -1,5 +1,3 @@
-# NPC: the Baker
-
 ## Kill Log
 
 | Zone | Room | Count |

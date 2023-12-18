@@ -1,5 +1,3 @@
-# NPC: Evil Pleasure
-
 ## Kill Log
 
 | Zone | Room | Count |

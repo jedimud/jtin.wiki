@@ -1,5 +1,3 @@
-# NPC: Umber hulk
-
 ## Kill Log
 
 | Zone | Room | Count |

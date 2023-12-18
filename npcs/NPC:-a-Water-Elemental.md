@@ -1,5 +1,3 @@
-# NPC: a Water Elemental
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the head artillerist
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the greza sailor
-
 ## Kill Log
 
 | Zone | Room | Count |

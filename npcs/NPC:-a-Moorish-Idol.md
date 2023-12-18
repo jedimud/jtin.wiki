@@ -1,5 +1,3 @@
-# NPC: a Moorish Idol
-
 ## Kill Log
 
 | Zone | Room | Count |

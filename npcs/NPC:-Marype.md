@@ -1,5 +1,3 @@
-# NPC: Marype
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a panicked citizen
-
 ## Kill Log
 
 | Zone | Room | Count |

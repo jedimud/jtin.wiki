@@ -1,5 +1,3 @@
-# NPC: Procella Fuscus, the Stormseeker of the Circle
-
 ## Kill Log
 
 | Zone | Room | Count |

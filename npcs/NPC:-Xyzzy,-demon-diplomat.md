@@ -1,5 +1,3 @@
-# NPC: Xyzzy, demon-diplomat
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the shooting gallery champion
-
 ## Kill Log
 
 | Zone | Room | Count |

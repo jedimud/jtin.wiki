@@ -1,5 +1,3 @@
-# NPC: an Arcadian woman
-
 ## Kill Log
 
 | Zone | Room | Count |

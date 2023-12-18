@@ -1,5 +1,3 @@
-# NPC: the Trapper
-
 ## Kill Log
 
 | Zone | Room | Count |

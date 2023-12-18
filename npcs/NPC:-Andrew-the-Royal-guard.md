@@ -1,5 +1,3 @@
-# NPC: Andrew the Royal guard
-
 ## Kill Log
 
 | Zone | Room | Count |

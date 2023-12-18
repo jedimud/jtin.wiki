@@ -1,5 +1,3 @@
-# NPC: a huge, jet-black raven
-
 ## Kill Log
 
 | Zone | Room | Count |

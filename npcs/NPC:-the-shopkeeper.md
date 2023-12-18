@@ -1,5 +1,3 @@
-# NPC: the shopkeeper
-
 ## Kill Log
 
 | Zone | Room | Count |

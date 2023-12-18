@@ -1,5 +1,3 @@
-# NPC: a peasant man
-
 ## Kill Log
 
 | Zone | Room | Count |

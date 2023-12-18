@@ -1,5 +1,3 @@
-# NPC: Slimey the worm
-
 ## Kill Log
 
 | Zone | Room | Count |

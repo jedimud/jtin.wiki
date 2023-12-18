@@ -1,5 +1,3 @@
-# NPC: a zombie gerbil
-
 ## Kill Log
 
 | Zone | Room | Count |

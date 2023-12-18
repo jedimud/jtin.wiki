@@ -1,5 +1,3 @@
-# NPC: Luke Skywalker
-
 ## Kill Log
 
 | Zone | Room | Count |

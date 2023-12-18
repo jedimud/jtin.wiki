@@ -1,5 +1,3 @@
-# NPC: King Welmar
-
 ## Kill Log
 
 | Zone | Room | Count |

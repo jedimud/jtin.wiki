@@ -1,5 +1,3 @@
-# NPC: the Manager
-
 ## Kill Log
 
 | Zone | Room | Count |

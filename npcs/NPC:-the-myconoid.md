@@ -1,5 +1,3 @@
-# NPC: the myconoid
-
 ## Kill Log
 
 | Zone | Room | Count |

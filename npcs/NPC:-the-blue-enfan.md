@@ -1,5 +1,3 @@
-# NPC: the blue enfan
-
 ## Kill Log
 
 | Zone | Room | Count |

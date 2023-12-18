@@ -1,5 +1,3 @@
-# NPC: the drow mage noble
-
 ## Kill Log
 
 | Zone | Room | Count |

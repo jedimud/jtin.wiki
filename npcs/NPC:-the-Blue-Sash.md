@@ -1,5 +1,3 @@
-# NPC: the Blue Sash
-
 ## Kill Log
 
 | Zone | Room | Count |

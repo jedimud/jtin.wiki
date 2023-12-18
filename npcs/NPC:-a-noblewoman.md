@@ -1,5 +1,3 @@
-# NPC: a noblewoman
-
 ## Kill Log
 
 | Zone | Room | Count |

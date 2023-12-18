@@ -1,5 +1,3 @@
-# NPC: Brother Maynard
-
 ## Kill Log
 
 | Zone | Room | Count |

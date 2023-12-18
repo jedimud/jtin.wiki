@@ -1,5 +1,3 @@
-# NPC: Cime
-
 ## Kill Log
 
 | Zone | Room | Count |

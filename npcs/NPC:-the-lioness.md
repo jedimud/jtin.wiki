@@ -1,5 +1,3 @@
-# NPC: the lioness
-
 ## Kill Log
 
 | Zone | Room | Count |

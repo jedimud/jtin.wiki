@@ -1,5 +1,3 @@
-# NPC: the Erinyes
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a wooden golem
-
 ## Kill Log
 
 | Zone | Room | Count |

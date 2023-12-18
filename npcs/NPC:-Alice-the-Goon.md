@@ -1,5 +1,3 @@
-# NPC: Alice the Goon
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the dervish
-
 ## Kill Log
 
 | Zone | Room | Count |

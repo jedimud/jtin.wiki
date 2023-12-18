@@ -1,5 +1,3 @@
-# NPC: the purple enfan
-
 ## Kill Log
 
 | Zone | Room | Count |

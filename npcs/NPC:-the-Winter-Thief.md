@@ -1,5 +1,3 @@
-# NPC: the Winter Thief
-
 ## Kill Log
 
 | Zone | Room | Count |

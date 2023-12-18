@@ -1,5 +1,3 @@
-# NPC: the ethereal spider
-
 ## Kill Log
 
 | Zone | Room | Count |

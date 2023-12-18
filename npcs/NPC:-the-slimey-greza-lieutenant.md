@@ -1,5 +1,3 @@
-# NPC: the slimey greza lieutenant
-
 ## Kill Log
 
 | Zone | Room | Count |

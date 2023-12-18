@@ -1,5 +1,3 @@
-# NPC: Erich
-
 ## Kill Log
 
 | Zone | Room | Count |

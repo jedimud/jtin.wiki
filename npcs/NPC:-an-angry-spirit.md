@@ -1,5 +1,3 @@
-# NPC: an angry spirit
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the commanding greza quartermaster
-
 ## Kill Log
 
 | Zone | Room | Count |

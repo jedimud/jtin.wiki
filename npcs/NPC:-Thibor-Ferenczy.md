@@ -1,5 +1,3 @@
-# NPC: Thibor Ferenczy
-
 ## Kill Log
 
 | Zone | Room | Count |

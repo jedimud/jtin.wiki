@@ -1,5 +1,3 @@
-# NPC: the hippopotamus
-
 ## Kill Log
 
 | Zone | Room | Count |

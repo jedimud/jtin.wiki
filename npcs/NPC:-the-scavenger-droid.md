@@ -1,5 +1,3 @@
-# NPC: the scavenger droid
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the high priest
-
 ## Kill Log
 
 | Zone | Room | Count |

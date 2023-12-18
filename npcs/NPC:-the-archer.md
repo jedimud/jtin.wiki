@@ -1,5 +1,3 @@
-# NPC: the archer
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a native woman
-
 ## Kill Log
 
 | Zone | Room | Count |

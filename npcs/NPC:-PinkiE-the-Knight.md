@@ -1,5 +1,3 @@
-# NPC: PinkiE the Knight
-
 ## Kill Log
 
 | Zone | Room | Count |

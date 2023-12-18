@@ -1,5 +1,3 @@
-# NPC: a love struck boy
-
 ## Kill Log
 
 | Zone | Room | Count |

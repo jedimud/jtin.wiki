@@ -1,5 +1,3 @@
-# NPC: the Royal Herald
-
 ## Kill Log
 
 | Zone | Room | Count |

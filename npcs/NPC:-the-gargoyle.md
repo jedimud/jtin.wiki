@@ -1,5 +1,3 @@
-# NPC: the gargoyle
-
 ## Kill Log
 
 | Zone | Room | Count |

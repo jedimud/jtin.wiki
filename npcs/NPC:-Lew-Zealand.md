@@ -1,5 +1,3 @@
-# NPC: Lew Zealand
-
 ## Kill Log
 
 | Zone | Room | Count |

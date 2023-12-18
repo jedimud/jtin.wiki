@@ -1,5 +1,3 @@
-# NPC: a video master
-
 ## Kill Log
 
 | Zone | Room | Count |

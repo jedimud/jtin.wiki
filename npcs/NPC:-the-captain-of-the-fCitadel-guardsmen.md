@@ -1,5 +1,3 @@
-# NPC: the captain of the fCitadel guardsmen
-
 ## Kill Log
 
 | Zone | Room | Count |

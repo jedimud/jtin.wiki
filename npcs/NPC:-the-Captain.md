@@ -1,5 +1,3 @@
-# NPC: the Captain
-
 ## Kill Log
 
 | Zone | Room | Count |

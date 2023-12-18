@@ -1,5 +1,3 @@
-# NPC: the giant lizard
-
 ## Kill Log
 
 | Zone | Room | Count |

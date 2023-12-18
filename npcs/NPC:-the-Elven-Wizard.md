@@ -1,5 +1,3 @@
-# NPC: the Elven Wizard
-
 ## Kill Log
 
 | Zone | Room | Count |

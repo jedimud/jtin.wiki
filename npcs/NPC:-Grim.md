@@ -1,5 +1,3 @@
-# NPC: Grim
-
 ## Kill Log
 
 | Zone | Room | Count |

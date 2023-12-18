@@ -1,5 +1,3 @@
-# NPC: Hattori Hanzo
-
 ## Kill Log
 
 | Zone | Room | Count |

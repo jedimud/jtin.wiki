@@ -1,5 +1,3 @@
-# NPC: Allah
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a righteous shade
-
 ## Kill Log
 
 | Zone | Room | Count |

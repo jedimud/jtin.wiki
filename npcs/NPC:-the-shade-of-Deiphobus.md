@@ -1,5 +1,3 @@
-# NPC: the shade of Deiphobus
-
 ## Kill Log
 
 | Zone | Room | Count |

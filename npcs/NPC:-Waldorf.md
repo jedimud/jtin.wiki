@@ -1,5 +1,3 @@
-# NPC: Waldorf
-
 ## Kill Log
 
 | Zone | Room | Count |

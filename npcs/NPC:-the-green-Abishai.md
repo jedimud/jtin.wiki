@@ -1,5 +1,3 @@
-# NPC: the green Abishai
-
 ## Kill Log
 
 | Zone | Room | Count |

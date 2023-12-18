@@ -1,5 +1,3 @@
-# NPC: a waitress
-
 ## Kill Log
 
 | Zone | Room | Count |

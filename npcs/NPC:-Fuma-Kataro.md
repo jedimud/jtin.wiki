@@ -1,5 +1,3 @@
-# NPC: Fuma Kataro
-
 ## Kill Log
 
 | Zone | Room | Count |

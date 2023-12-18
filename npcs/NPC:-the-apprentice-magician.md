@@ -1,5 +1,3 @@
-# NPC: the apprentice magician
-
 ## Kill Log
 
 | Zone | Room | Count |

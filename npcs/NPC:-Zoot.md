@@ -1,5 +1,3 @@
-# NPC: Zoot
-
 ## Kill Log
 
 | Zone | Room | Count |

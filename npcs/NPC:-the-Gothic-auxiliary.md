@@ -1,5 +1,3 @@
-# NPC: the Gothic auxiliary
-
 ## Kill Log
 
 | Zone | Room | Count |

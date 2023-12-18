@@ -1,5 +1,3 @@
-# NPC: Jordo
-
 ## Kill Log
 
 | Zone | Room | Count |

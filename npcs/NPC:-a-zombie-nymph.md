@@ -1,5 +1,3 @@
-# NPC: a zombie nymph
-
 ## Kill Log
 
 | Zone | Room | Count |

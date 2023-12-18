@@ -1,5 +1,3 @@
-# NPC: Edgar
-
 ## Kill Log
 
 | Zone | Room | Count |

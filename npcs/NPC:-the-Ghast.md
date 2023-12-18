@@ -1,5 +1,3 @@
-# NPC: the Ghast
-
 ## Kill Log
 
 | Zone | Room | Count |

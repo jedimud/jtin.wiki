@@ -1,5 +1,3 @@
-# NPC: a demonic bumper car
-
 ## Kill Log
 
 | Zone | Room | Count |

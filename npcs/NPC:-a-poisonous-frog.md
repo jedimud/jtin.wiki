@@ -1,5 +1,3 @@
-# NPC: a poisonous frog
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the mayor
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the Drow commoner
-
 ## Kill Log
 
 | Zone | Room | Count |

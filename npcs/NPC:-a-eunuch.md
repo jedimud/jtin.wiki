@@ -1,5 +1,3 @@
-# NPC: a eunuch
-
 ## Kill Log
 
 | Zone | Room | Count |

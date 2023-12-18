@@ -1,5 +1,3 @@
-# NPC: Kalem
-
 ## Kill Log
 
 | Zone | Room | Count |

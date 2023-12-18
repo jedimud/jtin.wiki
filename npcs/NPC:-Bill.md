@@ -1,5 +1,3 @@
-# NPC: Bill
-
 ## Kill Log
 
 | Zone | Room | Count |

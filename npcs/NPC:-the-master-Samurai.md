@@ -1,5 +1,3 @@
-# NPC: the master Samurai
-
 ## Kill Log
 
 | Zone | Room | Count |

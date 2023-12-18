@@ -1,5 +1,3 @@
-# NPC: Gord
-
 ## Kill Log
 
 | Zone | Room | Count |

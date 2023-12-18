@@ -1,5 +1,3 @@
-# NPC: a chicken
-
 ## Kill Log
 
 | Zone | Room | Count |

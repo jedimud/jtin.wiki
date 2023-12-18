@@ -1,5 +1,3 @@
-# NPC: a senator
-
 ## Kill Log
 
 | Zone | Room | Count |

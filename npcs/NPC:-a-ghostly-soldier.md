@@ -1,5 +1,3 @@
-# NPC: a ghostly soldier
-
 ## Kill Log
 
 | Zone | Room | Count |

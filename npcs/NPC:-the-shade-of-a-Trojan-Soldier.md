@@ -1,5 +1,3 @@
-# NPC: the shade of a Trojan Soldier
-
 ## Kill Log
 
 | Zone | Room | Count |

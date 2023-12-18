@@ -1,5 +1,3 @@
-# NPC: the green snake
-
 ## Kill Log
 
 | Zone | Room | Count |

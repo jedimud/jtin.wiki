@@ -1,5 +1,3 @@
-# NPC: a gray church mouse
-
 ## Kill Log
 
 | Zone | Room | Count |

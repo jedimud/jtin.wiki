@@ -1,5 +1,3 @@
-# NPC: the sentry
-
 ## Kill Log
 
 | Zone | Room | Count |

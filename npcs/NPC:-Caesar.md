@@ -1,5 +1,3 @@
-# NPC: Caesar
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Ice Demon
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a Giant King
-
 ## Kill Log
 
 | Zone | Room | Count |

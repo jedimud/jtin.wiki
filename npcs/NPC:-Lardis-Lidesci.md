@@ -1,5 +1,3 @@
-# NPC: Lardis Lidesci
-
 ## Kill Log
 
 | Zone | Room | Count |

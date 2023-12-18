@@ -1,5 +1,3 @@
-# NPC: Froboz's shopkeeper
-
 ## Kill Log
 
 | Zone | Room | Count |

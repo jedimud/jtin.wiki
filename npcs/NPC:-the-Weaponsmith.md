@@ -1,5 +1,3 @@
-# NPC: the Weaponsmith
-
 ## Kill Log
 
 | Zone | Room | Count |

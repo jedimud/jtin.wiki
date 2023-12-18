@@ -1,5 +1,3 @@
-# NPC: the Imperial Probe Droid
-
 ## Kill Log
 
 | Zone | Room | Count |

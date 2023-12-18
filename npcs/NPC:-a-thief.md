@@ -1,5 +1,3 @@
-# NPC: a thief
-
 ## Kill Log
 
 | Zone | Room | Count |

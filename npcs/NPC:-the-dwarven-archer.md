@@ -1,5 +1,3 @@
-# NPC: the dwarven archer
-
 ## Kill Log
 
 | Zone | Room | Count |

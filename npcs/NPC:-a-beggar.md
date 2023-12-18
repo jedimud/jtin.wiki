@@ -1,5 +1,3 @@
-# NPC: a beggar
-
 ## Kill Log
 
 | Zone | Room | Count |

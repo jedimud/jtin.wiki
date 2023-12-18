@@ -1,5 +1,3 @@
-# NPC: Disease
-
 ## Kill Log
 
 | Zone | Room | Count |

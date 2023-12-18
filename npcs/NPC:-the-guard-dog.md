@@ -1,5 +1,3 @@
-# NPC: the guard dog
-
 ## Kill Log
 
 | Zone | Room | Count |

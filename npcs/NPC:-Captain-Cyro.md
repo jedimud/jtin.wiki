@@ -1,5 +1,3 @@
-# NPC: Captain Cyro
-
 ## Kill Log
 
 | Zone | Room | Count |

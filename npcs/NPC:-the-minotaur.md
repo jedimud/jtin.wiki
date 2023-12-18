@@ -1,5 +1,3 @@
-# NPC: the minotaur
-
 ## Kill Log
 
 | Zone | Room | Count |

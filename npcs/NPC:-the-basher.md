@@ -1,5 +1,3 @@
-# NPC: the basher
-
 ## Kill Log
 
 | Zone | Room | Count |

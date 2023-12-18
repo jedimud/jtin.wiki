@@ -1,5 +1,3 @@
-# NPC: Brother Richter
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Elias Sengge
-
 ## Kill Log
 
 | Zone | Room | Count |

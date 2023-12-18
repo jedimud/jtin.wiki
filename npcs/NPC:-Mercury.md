@@ -1,5 +1,3 @@
-# NPC: Mercury
-
 ## Kill Log
 
 | Zone | Room | Count |

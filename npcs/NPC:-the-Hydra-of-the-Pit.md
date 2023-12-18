@@ -1,5 +1,3 @@
-# NPC: the Hydra of the Pit
-
 ## Kill Log
 
 | Zone | Room | Count |

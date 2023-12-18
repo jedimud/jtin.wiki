@@ -1,5 +1,3 @@
-# NPC: Alten Stulwig
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Vanyel Dreta
-
 ## Kill Log
 
 | Zone | Room | Count |

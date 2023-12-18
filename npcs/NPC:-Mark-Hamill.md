@@ -1,5 +1,3 @@
-# NPC: Mark Hamill
-
 ## Kill Log
 
 | Zone | Room | Count |

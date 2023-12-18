@@ -1,5 +1,3 @@
-# NPC: a slave trader
-
 ## Kill Log
 
 | Zone | Room | Count |

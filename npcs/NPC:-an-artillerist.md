@@ -1,5 +1,3 @@
-# NPC: an artillerist
-
 ## Kill Log
 
 | Zone | Room | Count |

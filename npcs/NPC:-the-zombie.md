@@ -1,5 +1,3 @@
-# NPC: the zombie
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: King Evelake
-
 ## Kill Log
 
 | Zone | Room | Count |

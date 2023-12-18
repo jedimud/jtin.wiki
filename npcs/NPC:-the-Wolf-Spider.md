@@ -1,5 +1,3 @@
-# NPC: the Wolf Spider
-
 ## Kill Log
 
 | Zone | Room | Count |

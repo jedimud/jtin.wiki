@@ -1,5 +1,3 @@
-# NPC: the Imperial guard
-
 ## Kill Log
 
 | Zone | Room | Count |

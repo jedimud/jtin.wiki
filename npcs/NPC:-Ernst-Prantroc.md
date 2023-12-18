@@ -1,5 +1,3 @@
-# NPC: Ernst Prantroc
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Wendy
-
 ## Kill Log
 
 | Zone | Room | Count |

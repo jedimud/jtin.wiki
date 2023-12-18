@@ -1,5 +1,3 @@
-# NPC: the Soul Devourer
-
 ## Kill Log
 
 | Zone | Room | Count |

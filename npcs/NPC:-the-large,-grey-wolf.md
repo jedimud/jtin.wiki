@@ -1,5 +1,3 @@
-# NPC: the large, grey wolf
-
 ## Kill Log
 
 | Zone | Room | Count |

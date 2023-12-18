@@ -1,5 +1,3 @@
-# NPC: the giant
-
 ## Kill Log
 
 | Zone | Room | Count |

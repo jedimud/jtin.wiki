@@ -1,5 +1,3 @@
-# NPC: the number 4
-
 ## Kill Log
 
 | Zone | Room | Count |

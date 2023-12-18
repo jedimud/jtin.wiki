@@ -1,5 +1,3 @@
-# NPC: a barred guardian owl
-
 ## Kill Log
 
 | Zone | Room | Count |

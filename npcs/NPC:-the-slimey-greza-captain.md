@@ -1,5 +1,3 @@
-# NPC: the slimey greza captain
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the bailiff
-
 ## Kill Log
 
 | Zone | Room | Count |

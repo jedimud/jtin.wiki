@@ -1,5 +1,3 @@
-# NPC: the number 8
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Brigit
-
 ## Kill Log
 
 | Zone | Room | Count |

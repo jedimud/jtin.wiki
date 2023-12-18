@@ -1,5 +1,3 @@
-# NPC: Barkley
-
 ## Kill Log
 
 | Zone | Room | Count |

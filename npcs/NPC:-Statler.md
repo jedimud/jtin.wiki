@@ -1,5 +1,3 @@
-# NPC: Statler
-
 ## Kill Log
 
 | Zone | Room | Count |

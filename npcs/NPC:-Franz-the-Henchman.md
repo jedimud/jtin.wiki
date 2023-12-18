@@ -1,5 +1,3 @@
-# NPC: Franz the Henchman
-
 ## Kill Log
 
 | Zone | Room | Count |

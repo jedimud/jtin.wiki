@@ -1,5 +1,3 @@
-# NPC: the Arm
-
 ## Kill Log
 
 | Zone | Room | Count |

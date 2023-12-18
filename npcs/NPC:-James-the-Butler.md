@@ -1,5 +1,3 @@
-# NPC: James the Butler
-
 ## Kill Log
 
 | Zone | Room | Count |

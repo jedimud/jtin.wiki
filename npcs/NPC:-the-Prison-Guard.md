@@ -1,5 +1,3 @@
-# NPC: the Prison Guard
-
 ## Kill Log
 
 | Zone | Room | Count |

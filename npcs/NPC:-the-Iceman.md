@@ -1,5 +1,3 @@
-# NPC: the Iceman
-
 ## Kill Log
 
 | Zone | Room | Count |

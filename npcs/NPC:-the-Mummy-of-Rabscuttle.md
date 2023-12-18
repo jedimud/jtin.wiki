@@ -1,5 +1,3 @@
-# NPC: the Mummy of Rabscuttle
-
 ## Kill Log
 
 | Zone | Room | Count |

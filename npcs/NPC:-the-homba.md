@@ -1,5 +1,3 @@
-# NPC: the homba
-
 ## Kill Log
 
 | Zone | Room | Count |

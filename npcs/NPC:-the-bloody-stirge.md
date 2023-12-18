@@ -1,5 +1,3 @@
-# NPC: the bloody stirge
-
 ## Kill Log
 
 | Zone | Room | Count |

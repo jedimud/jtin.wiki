@@ -1,5 +1,3 @@
-# NPC: the AntiPaladin Guard
-
 ## Kill Log
 
 | Zone | Room | Count |

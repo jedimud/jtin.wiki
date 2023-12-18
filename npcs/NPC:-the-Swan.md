@@ -1,5 +1,3 @@
-# NPC: the Swan
-
 ## Kill Log
 
 | Zone | Room | Count |

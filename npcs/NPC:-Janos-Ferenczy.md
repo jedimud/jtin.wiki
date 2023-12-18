@@ -1,5 +1,3 @@
-# NPC: Janos Ferenczy
-
 ## Kill Log
 
 | Zone | Room | Count |

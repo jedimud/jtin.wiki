@@ -1,10 +1,10 @@
 ## Details:
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
-| 0 | `!rests` |  | `potion(hold)` | `[cure serious, sleep, cure light]` |
+| 0 | `!rests` |  | `potion(hold)` | `[sleep, cure light, cure serious]` |
 
 ## Tag Line:
-`a potion of resting: mL 0 !rests potion(hold) [cure serious, sleep, cure light]`
+`a potion of resting: mL 0 !rests potion(hold) [sleep, cure light, cure serious]`
 
 ## Sac Line:
 `a potion of resting: 0 sac`

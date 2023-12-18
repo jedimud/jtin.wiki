@@ -1,5 +1,3 @@
-# NPC: a blind eel
-
 ## Kill Log
 
 | Zone | Room | Count |

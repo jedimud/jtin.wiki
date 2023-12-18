@@ -1,5 +1,3 @@
-# NPC: the Enchanter
-
 ## Kill Log
 
 | Zone | Room | Count |

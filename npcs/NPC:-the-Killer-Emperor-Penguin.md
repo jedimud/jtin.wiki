@@ -1,5 +1,3 @@
-# NPC: the Killer Emperor Penguin
-
 ## Kill Log
 
 | Zone | Room | Count |

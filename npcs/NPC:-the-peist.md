@@ -1,5 +1,3 @@
-# NPC: the peist
-
 ## Kill Log
 
 | Zone | Room | Count |

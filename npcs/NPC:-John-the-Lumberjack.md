@@ -1,5 +1,3 @@
-# NPC: John the Lumberjack
-
 ## Kill Log
 
 | Zone | Room | Count |

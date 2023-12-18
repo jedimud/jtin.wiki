@@ -1,5 +1,3 @@
-# NPC: a Malogeist
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Leo
-
 ## Kill Log
 
 | Zone | Room | Count |

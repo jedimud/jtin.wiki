@@ -1,5 +1,3 @@
-# NPC: a woman
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the scrawny goat
-
 ## Kill Log
 
 | Zone | Room | Count |

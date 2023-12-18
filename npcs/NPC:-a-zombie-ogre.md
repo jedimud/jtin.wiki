@@ -1,5 +1,3 @@
-# NPC: a zombie ogre
-
 ## Kill Log
 
 | Zone | Room | Count |

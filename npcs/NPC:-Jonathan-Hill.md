@@ -1,5 +1,3 @@
-# NPC: Jonathan Hill
-
 ## Kill Log
 
 | Zone | Room | Count |

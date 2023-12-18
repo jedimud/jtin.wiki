@@ -1,5 +1,3 @@
-# NPC: the drone spider
-
 ## Kill Log
 
 | Zone | Room | Count |

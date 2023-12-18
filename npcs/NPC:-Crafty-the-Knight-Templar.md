@@ -1,5 +1,3 @@
-# NPC: Crafty the Knight Templar
-
 ## Kill Log
 
 | Zone | Room | Count |

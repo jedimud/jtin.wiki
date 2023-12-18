@@ -1,5 +1,3 @@
-# NPC: the Red Sash
-
 ## Kill Log
 
 | Zone | Room | Count |

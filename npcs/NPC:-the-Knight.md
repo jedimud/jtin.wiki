@@ -1,5 +1,3 @@
-# NPC: the knight
-
 ## Kill Log
 
 | Zone | Room | Count |

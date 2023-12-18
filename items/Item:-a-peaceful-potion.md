@@ -1,10 +1,10 @@
 ## Details:
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
-| 0 | `!rests` |  | `potion(hold)` | `[protection from good, invisible, protection from evil]` |
+| 0 | `!rests` |  | `potion(hold)` | `[protection from evil, invisible, protection from good]` |
 
 ## Tag Line:
-`a peaceful potion: mL 0 !rests potion(hold) [protection from good, invisible, protection from evil]`
+`a peaceful potion: mL 0 !rests potion(hold) [protection from evil, invisible, protection from good]`
 
 ## Sac Line:
 `a peaceful potion: 0 sac`

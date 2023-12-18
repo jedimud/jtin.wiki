@@ -1,5 +1,3 @@
-# NPC: the Dark Master
-
 ## Kill Log
 
 | Zone | Room | Count |

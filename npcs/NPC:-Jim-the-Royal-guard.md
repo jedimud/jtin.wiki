@@ -1,5 +1,3 @@
-# NPC: Jim the Royal guard
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Werith
-
 ## Kill Log
 
 | Zone | Room | Count |

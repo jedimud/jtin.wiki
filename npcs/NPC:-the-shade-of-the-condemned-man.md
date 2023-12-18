@@ -1,5 +1,3 @@
-# NPC: the shade of the condemned man
-
 ## Kill Log
 
 | Zone | Room | Count |

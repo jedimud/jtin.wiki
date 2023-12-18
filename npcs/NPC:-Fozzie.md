@@ -1,5 +1,3 @@
-# NPC: Fozzie
-
 ## Kill Log
 
 | Zone | Room | Count |

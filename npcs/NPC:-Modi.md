@@ -1,5 +1,3 @@
-# NPC: Modi
-
 ## Kill Log
 
 | Zone | Room | Count |

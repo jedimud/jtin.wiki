@@ -1,5 +1,3 @@
-# NPC: the greza chef
-
 ## Kill Log
 
 | Zone | Room | Count |

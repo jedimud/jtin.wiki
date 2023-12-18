@@ -1,5 +1,3 @@
-# NPC: Rhaft Schulz
-
 ## Kill Log
 
 | Zone | Room | Count |

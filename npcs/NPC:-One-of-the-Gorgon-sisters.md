@@ -1,5 +1,3 @@
-# NPC: One of the Gorgon sisters
-
 ## Kill Log
 
 | Zone | Room | Count |

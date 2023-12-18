@@ -1,5 +1,3 @@
-# NPC: a small ant
-
 ## Kill Log
 
 | Zone | Room | Count |

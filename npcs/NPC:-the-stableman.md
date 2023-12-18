@@ -1,5 +1,3 @@
-# NPC: the stableman
-
 ## Kill Log
 
 | Zone | Room | Count |

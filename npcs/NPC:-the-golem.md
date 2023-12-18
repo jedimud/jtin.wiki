@@ -1,5 +1,3 @@
-# NPC: the golem
-
 ## Kill Log
 
 | Zone | Room | Count |

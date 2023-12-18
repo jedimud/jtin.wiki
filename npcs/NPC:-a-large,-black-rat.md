@@ -1,5 +1,3 @@
-# NPC: a large, black rat
-
 ## Kill Log
 
 | Zone | Room | Count |

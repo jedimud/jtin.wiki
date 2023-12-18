@@ -1,5 +1,3 @@
-# NPC: Lady Amoli
-
 ## Kill Log
 
 | Zone | Room | Count |

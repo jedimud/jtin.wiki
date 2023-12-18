@@ -1,5 +1,3 @@
-# NPC: the Black Dragon
-
 ## Kill Log
 
 | Zone | Room | Count |

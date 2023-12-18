@@ -1,5 +1,3 @@
-# NPC: Holn Swiftblade
-
 ## Kill Log
 
 | Zone | Room | Count |

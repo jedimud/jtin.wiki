@@ -1,5 +1,3 @@
-# NPC: Molin Torcholder - High Priest of Vashanka
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Farmer Gamgee
-
 ## Kill Log
 
 | Zone | Room | Count |

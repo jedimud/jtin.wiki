@@ -1,5 +1,3 @@
-# NPC: the White Rook
-
 ## Kill Log
 
 | Zone | Room | Count |

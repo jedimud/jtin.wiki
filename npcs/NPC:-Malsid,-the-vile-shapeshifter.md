@@ -1,5 +1,3 @@
-# NPC: Malsid, the vile shapeshifter
-
 ## Kill Log
 
 | Zone | Room | Count |

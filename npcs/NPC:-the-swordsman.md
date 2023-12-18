@@ -1,5 +1,3 @@
-# NPC: the swordsman
-
 ## Kill Log
 
 | Zone | Room | Count |

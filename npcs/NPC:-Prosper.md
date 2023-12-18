@@ -1,5 +1,3 @@
-# NPC: Prosper
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the Spinagon
-
 ## Kill Log
 
 | Zone | Room | Count |

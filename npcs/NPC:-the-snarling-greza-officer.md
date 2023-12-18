@@ -1,5 +1,3 @@
-# NPC: the snarling greza officer
-
 ## Kill Log
 
 | Zone | Room | Count |

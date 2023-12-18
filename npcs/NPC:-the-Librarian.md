@@ -1,5 +1,3 @@
-# NPC: the Librarian
-
 ## Kill Log
 
 | Zone | Room | Count |

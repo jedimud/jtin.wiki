@@ -1,5 +1,3 @@
-# NPC: the White Queen
-
 ## Kill Log
 
 | Zone | Room | Count |

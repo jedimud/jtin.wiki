@@ -1,5 +1,3 @@
-# NPC: the Master Assassin
-
 ## Kill Log
 
 | Zone | Room | Count |

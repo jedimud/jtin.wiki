@@ -1,5 +1,3 @@
-# NPC: the Lurker Above
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Gage
-
 ## Kill Log
 
 | Zone | Room | Count |

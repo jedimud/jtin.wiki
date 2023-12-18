@@ -1,5 +1,3 @@
-# NPC: the wandering prophet
-
 ## Kill Log
 
 | Zone | Room | Count |

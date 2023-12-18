@@ -1,5 +1,3 @@
-# NPC: a dog
-
 ## Kill Log
 
 | Zone | Room | Count |

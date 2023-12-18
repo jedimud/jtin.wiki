@@ -1,5 +1,3 @@
-# NPC: the Pinball Wizard
-
 ## Kill Log
 
 | Zone | Room | Count |

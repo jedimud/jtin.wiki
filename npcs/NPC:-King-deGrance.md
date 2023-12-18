@@ -1,5 +1,3 @@
-# NPC: King deGrance
-
 ## Kill Log
 
 | Zone | Room | Count |

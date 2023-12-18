@@ -1,5 +1,3 @@
-# NPC: Kerang, the wild boy
-
 ## Kill Log
 
 | Zone | Room | Count |

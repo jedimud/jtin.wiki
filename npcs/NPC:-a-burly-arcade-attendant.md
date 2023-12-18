@@ -1,5 +1,3 @@
-# NPC: a burly arcade attendant
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: David
-
 ## Kill Log
 
 | Zone | Room | Count |

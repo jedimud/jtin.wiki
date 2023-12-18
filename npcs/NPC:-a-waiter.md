@@ -1,5 +1,3 @@
-# NPC: a waiter
-
 ## Kill Log
 
 | Zone | Room | Count |

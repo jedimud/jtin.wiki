@@ -1,5 +1,3 @@
-# NPC: Eshiay
-
 ## Kill Log
 
 | Zone | Room | Count |

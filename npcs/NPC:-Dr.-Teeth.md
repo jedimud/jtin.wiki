@@ -1,5 +1,3 @@
-# NPC: Dr. Teeth
-
 ## Kill Log
 
 | Zone | Room | Count |

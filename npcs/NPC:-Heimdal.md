@@ -1,5 +1,3 @@
-# NPC: Heimdal
-
 ## Kill Log
 
 | Zone | Room | Count |

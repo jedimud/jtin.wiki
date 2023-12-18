@@ -1,5 +1,3 @@
-# NPC: gnoll guard
-
 ## Kill Log
 
 | Zone | Room | Count |

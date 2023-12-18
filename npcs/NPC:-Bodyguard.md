@@ -1,5 +1,3 @@
-# NPC: Bodyguard
-
 ## Kill Log
 
 | Zone | Room | Count |

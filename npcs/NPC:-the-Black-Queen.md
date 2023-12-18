@@ -1,5 +1,3 @@
-# NPC: the Black Queen
-
 ## Kill Log
 
 | Zone | Room | Count |

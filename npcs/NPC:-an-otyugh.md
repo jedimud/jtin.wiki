@@ -1,5 +1,3 @@
-# NPC: an otyugh
-
 ## Kill Log
 
 | Zone | Room | Count |

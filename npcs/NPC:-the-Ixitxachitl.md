@@ -1,5 +1,3 @@
-# NPC: the Ixitxachitl
-
 ## Kill Log
 
 | Zone | Room | Count |

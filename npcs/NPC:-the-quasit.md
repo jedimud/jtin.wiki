@@ -1,5 +1,3 @@
-# NPC: the quasit
-
 ## Kill Log
 
 | Zone | Room | Count |

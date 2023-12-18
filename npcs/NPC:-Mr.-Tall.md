@@ -1,5 +1,3 @@
-# NPC: Mr. Tall
-
 ## Kill Log
 
 | Zone | Room | Count |

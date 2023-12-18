@@ -1,5 +1,3 @@
-# NPC: the shade of one who committed suicide
-
 ## Kill Log
 
 | Zone | Room | Count |

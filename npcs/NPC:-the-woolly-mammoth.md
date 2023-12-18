@@ -1,5 +1,3 @@
-# NPC: the woolly mammoth
-
 ## Kill Log
 
 | Zone | Room | Count |

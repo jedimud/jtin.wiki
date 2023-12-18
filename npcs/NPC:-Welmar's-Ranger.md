@@ -1,5 +1,3 @@
-# NPC: Welmar's Ranger
-
 ## Kill Log
 
 | Zone | Room | Count |

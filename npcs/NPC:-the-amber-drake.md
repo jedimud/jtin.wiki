@@ -1,5 +1,3 @@
-# NPC: the amber drake
-
 ## Kill Log
 
 | Zone | Room | Count |

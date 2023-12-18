@@ -1,5 +1,3 @@
-# NPC: Guildmaster Sashimi
-
 ## Kill Log
 
 | Zone | Room | Count |

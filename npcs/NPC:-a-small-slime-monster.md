@@ -1,5 +1,3 @@
-# NPC: a small slime monster
-
 ## Kill Log
 
 | Zone | Room | Count |

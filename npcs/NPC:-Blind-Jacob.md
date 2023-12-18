@@ -1,5 +1,3 @@
-# NPC: Blind Jacob
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the cute mink
-
 ## Kill Log
 
 | Zone | Room | Count |

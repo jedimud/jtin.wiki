@@ -1,5 +1,3 @@
-# NPC: the retired wizard French
-
 ## Kill Log
 
 | Zone | Room | Count |

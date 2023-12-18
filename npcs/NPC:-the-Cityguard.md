@@ -1,5 +1,3 @@
-# NPC: the Cityguard
-
 ## Kill Log
 
 | Zone | Room | Count |

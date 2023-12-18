@@ -1,5 +1,3 @@
-# NPC: Filthy
-
 ## Kill Log
 
 | Zone | Room | Count |

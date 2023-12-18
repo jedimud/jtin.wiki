@@ -1,5 +1,3 @@
-# NPC: the shade of a Greek Soldier
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the Banker
-
 ## Kill Log
 
 | Zone | Room | Count |

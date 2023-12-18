@@ -1,5 +1,3 @@
-# NPC: a bearded lady
-
 ## Kill Log
 
 | Zone | Room | Count |

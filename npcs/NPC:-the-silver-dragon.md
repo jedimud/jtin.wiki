@@ -1,5 +1,3 @@
-# NPC: the silver dragon
-
 ## Kill Log
 
 | Zone | Room | Count |

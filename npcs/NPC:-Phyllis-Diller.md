@@ -1,5 +1,3 @@
-# NPC: Phyllis Diller
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a carrier pigeon
-
 ## Kill Log
 
 | Zone | Room | Count |

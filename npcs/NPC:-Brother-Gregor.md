@@ -1,5 +1,3 @@
-# NPC: Brother Gregor
-
 ## Kill Log
 
 | Zone | Room | Count |

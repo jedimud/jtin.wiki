@@ -1,5 +1,3 @@
-# NPC: Hanz the Henchman
-
 ## Kill Log
 
 | Zone | Room | Count |

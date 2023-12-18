@@ -1,5 +1,3 @@
-# NPC: a beastly fido
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a Jaculi
-
 ## Kill Log
 
 | Zone | Room | Count |

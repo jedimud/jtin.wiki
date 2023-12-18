@@ -1,5 +1,3 @@
-# NPC: Punketah
-
 ## Kill Log
 
 | Zone | Room | Count |

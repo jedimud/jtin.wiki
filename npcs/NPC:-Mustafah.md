@@ -1,5 +1,3 @@
-# NPC: Mustafah
-
 ## Kill Log
 
 | Zone | Room | Count |

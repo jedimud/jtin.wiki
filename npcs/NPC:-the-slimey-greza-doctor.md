@@ -1,5 +1,3 @@
-# NPC: the slimey greza doctor
-
 ## Kill Log
 
 | Zone | Room | Count |

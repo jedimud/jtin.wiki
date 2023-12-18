@@ -1,5 +1,3 @@
-# NPC: Aries
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Taurus
-
 ## Kill Log
 
 | Zone | Room | Count |

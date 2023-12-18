@@ -1,5 +1,3 @@
-# NPC: the tribal Chief
-
 ## Kill Log
 
 | Zone | Room | Count |

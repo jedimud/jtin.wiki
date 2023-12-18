@@ -1,5 +1,3 @@
-# NPC: a courageous Antipaladin
-
 ## Kill Log
 
 | Zone | Room | Count |

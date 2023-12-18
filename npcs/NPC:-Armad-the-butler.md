@@ -1,5 +1,3 @@
-# NPC: Armad the butler
-
 ## Kill Log
 
 | Zone | Room | Count |

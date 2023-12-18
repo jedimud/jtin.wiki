@@ -1,5 +1,3 @@
-# NPC: Han Solo
-
 ## Kill Log
 
 | Zone | Room | Count |

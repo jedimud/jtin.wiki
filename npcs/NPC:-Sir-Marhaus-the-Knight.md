@@ -1,5 +1,3 @@
-# NPC: Sir Marhaus the Knight
-
 ## Kill Log
 
 | Zone | Room | Count |

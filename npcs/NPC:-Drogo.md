@@ -1,5 +1,3 @@
-# NPC: Drogo
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Phil
-
 ## Kill Log
 
 | Zone | Room | Count |

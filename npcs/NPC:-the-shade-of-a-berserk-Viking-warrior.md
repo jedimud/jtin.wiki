@@ -1,5 +1,3 @@
-# NPC: the shade of a berserk Viking warrior
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Stilcho
-
 ## Kill Log
 
 | Zone | Room | Count |

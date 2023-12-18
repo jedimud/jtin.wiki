@@ -1,5 +1,3 @@
-# NPC: a drunk sailor
-
 ## Kill Log
 
 | Zone | Room | Count |

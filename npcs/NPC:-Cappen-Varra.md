@@ -1,5 +1,3 @@
-# NPC: Cappen Varra
-
 ## Kill Log
 
 | Zone | Room | Count |

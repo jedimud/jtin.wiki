@@ -1,5 +1,3 @@
-# NPC: the mighty Hercules
-
 ## Kill Log
 
 | Zone | Room | Count |

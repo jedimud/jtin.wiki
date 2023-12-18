@@ -1,5 +1,3 @@
-# NPC: a black robed apprentice
-
 ## Kill Log
 
 | Zone | Room | Count |

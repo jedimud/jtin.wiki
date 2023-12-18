@@ -1,5 +1,3 @@
-# NPC: Telemachus
-
 ## Kill Log
 
 | Zone | Room | Count |

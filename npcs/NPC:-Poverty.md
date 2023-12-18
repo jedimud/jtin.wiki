@@ -1,5 +1,3 @@
-# NPC: Poverty
-
 ## Kill Log
 
 | Zone | Room | Count |

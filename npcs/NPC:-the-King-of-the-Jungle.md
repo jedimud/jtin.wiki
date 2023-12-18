@@ -1,5 +1,3 @@
-# NPC: the King of the Jungle
-
 ## Kill Log
 
 | Zone | Room | Count |

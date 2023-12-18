@@ -1,5 +1,3 @@
-# NPC: the ghost of a maid
-
 ## Kill Log
 
 | Zone | Room | Count |

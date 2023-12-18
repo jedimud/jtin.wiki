@@ -1,5 +1,3 @@
-# NPC: the giant little boy
-
 ## Kill Log
 
 | Zone | Room | Count |

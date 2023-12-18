@@ -1,5 +1,3 @@
-# NPC: Geyron's Dog
-
 ## Kill Log
 
 | Zone | Room | Count |

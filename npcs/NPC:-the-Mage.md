@@ -1,5 +1,3 @@
-# NPC: the mage
-
 ## Kill Log
 
 | Zone | Room | Count |

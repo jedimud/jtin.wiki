@@ -1,5 +1,3 @@
-# NPC: a young native boy
-
 ## Kill Log
 
 | Zone | Room | Count |

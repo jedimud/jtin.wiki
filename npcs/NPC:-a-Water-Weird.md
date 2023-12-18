@@ -1,5 +1,3 @@
-# NPC: a Water Weird
-
 ## Kill Log
 
 | Zone | Room | Count |

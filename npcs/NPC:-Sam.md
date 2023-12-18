@@ -1,5 +1,3 @@
-# NPC: Sam
-
 ## Kill Log
 
 | Zone | Room | Count |

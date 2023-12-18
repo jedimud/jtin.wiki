@@ -1,5 +1,3 @@
-# NPC: the skinny kid
-
 ## Kill Log
 
 | Zone | Room | Count |

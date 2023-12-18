@@ -1,5 +1,3 @@
-# NPC: the drow priestess
-
 ## Kill Log
 
 | Zone | Room | Count |

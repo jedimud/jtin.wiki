@@ -1,5 +1,3 @@
-# NPC: the shifty-eyed man
-
 ## Kill Log
 
 | Zone | Room | Count |

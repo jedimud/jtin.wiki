@@ -1,5 +1,3 @@
-# NPC: the Duckling
-
 ## Kill Log
 
 | Zone | Room | Count |

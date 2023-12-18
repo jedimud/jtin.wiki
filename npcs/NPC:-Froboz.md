@@ -1,5 +1,3 @@
-# NPC: Froboz
-
 ## Kill Log
 
 | Zone | Room | Count |

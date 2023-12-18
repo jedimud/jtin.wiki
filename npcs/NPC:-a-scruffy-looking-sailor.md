@@ -1,5 +1,3 @@
-# NPC: a scruffy looking sailor
-
 ## Kill Log
 
 | Zone | Room | Count |

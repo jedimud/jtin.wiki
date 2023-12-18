@@ -1,5 +1,3 @@
-# NPC: Salmoneus, the master of the Circle of the Tempest
-
 ## Kill Log
 
 | Zone | Room | Count |

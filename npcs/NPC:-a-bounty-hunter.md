@@ -1,5 +1,3 @@
-# NPC: a bounty hunter
-
 ## Kill Log
 
 | Zone | Room | Count |

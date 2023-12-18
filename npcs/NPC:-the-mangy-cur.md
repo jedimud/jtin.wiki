@@ -1,5 +1,3 @@
-# NPC: the mangy cur
-
 ## Kill Log
 
 | Zone | Room | Count |

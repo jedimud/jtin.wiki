@@ -1,5 +1,3 @@
-# NPC: a gladiator
-
 ## Kill Log
 
 | Zone | Room | Count |

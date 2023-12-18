@@ -1,5 +1,3 @@
-# NPC: a ghost
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Bishop Ambrose
-
 ## Kill Log
 
 | Zone | Room | Count |

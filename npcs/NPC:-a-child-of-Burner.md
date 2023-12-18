@@ -1,5 +1,3 @@
-# NPC: a child of Burner
-
 ## Kill Log
 
 | Zone | Room | Count |

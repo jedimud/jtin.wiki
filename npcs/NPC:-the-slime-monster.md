@@ -1,5 +1,3 @@
-# NPC: the slime monster
-
 ## Kill Log
 
 | Zone | Room | Count |

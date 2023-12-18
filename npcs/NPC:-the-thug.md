@@ -1,5 +1,3 @@
-# NPC: the thug
-
 ## Kill Log
 
 | Zone | Room | Count |

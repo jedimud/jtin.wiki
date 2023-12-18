@@ -1,5 +1,3 @@
-# NPC: Paul
-
 ## Kill Log
 
 | Zone | Room | Count |

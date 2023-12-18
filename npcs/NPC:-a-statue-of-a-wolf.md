@@ -1,5 +1,3 @@
-# NPC: a statue of a wolf
-
 ## Kill Log
 
 | Zone | Room | Count |

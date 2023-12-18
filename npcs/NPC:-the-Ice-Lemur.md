@@ -1,5 +1,3 @@
-# NPC: the Ice Lemur
-
 ## Kill Log
 
 | Zone | Room | Count |

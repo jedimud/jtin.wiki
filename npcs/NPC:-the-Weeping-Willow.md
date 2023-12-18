@@ -1,5 +1,3 @@
-# NPC: the Weeping Willow
-
 ## Kill Log
 
 | Zone | Room | Count |

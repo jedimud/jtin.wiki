@@ -1,5 +1,3 @@
-# NPC: Boris Dragosani
-
 ## Kill Log
 
 | Zone | Room | Count |

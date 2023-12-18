@@ -1,5 +1,3 @@
-# NPC: Rowlf
-
 ## Kill Log
 
 | Zone | Room | Count |

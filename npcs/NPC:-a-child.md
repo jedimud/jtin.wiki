@@ -1,5 +1,3 @@
-# NPC: a child
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Raphael
-
 ## Kill Log
 
 | Zone | Room | Count |

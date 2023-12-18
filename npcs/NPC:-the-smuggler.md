@@ -1,5 +1,3 @@
-# NPC: the smuggler
-
 ## Kill Log
 
 | Zone | Room | Count |

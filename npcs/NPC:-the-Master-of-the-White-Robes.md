@@ -1,5 +1,3 @@
-# NPC: the Master of the White Robes
-
 ## Kill Log
 
 | Zone | Room | Count |

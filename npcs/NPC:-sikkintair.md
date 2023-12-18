@@ -1,5 +1,3 @@
-# NPC: sikkintair
-
 ## Kill Log
 
 | Zone | Room | Count |

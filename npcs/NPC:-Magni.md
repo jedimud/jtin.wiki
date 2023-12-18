@@ -1,5 +1,3 @@
-# NPC: Magni
-
 ## Kill Log
 
 | Zone | Room | Count |

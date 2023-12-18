@@ -1,5 +1,3 @@
-# NPC: the goblin chief
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Donner
-
 ## Kill Log
 
 | Zone | Room | Count |

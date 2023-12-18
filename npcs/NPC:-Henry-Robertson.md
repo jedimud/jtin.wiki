@@ -1,5 +1,3 @@
-# NPC: Henry Robertson
-
 ## Kill Log
 
 | Zone | Room | Count |

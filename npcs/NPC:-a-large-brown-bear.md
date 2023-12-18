@@ -1,5 +1,3 @@
-# NPC: a large brown bear
-
 ## Kill Log
 
 | Zone | Room | Count |

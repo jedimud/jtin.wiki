@@ -1,5 +1,3 @@
-# NPC: Libra
-
 ## Kill Log
 
 | Zone | Room | Count |

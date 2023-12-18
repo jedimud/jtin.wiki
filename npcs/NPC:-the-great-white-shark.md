@@ -1,5 +1,3 @@
-# NPC: the great white shark
-
 ## Kill Log
 
 | Zone | Room | Count |

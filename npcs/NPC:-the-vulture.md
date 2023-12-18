@@ -1,5 +1,3 @@
-# NPC: the vulture
-
 ## Kill Log
 
 | Zone | Room | Count |

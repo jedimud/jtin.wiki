@@ -1,5 +1,3 @@
-# NPC: Alerka
-
 ## Kill Log
 
 | Zone | Room | Count |

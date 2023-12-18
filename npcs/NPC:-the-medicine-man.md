@@ -1,5 +1,3 @@
-# NPC: the medicine man
-
 ## Kill Log
 
 | Zone | Room | Count |

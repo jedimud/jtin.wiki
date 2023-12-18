@@ -1,5 +1,3 @@
-# NPC: Titus Andronicus
-
 ## Kill Log
 
 | Zone | Room | Count |

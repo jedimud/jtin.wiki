@@ -1,5 +1,3 @@
-# NPC: a lost and tortured soul
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a grump
-
 ## Kill Log
 
 | Zone | Room | Count |

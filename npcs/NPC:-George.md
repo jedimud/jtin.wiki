@@ -1,5 +1,3 @@
-# NPC: George
-
 ## Kill Log
 
 | Zone | Room | Count |

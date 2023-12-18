@@ -1,5 +1,3 @@
-# NPC: master Zay
-
 ## Kill Log
 
 | Zone | Room | Count |

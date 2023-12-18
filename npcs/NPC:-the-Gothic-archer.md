@@ -1,5 +1,3 @@
-# NPC: the Gothic archer
-
 ## Kill Log
 
 | Zone | Room | Count |

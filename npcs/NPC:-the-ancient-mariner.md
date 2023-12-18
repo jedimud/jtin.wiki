@@ -1,5 +1,3 @@
-# NPC: the ancient mariner
-
 ## Kill Log
 
 | Zone | Room | Count |

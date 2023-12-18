@@ -1,5 +1,3 @@
-# NPC: an Earth Elemental
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a fish
-
 ## Kill Log
 
 | Zone | Room | Count |

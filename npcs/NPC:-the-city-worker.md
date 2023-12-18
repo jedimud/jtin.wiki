@@ -1,5 +1,3 @@
-# NPC: the city worker
-
 ## Kill Log
 
 | Zone | Room | Count |

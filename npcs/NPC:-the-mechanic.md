@@ -1,5 +1,3 @@
-# NPC: the mechanic
-
 ## Kill Log
 
 | Zone | Room | Count |

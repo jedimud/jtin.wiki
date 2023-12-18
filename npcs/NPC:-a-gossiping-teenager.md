@@ -1,5 +1,3 @@
-# NPC: a gossiping teenager
-
 ## Kill Log
 
 | Zone | Room | Count |

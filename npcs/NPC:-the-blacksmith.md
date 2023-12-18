@@ -1,5 +1,3 @@
-# NPC: the blacksmith
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Gonzo
-
 ## Kill Log
 
 | Zone | Room | Count |

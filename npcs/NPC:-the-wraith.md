@@ -1,5 +1,3 @@
-# NPC: the wraith
-
 ## Kill Log
 
 | Zone | Room | Count |

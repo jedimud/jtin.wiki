@@ -1,5 +1,3 @@
-# NPC: Eric the Red
-
 ## Kill Log
 
 | Zone | Room | Count |

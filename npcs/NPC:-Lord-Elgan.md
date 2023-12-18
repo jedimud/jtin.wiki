@@ -1,5 +1,3 @@
-# NPC: Lord Elgan
-
 ## Kill Log
 
 | Zone | Room | Count |

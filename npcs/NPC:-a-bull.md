@@ -1,5 +1,3 @@
-# NPC: a bull
-
 ## Kill Log
 
 | Zone | Room | Count |

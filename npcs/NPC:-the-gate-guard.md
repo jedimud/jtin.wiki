@@ -1,5 +1,3 @@
-# NPC: the gate guard
-
 ## Kill Log
 
 | Zone | Room | Count |

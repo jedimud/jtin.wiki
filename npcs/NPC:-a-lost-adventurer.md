@@ -1,5 +1,3 @@
-# NPC: a lost adventurer
-
 ## Kill Log
 
 | Zone | Room | Count |

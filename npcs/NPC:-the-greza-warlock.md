@@ -1,5 +1,3 @@
-# NPC: the greza warlock
-
 ## Kill Log
 
 | Zone | Room | Count |

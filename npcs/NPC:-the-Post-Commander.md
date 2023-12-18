@@ -1,5 +1,3 @@
-# NPC: the Post Commander
-
 ## Kill Log
 
 | Zone | Room | Count |

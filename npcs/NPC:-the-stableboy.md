@@ -1,5 +1,3 @@
-# NPC: the stableboy
-
 ## Kill Log
 
 | Zone | Room | Count |

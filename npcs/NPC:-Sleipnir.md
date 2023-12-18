@@ -1,5 +1,3 @@
-# NPC: Sleipnir
-
 ## Kill Log
 
 | Zone | Room | Count |

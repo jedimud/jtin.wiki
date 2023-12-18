@@ -1,5 +1,3 @@
-# NPC: a young warrior
-
 ## Kill Log
 
 | Zone | Room | Count |

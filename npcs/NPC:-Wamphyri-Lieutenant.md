@@ -1,5 +1,3 @@
-# NPC: Wamphyri Lieutenant
-
 ## Kill Log
 
 | Zone | Room | Count |

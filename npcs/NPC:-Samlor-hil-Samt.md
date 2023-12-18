@@ -1,5 +1,3 @@
-# NPC: Samlor hil Samt
-
 ## Kill Log
 
 | Zone | Room | Count |

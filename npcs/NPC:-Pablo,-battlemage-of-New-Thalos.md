@@ -1,5 +1,3 @@
-# NPC: Pablo, battlemage of New Thalos
-
 ## Kill Log
 
 | Zone | Room | Count |

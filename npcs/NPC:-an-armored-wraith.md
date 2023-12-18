@@ -1,5 +1,3 @@
-# NPC: an armored wraith
-
 ## Kill Log
 
 | Zone | Room | Count |

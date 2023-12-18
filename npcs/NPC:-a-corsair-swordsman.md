@@ -1,5 +1,3 @@
-# NPC: a corsair swordsman
-
 ## Kill Log
 
 | Zone | Room | Count |

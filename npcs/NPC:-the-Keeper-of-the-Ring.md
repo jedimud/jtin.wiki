@@ -1,5 +1,3 @@
-# NPC: the Keeper of the Ring
-
 ## Kill Log
 
 | Zone | Room | Count |

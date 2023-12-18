@@ -1,5 +1,3 @@
-# NPC: the stone golem
-
 ## Kill Log
 
 | Zone | Room | Count |

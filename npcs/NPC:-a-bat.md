@@ -1,5 +1,3 @@
-# NPC: a bat
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the gray dwarf
-
 ## Kill Log
 
 | Zone | Room | Count |

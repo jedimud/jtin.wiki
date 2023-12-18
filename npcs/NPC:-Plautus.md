@@ -1,5 +1,3 @@
-# NPC: Plautus
-
 ## Kill Log
 
 | Zone | Room | Count |

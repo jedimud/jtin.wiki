@@ -1,5 +1,3 @@
-# NPC: Discord
-
 ## Kill Log
 
 | Zone | Room | Count |

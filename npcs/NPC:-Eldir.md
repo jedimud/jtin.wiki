@@ -1,5 +1,3 @@
-# NPC: Eldir
-
 ## Kill Log
 
 | Zone | Room | Count |

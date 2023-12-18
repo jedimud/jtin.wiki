@@ -1,5 +1,3 @@
-# NPC: the huge, green dragon
-
 ## Kill Log
 
 | Zone | Room | Count |

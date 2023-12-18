@@ -1,5 +1,3 @@
-# NPC: the drunk
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: an oversized rodent
-
 ## Kill Log
 
 | Zone | Room | Count |

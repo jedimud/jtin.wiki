@@ -1,5 +1,3 @@
-# NPC: the Gothic foot soldier
-
 ## Kill Log
 
 | Zone | Room | Count |

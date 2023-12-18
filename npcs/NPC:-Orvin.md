@@ -1,5 +1,3 @@
-# NPC: Orvin
-
 ## Kill Log
 
 | Zone | Room | Count |

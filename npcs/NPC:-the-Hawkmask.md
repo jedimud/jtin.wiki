@@ -1,5 +1,3 @@
-# NPC: the Hawkmask
-
 ## Kill Log
 
 | Zone | Room | Count |

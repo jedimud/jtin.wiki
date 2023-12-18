@@ -1,5 +1,3 @@
-# NPC: the Sexton
-
 ## Kill Log
 
 | Zone | Room | Count |

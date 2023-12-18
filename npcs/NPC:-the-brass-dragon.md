@@ -1,5 +1,3 @@
-# NPC: the brass dragon
-
 ## Kill Log
 
 | Zone | Room | Count |

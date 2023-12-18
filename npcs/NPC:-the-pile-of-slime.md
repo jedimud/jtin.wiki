@@ -1,5 +1,3 @@
-# NPC: the pile of slime
-
 ## Kill Log
 
 | Zone | Room | Count |

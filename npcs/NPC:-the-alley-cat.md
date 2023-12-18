@@ -1,5 +1,3 @@
-# NPC: the alley cat
-
 ## Kill Log
 
 | Zone | Room | Count |

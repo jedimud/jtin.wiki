@@ -1,5 +1,3 @@
-# NPC: Rizzo the rat
-
 ## Kill Log
 
 | Zone | Room | Count |

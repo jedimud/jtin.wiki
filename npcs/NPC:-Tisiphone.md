@@ -1,5 +1,3 @@
-# NPC: Tisiphone
-
 ## Kill Log
 
 | Zone | Room | Count |

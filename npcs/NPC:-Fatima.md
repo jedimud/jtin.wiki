@@ -1,5 +1,3 @@
-# NPC: Fatima
-
 ## Kill Log
 
 | Zone | Room | Count |

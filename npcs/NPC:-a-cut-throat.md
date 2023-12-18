@@ -1,5 +1,3 @@
-# NPC: a cut-throat
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the large black droid
-
 ## Kill Log
 
 | Zone | Room | Count |

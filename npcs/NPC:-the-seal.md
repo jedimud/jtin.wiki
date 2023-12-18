@@ -1,5 +1,3 @@
-# NPC: the seal
-
 ## Kill Log
 
 | Zone | Room | Count |

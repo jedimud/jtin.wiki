@@ -1,5 +1,3 @@
-# NPC: a toy soldier
-
 ## Kill Log
 
 | Zone | Room | Count |

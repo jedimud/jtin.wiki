@@ -1,5 +1,3 @@
-# NPC: Big Bird
-
 ## Kill Log
 
 | Zone | Room | Count |

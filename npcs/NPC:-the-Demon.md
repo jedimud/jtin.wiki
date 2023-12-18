@@ -1,5 +1,3 @@
-# NPC: the Demon
-
 ## Kill Log
 
 | Zone | Room | Count |

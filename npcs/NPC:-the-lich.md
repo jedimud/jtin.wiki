@@ -1,5 +1,3 @@
-# NPC: the lich
-
 ## Kill Log
 
 | Zone | Room | Count |

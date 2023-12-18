@@ -1,5 +1,3 @@
-# NPC: the lamia
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the goblin warrior
-
 ## Kill Log
 
 | Zone | Room | Count |

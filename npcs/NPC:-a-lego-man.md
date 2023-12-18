@@ -1,5 +1,3 @@
-# NPC: a lego man
-
 ## Kill Log
 
 | Zone | Room | Count |

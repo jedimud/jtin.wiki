@@ -1,5 +1,3 @@
-# NPC: Ernie
-
 ## Kill Log
 
 | Zone | Room | Count |

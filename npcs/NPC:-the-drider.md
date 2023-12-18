@@ -1,5 +1,3 @@
-# NPC: the drider
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Jazz Simmons
-
 ## Kill Log
 
 | Zone | Room | Count |

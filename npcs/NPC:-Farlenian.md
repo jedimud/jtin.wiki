@@ -1,5 +1,3 @@
-# NPC: Farlenian
-
 ## Kill Log
 
 | Zone | Room | Count |

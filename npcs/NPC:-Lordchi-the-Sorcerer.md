@@ -1,5 +1,3 @@
-# NPC: Lordchi the Sorcerer
-
 ## Kill Log
 
 | Zone | Room | Count |

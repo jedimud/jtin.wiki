@@ -1,5 +1,3 @@
-# NPC: a Sohei Monk
-
 ## Kill Log
 
 | Zone | Room | Count |

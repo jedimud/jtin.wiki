@@ -1,5 +1,3 @@
-# NPC: the huge, poisonous spider
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the Count
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a dwarven worker
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a poisonous snake
-
 ## Kill Log
 
 | Zone | Room | Count |

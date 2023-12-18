@@ -1,5 +1,3 @@
-# NPC: General Woundwort
-
 ## Kill Log
 
 | Zone | Room | Count |

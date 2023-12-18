@@ -1,5 +1,3 @@
-# NPC: Sir Lancelot
-
 ## Kill Log
 
 | Zone | Room | Count |

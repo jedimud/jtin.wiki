@@ -1,5 +1,3 @@
-# NPC: the mako shark
-
 ## Kill Log
 
 | Zone | Room | Count |

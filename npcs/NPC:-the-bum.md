@@ -1,5 +1,3 @@
-# NPC: the bum
-
 ## Kill Log
 
 | Zone | Room | Count |

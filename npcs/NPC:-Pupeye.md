@@ -1,5 +1,3 @@
-# NPC: Pupeye
-
 ## Kill Log
 
 | Zone | Room | Count |

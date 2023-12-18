@@ -1,5 +1,3 @@
-# NPC: the mud beast
-
 ## Kill Log
 
 | Zone | Room | Count |

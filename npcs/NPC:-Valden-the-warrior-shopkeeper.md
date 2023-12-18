@@ -1,5 +1,3 @@
-# NPC: Valden the warrior shopkeeper
-
 ## Kill Log
 
 | Zone | Room | Count |

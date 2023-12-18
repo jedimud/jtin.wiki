@@ -1,5 +1,3 @@
-# NPC: the chief engineer
-
 ## Kill Log
 
 | Zone | Room | Count |

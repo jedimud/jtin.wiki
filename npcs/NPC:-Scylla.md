@@ -1,5 +1,3 @@
-# NPC: Scylla
-
 ## Kill Log
 
 | Zone | Room | Count |

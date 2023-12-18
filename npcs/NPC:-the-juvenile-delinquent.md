@@ -1,5 +1,3 @@
-# NPC: the juvenile delinquent
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Lapatwen
-
 ## Kill Log
 
 | Zone | Room | Count |

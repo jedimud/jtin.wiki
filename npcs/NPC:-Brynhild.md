@@ -1,5 +1,3 @@
-# NPC: Brynhild
-
 ## Kill Log
 
 | Zone | Room | Count |

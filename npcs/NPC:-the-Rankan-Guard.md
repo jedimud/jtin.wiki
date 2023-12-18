@@ -1,5 +1,3 @@
-# NPC: the Rankan Guard
-
 ## Kill Log
 
 | Zone | Room | Count |

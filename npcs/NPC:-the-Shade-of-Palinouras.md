@@ -1,5 +1,3 @@
-# NPC: the Shade of Palinouras
-
 ## Kill Log
 
 | Zone | Room | Count |

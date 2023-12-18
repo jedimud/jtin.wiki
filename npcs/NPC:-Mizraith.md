@@ -1,5 +1,3 @@
-# NPC: Mizraith
-
 ## Kill Log
 
 | Zone | Room | Count |

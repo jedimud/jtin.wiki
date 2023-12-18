@@ -1,5 +1,3 @@
-# NPC: the ghastly ghoul
-
 ## Kill Log
 
 | Zone | Room | Count |

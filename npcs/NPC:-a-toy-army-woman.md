@@ -1,5 +1,3 @@
-# NPC: a toy army woman
-
 ## Kill Log
 
 | Zone | Room | Count |

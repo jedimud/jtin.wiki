@@ -1,5 +1,3 @@
-# NPC: the ant larva
-
 ## Kill Log
 
 | Zone | Room | Count |

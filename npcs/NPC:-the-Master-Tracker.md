@@ -1,5 +1,3 @@
-# NPC: the Master Tracker
-
 ## Kill Log
 
 | Zone | Room | Count |

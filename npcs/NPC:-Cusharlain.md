@@ -1,5 +1,3 @@
-# NPC: Cusharlain
-
 ## Kill Log
 
 | Zone | Room | Count |

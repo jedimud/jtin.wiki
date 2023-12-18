@@ -1,5 +1,3 @@
-# NPC: the Tourist
-
 ## Kill Log
 
 | Zone | Room | Count |

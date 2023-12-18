@@ -1,5 +1,3 @@
-# NPC: Honald
-
 ## Kill Log
 
 | Zone | Room | Count |

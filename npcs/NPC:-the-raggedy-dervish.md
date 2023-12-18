@@ -1,5 +1,3 @@
-# NPC: the raggedy dervish
-
 ## Kill Log
 
 | Zone | Room | Count |

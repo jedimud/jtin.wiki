@@ -1,5 +1,3 @@
-# NPC: a huge, ancient tree
-
 ## Kill Log
 
 | Zone | Room | Count |

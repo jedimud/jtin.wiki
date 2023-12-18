@@ -1,5 +1,3 @@
-# NPC: a pikeman
-
 ## Kill Log
 
 | Zone | Room | Count |

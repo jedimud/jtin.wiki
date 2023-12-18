@@ -1,5 +1,3 @@
-# NPC: Popeye
-
 ## Kill Log
 
 | Zone | Room | Count |

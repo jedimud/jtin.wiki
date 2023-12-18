@@ -1,5 +1,3 @@
-# NPC: Cookie Monster
-
 ## Kill Log
 
 | Zone | Room | Count |

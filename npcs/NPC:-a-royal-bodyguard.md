@@ -1,5 +1,3 @@
-# NPC: a royal bodyguard
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the mimic
-
 ## Kill Log
 
 | Zone | Room | Count |

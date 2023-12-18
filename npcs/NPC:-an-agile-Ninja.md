@@ -1,5 +1,3 @@
-# NPC: an agile Ninja
-
 ## Kill Log
 
 | Zone | Room | Count |

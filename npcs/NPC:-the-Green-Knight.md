@@ -1,5 +1,3 @@
-# NPC: the Green Knight
-
 ## Kill Log
 
 | Zone | Room | Count |

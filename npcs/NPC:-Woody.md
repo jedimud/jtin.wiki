@@ -1,5 +1,3 @@
-# NPC: Woody
-
 ## Kill Log
 
 | Zone | Room | Count |

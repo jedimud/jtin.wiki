@@ -1,5 +1,3 @@
-# NPC: a lookout
-
 ## Kill Log
 
 | Zone | Room | Count |

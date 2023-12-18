@@ -1,5 +1,3 @@
-# NPC: the green bat
-
 ## Kill Log
 
 | Zone | Room | Count |

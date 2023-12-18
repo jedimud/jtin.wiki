@@ -1,5 +1,3 @@
-# NPC: the standard bearer
-
 ## Kill Log
 
 | Zone | Room | Count |

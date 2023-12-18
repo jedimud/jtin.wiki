@@ -1,5 +1,3 @@
-# NPC: the warrior
-
 ## Kill Log
 
 | Zone | Room | Count |

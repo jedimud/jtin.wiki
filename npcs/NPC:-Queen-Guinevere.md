@@ -1,5 +1,3 @@
-# NPC: Queen Guinevere
-
 ## Kill Log
 
 | Zone | Room | Count |

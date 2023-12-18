@@ -1,5 +1,3 @@
-# NPC: the Ki-Rin
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the prisoner
-
 ## Kill Log
 
 | Zone | Room | Count |

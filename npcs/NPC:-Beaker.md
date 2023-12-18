@@ -1,5 +1,3 @@
-# NPC: Beaker
-
 ## Kill Log
 
 | Zone | Room | Count |

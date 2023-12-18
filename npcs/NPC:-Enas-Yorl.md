@@ -1,5 +1,3 @@
-# NPC: Enas Yorl
-
 ## Kill Log
 
 | Zone | Room | Count |

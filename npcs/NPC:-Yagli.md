@@ -1,5 +1,3 @@
-# NPC: Yagli
-
 ## Kill Log
 
 | Zone | Room | Count |

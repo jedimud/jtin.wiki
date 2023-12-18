@@ -1,5 +1,3 @@
-# NPC: the fallow deer
-
 ## Kill Log
 
 | Zone | Room | Count |

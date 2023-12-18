@@ -1,5 +1,3 @@
-# NPC: an insect swarm
-
 ## Kill Log
 
 | Zone | Room | Count |

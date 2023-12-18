@@ -1,5 +1,3 @@
-# NPC: a dwarven guard
-
 ## Kill Log
 
 | Zone | Room | Count |

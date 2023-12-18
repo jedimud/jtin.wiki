@@ -1,5 +1,3 @@
-# NPC: the vicious warg
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a dancing sword
-
 ## Kill Log
 
 | Zone | Room | Count |

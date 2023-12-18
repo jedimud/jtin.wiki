@@ -1,5 +1,3 @@
-# NPC: the surmin
-
 ## Kill Log
 
 | Zone | Room | Count |

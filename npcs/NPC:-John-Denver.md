@@ -1,5 +1,3 @@
-# NPC: John Denver
-
 ## Kill Log
 
 | Zone | Room | Count |

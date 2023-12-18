@@ -1,5 +1,3 @@
-# NPC: King Imagunakilu
-
 ## Kill Log
 
 | Zone | Room | Count |

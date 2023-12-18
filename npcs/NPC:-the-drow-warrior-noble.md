@@ -1,5 +1,3 @@
-# NPC: the drow warrior noble
-
 ## Kill Log
 
 | Zone | Room | Count |

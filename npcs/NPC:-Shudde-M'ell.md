@@ -1,5 +1,3 @@
-# NPC: Shudde-M'ell
-
 ## Kill Log
 
 | Zone | Room | Count |

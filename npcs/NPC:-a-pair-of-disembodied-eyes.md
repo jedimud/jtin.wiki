@@ -1,5 +1,3 @@
-# NPC: a pair of disembodied eyes
-
 ## Kill Log
 
 | Zone | Room | Count |

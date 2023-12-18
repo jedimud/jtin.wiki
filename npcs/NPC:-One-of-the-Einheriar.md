@@ -1,5 +1,3 @@
-# NPC: One of the Einheriar
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the Anti-Paladin Skirmisher
-
 ## Kill Log
 
 | Zone | Room | Count |

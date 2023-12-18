@@ -1,5 +1,3 @@
-# NPC: an acolyte
-
 ## Kill Log
 
 | Zone | Room | Count |

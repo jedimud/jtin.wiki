@@ -1,5 +1,3 @@
-# NPC: Old Age
-
 ## Kill Log
 
 | Zone | Room | Count |

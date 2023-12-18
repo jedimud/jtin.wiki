@@ -1,5 +1,3 @@
-# NPC: the Queen's nursemaid
-
 ## Kill Log
 
 | Zone | Room | Count |

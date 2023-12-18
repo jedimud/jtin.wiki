@@ -1,5 +1,3 @@
-# NPC: a baby dragon
-
 ## Kill Log
 
 | Zone | Room | Count |

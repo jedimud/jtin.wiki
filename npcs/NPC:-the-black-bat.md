@@ -1,5 +1,3 @@
-# NPC: the black bat
-
 ## Kill Log
 
 | Zone | Room | Count |

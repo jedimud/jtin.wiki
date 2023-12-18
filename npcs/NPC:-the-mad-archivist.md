@@ -1,5 +1,3 @@
-# NPC: the mad archivist
-
 ## Kill Log
 
 | Zone | Room | Count |

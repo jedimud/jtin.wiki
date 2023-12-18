@@ -1,5 +1,3 @@
-# NPC: the Polar Bear
-
 ## Kill Log
 
 | Zone | Room | Count |

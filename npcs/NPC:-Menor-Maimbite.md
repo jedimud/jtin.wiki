@@ -1,5 +1,3 @@
-# NPC: Menor Maimbite
-
 ## Kill Log
 
 | Zone | Room | Count |

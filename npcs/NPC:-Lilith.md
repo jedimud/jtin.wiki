@@ -1,5 +1,3 @@
-# NPC: Lilith
-
 ## Kill Log
 
 | Zone | Room | Count |

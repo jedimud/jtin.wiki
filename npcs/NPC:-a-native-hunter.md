@@ -1,5 +1,3 @@
-# NPC: a native hunter
-
 ## Kill Log
 
 | Zone | Room | Count |

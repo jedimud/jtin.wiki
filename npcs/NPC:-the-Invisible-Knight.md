@@ -1,5 +1,3 @@
-# NPC: the Invisible Knight
-
 ## Kill Log
 
 | Zone | Room | Count |

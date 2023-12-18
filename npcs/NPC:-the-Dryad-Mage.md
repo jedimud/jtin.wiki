@@ -1,5 +1,3 @@
-# NPC: the Dryad Mage
-
 ## Kill Log
 
 | Zone | Room | Count |

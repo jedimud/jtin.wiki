@@ -1,5 +1,3 @@
-# NPC: a halfling youth
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the ghostly Lieutenant
-
 ## Kill Log
 
 | Zone | Room | Count |

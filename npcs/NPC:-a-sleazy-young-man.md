@@ -1,5 +1,3 @@
-# NPC: a sleazy young man
-
 ## Kill Log
 
 | Zone | Room | Count |

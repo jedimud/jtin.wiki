@@ -1,5 +1,3 @@
-# NPC: Temple High-Priestess
-
 ## Kill Log
 
 | Zone | Room | Count |

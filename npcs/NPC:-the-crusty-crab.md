@@ -1,5 +1,3 @@
-# NPC: the crusty crab
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a miserable shade
-
 ## Kill Log
 
 | Zone | Room | Count |

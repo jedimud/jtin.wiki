@@ -1,5 +1,3 @@
-# NPC: a manticore
-
 ## Kill Log
 
 | Zone | Room | Count |

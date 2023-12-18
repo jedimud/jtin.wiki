@@ -1,5 +1,3 @@
-# NPC: Slidrugtanni
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Mighty Mickey
-
 ## Kill Log
 
 | Zone | Room | Count |

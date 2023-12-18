@@ -1,5 +1,3 @@
-# NPC: High Flamen Mikon
-
 ## Kill Log
 
 | Zone | Room | Count |

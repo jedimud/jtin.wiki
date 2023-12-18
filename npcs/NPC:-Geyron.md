@@ -1,5 +1,3 @@
-# NPC: Geyron
-
 ## Kill Log
 
 | Zone | Room | Count |

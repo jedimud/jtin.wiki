@@ -1,5 +1,3 @@
-# NPC: Brother Spallonzoni
-
 ## Kill Log
 
 | Zone | Room | Count |

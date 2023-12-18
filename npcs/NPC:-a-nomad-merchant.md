@@ -1,5 +1,3 @@
-# NPC: a nomad merchant
-
 ## Kill Log
 
 | Zone | Room | Count |

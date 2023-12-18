@@ -1,5 +1,3 @@
-# NPC: the Royal Guard
-
 ## Kill Log
 
 | Zone | Room | Count |

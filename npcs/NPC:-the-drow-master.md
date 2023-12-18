@@ -1,5 +1,3 @@
-# NPC: the drow master
-
 ## Kill Log
 
 | Zone | Room | Count |

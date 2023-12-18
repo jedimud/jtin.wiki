@@ -1,5 +1,3 @@
-# NPC: the Paladin Guild's Champion
-
 ## Kill Log
 
 | Zone | Room | Count |

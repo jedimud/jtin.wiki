@@ -1,5 +1,3 @@
-# NPC: the red bat
-
 ## Kill Log
 
 | Zone | Room | Count |

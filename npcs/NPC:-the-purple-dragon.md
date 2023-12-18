@@ -1,5 +1,3 @@
-# NPC: the purple dragon
-
 ## Kill Log
 
 | Zone | Room | Count |

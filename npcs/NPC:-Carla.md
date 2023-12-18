@@ -1,5 +1,3 @@
-# NPC: Carla
-
 ## Kill Log
 
 | Zone | Room | Count |

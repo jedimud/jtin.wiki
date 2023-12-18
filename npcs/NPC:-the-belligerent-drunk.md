@@ -1,5 +1,3 @@
-# NPC: the belligerent drunk
-
 ## Kill Log
 
 | Zone | Room | Count |

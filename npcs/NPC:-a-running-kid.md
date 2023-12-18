@@ -1,5 +1,3 @@
-# NPC: a running kid
-
 ## Kill Log
 
 | Zone | Room | Count |

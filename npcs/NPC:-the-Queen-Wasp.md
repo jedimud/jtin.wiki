@@ -1,5 +1,3 @@
-# NPC: the Queen Wasp
-
 ## Kill Log
 
 | Zone | Room | Count |

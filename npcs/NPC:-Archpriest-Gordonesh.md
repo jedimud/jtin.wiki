@@ -1,5 +1,3 @@
-# NPC: Archpriest Gordonesh
-
 ## Kill Log
 
 | Zone | Room | Count |

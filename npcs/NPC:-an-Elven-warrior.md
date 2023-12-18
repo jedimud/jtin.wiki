@@ -1,5 +1,3 @@
-# NPC: an Elven warrior
-
 ## Kill Log
 
 | Zone | Room | Count |

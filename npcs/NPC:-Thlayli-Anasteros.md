@@ -1,5 +1,3 @@
-# NPC: Thlayli Anasteros
-
 ## Kill Log
 
 | Zone | Room | Count |

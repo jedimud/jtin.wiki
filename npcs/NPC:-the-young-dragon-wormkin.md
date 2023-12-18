@@ -1,5 +1,3 @@
-# NPC: the young dragon wormkin
-
 ## Kill Log
 
 | Zone | Room | Count |

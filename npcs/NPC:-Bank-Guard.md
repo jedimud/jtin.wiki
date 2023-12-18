@@ -1,5 +1,3 @@
-# NPC: Bank Guard
-
 ## Kill Log
 
 | Zone | Room | Count |

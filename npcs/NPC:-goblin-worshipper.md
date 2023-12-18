@@ -1,5 +1,3 @@
-# NPC: goblin worshipper
-
 ## Kill Log
 
 | Zone | Room | Count |

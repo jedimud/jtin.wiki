@@ -1,5 +1,3 @@
-# NPC: Zeke
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the giant snake
-
 ## Kill Log
 
 | Zone | Room | Count |

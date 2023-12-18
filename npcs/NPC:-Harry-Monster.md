@@ -1,5 +1,3 @@
-# NPC: Harry Monster
-
 ## Kill Log
 
 | Zone | Room | Count |

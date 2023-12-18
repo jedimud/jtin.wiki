@@ -1,5 +1,3 @@
-# NPC: Temple guard
-
 ## Kill Log
 
 | Zone | Room | Count |

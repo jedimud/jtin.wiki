@@ -1,5 +1,3 @@
-# NPC: the reindeer
-
 ## Kill Log
 
 | Zone | Room | Count |

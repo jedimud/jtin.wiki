@@ -1,5 +1,3 @@
-# NPC: Abbot Aarondel
-
 ## Kill Log
 
 | Zone | Room | Count |

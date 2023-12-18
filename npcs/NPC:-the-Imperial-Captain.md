@@ -1,5 +1,3 @@
-# NPC: the Imperial Captain
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a spectre
-
 ## Kill Log
 
 | Zone | Room | Count |

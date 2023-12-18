@@ -1,5 +1,3 @@
-# NPC: Miss Piggy
-
 ## Kill Log
 
 | Zone | Room | Count |

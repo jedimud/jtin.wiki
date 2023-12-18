@@ -1,5 +1,3 @@
-# NPC: Luis
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the Killer Penguin
-
 ## Kill Log
 
 | Zone | Room | Count |

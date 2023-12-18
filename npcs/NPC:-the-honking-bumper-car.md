@@ -1,5 +1,3 @@
-# NPC: the honking bumper car
-
 ## Kill Log
 
 | Zone | Room | Count |

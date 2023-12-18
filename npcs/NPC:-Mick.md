@@ -1,5 +1,3 @@
-# NPC: Mick
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Pisces the fish
-
 ## Kill Log
 
 | Zone | Room | Count |

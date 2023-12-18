@@ -1,5 +1,3 @@
-# NPC: a large man dressed in red
-
 ## Kill Log
 
 | Zone | Room | Count |

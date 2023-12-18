@@ -1,5 +1,3 @@
-# NPC: Cancer
-
 ## Kill Log
 
 | Zone | Room | Count |

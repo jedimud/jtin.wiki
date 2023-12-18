@@ -1,5 +1,3 @@
-# NPC: a Ninja in training
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the kid
-
 ## Kill Log
 
 | Zone | Room | Count |

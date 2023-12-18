@@ -1,5 +1,3 @@
-# NPC: Sleep
-
 ## Kill Log
 
 | Zone | Room | Count |

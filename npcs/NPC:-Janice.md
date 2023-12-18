@@ -1,5 +1,3 @@
-# NPC: Janice
-
 ## Kill Log
 
 | Zone | Room | Count |

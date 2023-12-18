@@ -1,5 +1,3 @@
-# NPC: the troubadour
-
 ## Kill Log
 
 | Zone | Room | Count |

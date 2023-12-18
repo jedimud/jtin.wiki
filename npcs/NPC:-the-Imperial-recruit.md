@@ -1,5 +1,3 @@
-# NPC: the Imperial recruit
-
 ## Kill Log
 
 | Zone | Room | Count |

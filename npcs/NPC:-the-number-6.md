@@ -1,5 +1,3 @@
-# NPC: the number 6
-
 ## Kill Log
 
 | Zone | Room | Count |

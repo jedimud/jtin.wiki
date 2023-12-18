@@ -1,5 +1,3 @@
-# NPC: a bound spirit
-
 ## Kill Log
 
 | Zone | Room | Count |

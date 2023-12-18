@@ -1,5 +1,3 @@
-# NPC: the large, black wolf
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the wight
-
 ## Kill Log
 
 | Zone | Room | Count |

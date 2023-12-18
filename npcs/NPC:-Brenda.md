@@ -1,5 +1,3 @@
-# NPC: Brenda
-
 ## Kill Log
 
 | Zone | Room | Count |

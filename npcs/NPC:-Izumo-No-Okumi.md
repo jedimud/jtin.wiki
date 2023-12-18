@@ -1,5 +1,3 @@
-# NPC: Izumo No Okumi
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a wizard
-
 ## Kill Log
 
 | Zone | Room | Count |

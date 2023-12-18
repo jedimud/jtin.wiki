@@ -1,5 +1,3 @@
-# NPC: Granite Head the baker
-
 ## Kill Log
 
 | Zone | Room | Count |

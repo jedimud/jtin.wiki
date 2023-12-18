@@ -1,5 +1,3 @@
-# NPC: Dr. Bunsen Honeydew
-
 ## Kill Log
 
 | Zone | Room | Count |

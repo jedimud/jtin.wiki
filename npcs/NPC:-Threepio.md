@@ -1,5 +1,3 @@
-# NPC: Threepio
-
 ## Kill Log
 
 | Zone | Room | Count |

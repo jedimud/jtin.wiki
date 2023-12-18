@@ -1,5 +1,3 @@
-# NPC: Grungetta
-
 ## Kill Log
 
 | Zone | Room | Count |

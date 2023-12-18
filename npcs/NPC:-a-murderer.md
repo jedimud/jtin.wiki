@@ -1,5 +1,3 @@
-# NPC: a murderer
-
 ## Kill Log
 
 | Zone | Room | Count |

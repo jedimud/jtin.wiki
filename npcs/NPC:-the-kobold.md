@@ -1,5 +1,3 @@
-# NPC: the kobold
-
 ## Kill Log
 
 | Zone | Room | Count |

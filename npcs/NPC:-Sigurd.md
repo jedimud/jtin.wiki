@@ -1,5 +1,3 @@
-# NPC: Sigurd
-
 ## Kill Log
 
 | Zone | Room | Count |

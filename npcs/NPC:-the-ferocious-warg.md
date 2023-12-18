@@ -1,5 +1,3 @@
-# NPC: the ferocious warg
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a henchman
-
 ## Kill Log
 
 | Zone | Room | Count |

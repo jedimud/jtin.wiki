@@ -1,5 +1,3 @@
-# NPC: the swarm of gnats
-
 ## Kill Log
 
 | Zone | Room | Count |

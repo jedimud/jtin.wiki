@@ -1,5 +1,3 @@
-# NPC: Medusa
-
 ## Kill Log
 
 | Zone | Room | Count |

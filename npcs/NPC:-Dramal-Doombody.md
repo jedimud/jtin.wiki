@@ -1,5 +1,3 @@
-# NPC: Dramal Doombody
-
 ## Kill Log
 
 | Zone | Room | Count |

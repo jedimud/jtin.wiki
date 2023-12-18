@@ -1,5 +1,3 @@
-# NPC: Sandar Akylis
-
 ## Kill Log
 
 | Zone | Room | Count |

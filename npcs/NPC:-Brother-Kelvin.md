@@ -1,5 +1,3 @@
-# NPC: Brother Kelvin
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Barney the Purple Dinosaur
-
 ## Kill Log
 
 | Zone | Room | Count |

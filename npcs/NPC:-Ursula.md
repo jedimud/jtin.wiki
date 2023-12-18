@@ -1,5 +1,3 @@
-# NPC: Ursula
-
 ## Kill Log
 
 | Zone | Room | Count |

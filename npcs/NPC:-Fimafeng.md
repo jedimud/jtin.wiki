@@ -1,5 +1,3 @@
-# NPC: Fimafeng
-
 ## Kill Log
 
 | Zone | Room | Count |

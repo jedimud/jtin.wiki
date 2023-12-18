@@ -1,5 +1,3 @@
-# NPC: the dockworker
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the Ninja Lord
-
 ## Kill Log
 
 | Zone | Room | Count |

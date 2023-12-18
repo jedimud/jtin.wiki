@@ -1,5 +1,3 @@
-# NPC: the cute rabbit
-
 ## Kill Log
 
 | Zone | Room | Count |

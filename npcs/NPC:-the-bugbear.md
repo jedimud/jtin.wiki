@@ -1,5 +1,3 @@
-# NPC: the bugbear
-
 ## Kill Log
 
 | Zone | Room | Count |

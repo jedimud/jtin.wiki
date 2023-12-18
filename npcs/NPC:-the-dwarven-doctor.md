@@ -1,5 +1,3 @@
-# NPC: the dwarven doctor
-
 ## Kill Log
 
 | Zone | Room | Count |

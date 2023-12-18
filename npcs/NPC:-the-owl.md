@@ -1,5 +1,3 @@
-# NPC: the owl
-
 ## Kill Log
 
 | Zone | Room | Count |

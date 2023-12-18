@@ -1,5 +1,3 @@
-# NPC: the packhorse
-
 ## Kill Log
 
 | Zone | Room | Count |

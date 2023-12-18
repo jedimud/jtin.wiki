@@ -1,5 +1,3 @@
-# NPC: the Fury
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Revenge
-
 ## Kill Log
 
 | Zone | Room | Count |

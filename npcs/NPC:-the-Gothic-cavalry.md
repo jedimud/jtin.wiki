@@ -1,5 +1,3 @@
-# NPC: the Gothic cavalry
-
 ## Kill Log
 
 | Zone | Room | Count |

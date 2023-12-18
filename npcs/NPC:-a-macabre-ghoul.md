@@ -1,5 +1,3 @@
-# NPC: a macabre ghoul
-
 ## Kill Log
 
 | Zone | Room | Count |

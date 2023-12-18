@@ -1,5 +1,3 @@
-# NPC: a colorful bird
-
 ## Kill Log
 
 | Zone | Room | Count |

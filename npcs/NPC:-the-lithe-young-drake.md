@@ -1,5 +1,3 @@
-# NPC: the lithe young drake
-
 ## Kill Log
 
 | Zone | Room | Count |

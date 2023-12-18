@@ -1,5 +1,3 @@
-# NPC: Poopeye
-
 ## Kill Log
 
 | Zone | Room | Count |

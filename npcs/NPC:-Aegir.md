@@ -1,5 +1,3 @@
-# NPC: Aegir
-
 ## Kill Log
 
 | Zone | Room | Count |

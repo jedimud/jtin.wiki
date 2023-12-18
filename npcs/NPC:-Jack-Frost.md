@@ -1,5 +1,3 @@
-# NPC: Jack Frost
-
 ## Kill Log
 
 | Zone | Room | Count |

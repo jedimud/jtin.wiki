@@ -1,5 +1,3 @@
-# NPC: a Black Bishop
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a trained sohei
-
 ## Kill Log
 
 | Zone | Room | Count |

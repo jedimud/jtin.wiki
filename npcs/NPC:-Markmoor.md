@@ -1,5 +1,3 @@
-# NPC: Markmoor
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the grey enfan
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a swaggering mercenary
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the Master Sohei
-
 ## Kill Log
 
 | Zone | Room | Count |

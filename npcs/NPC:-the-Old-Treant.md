@@ -1,5 +1,3 @@
-# NPC: the Old Treant
-
 ## Kill Log
 
 | Zone | Room | Count |

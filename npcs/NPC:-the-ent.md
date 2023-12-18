@@ -1,5 +1,3 @@
-# NPC: the ent
-
 ## Kill Log
 
 | Zone | Room | Count |

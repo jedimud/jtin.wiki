@@ -1,5 +1,3 @@
-# NPC: Sam the Eagle
-
 ## Kill Log
 
 | Zone | Room | Count |

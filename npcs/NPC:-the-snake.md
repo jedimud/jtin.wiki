@@ -1,5 +1,3 @@
-# NPC: the snake
-
 ## Kill Log
 
 | Zone | Room | Count |

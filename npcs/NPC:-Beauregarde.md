@@ -1,5 +1,3 @@
-# NPC: Beauregarde
-
 ## Kill Log
 
 | Zone | Room | Count |

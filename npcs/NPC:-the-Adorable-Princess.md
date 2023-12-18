@@ -1,5 +1,3 @@
-# NPC: the Adorable Princess
-
 ## Kill Log
 
 | Zone | Room | Count |

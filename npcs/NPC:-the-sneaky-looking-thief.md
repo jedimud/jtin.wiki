@@ -1,5 +1,3 @@
-# NPC: the sneaky looking thief
-
 ## Kill Log
 
 | Zone | Room | Count |

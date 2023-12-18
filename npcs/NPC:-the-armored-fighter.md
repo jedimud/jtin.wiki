@@ -1,5 +1,3 @@
-# NPC: the armored fighter
-
 ## Kill Log
 
 | Zone | Room | Count |

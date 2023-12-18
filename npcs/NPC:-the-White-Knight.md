@@ -1,5 +1,3 @@
-# NPC: the White Knight
-
 ## Kill Log
 
 | Zone | Room | Count |

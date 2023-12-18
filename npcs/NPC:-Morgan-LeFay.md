@@ -1,5 +1,3 @@
-# NPC: Morgan LeFay
-
 ## Kill Log
 
 | Zone | Room | Count |

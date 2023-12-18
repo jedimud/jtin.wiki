@@ -1,5 +1,3 @@
-# NPC: the battle mistress
-
 ## Kill Log
 
 | Zone | Room | Count |

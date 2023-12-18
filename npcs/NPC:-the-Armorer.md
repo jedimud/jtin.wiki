@@ -1,5 +1,3 @@
-# NPC: the Armorer
-
 ## Kill Log
 
 | Zone | Room | Count |

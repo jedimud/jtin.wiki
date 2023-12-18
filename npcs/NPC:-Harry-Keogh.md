@@ -1,5 +1,3 @@
-# NPC: Harry Keogh
-
 ## Kill Log
 
 | Zone | Room | Count |

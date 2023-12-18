@@ -1,5 +1,3 @@
-# NPC: Gonfred
-
 ## Kill Log
 
 | Zone | Room | Count |

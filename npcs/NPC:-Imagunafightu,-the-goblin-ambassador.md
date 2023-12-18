@@ -1,5 +1,3 @@
-# NPC: Imagunafightu, the goblin ambassador
-
 ## Kill Log
 
 | Zone | Room | Count |

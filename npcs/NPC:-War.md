@@ -1,5 +1,3 @@
-# NPC: War
-
 ## Kill Log
 
 | Zone | Room | Count |

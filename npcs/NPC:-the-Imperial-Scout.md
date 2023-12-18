@@ -1,5 +1,3 @@
-# NPC: the Imperial Scout
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the drunk bard
-
 ## Kill Log
 
 | Zone | Room | Count |

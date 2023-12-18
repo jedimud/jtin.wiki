@@ -1,5 +1,3 @@
-# NPC: the goblin
-
 ## Kill Log
 
 | Zone | Room | Count |

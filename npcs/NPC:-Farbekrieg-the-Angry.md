@@ -1,5 +1,3 @@
-# NPC: Farbekrieg the Angry
-
 ## Kill Log
 
 | Zone | Room | Count |

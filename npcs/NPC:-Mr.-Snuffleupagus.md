@@ -1,5 +1,3 @@
-# NPC: Mr. Snuffleupagus
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the Janitor
-
 ## Kill Log
 
 | Zone | Room | Count |

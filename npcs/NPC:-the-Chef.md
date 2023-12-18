@@ -1,5 +1,3 @@
-# NPC: the chef
-
 ## Kill Log
 
 | Zone | Room | Count |

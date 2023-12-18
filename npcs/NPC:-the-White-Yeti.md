@@ -1,5 +1,3 @@
-# NPC: the White Yeti
-
 ## Kill Log
 
 | Zone | Room | Count |

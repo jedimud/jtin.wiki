@@ -1,5 +1,3 @@
-# NPC: the wild bumper car
-
 ## Kill Log
 
 | Zone | Room | Count |

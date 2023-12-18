@@ -1,5 +1,3 @@
-# NPC: Peter, the Captain of the Royal guard
-
 ## Kill Log
 
 | Zone | Room | Count |

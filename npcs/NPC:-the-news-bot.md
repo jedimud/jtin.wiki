@@ -1,5 +1,3 @@
-# NPC: the news bot
-
 ## Kill Log
 
 | Zone | Room | Count |

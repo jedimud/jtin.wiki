@@ -1,5 +1,3 @@
-# NPC: a huge black bird
-
 ## Kill Log
 
 | Zone | Room | Count |

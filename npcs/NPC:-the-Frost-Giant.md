@@ -1,5 +1,3 @@
-# NPC: the Frost Giant
-
 ## Kill Log
 
 | Zone | Room | Count |

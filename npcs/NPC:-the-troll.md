@@ -1,5 +1,3 @@
-# NPC: the troll
-
 ## Kill Log
 
 | Zone | Room | Count |

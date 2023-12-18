@@ -1,5 +1,3 @@
-# NPC: a Purple Sash guard
-
 ## Kill Log
 
 | Zone | Room | Count |

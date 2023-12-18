@@ -1,5 +1,3 @@
-# NPC: Melilot
-
 ## Kill Log
 
 | Zone | Room | Count |

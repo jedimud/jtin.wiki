@@ -1,5 +1,3 @@
-# NPC: Airden the Wanderer
-
 ## Kill Log
 
 | Zone | Room | Count |

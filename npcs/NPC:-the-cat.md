@@ -1,5 +1,3 @@
-# NPC: the cat
-
 ## Kill Log
 
 | Zone | Room | Count |

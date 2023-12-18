@@ -1,5 +1,3 @@
-# NPC: the giant zombie
-
 ## Kill Log
 
 | Zone | Room | Count |

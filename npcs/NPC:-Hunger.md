@@ -1,5 +1,3 @@
-# NPC: Hunger
-
 ## Kill Log
 
 | Zone | Room | Count |

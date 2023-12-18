@@ -1,5 +1,3 @@
-# NPC: the vampire
-
 ## Kill Log
 
 | Zone | Room | Count |

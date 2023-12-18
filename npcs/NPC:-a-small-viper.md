@@ -1,5 +1,3 @@
-# NPC: a small viper
-
 ## Kill Log
 
 | Zone | Room | Count |

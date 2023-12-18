@@ -1,5 +1,3 @@
-# NPC: a dirty, white door
-
 ## Kill Log
 
 | Zone | Room | Count |

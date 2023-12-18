@@ -1,5 +1,3 @@
-# NPC: the training master
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the guardian droid
-
 ## Kill Log
 
 | Zone | Room | Count |

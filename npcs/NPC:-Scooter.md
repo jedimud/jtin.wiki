@@ -1,5 +1,3 @@
-# NPC: Scooter
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Rost-Revenant
-
 ## Kill Log
 
 | Zone | Room | Count |

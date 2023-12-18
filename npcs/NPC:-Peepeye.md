@@ -1,5 +1,3 @@
-# NPC: Peepeye
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: an oversized rat
-
 ## Kill Log
 
 | Zone | Room | Count |

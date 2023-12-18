@@ -1,5 +1,3 @@
-# NPC: the pilgrim
-
 ## Kill Log
 
 | Zone | Room | Count |

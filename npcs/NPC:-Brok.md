@@ -1,5 +1,3 @@
-# NPC: Brok
-
 ## Kill Log
 
 | Zone | Room | Count |

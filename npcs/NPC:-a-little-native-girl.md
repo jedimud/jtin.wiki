@@ -1,5 +1,3 @@
-# NPC: a little native girl
-
 ## Kill Log
 
 | Zone | Room | Count |

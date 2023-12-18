@@ -1,5 +1,3 @@
-# NPC: Willow, the animated tree
-
 ## Kill Log
 
 | Zone | Room | Count |

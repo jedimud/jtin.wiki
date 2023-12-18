@@ -1,5 +1,3 @@
-# NPC: a Fire Elemental
-
 ## Kill Log
 
 | Zone | Room | Count |

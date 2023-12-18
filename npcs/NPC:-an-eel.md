@@ -1,5 +1,3 @@
-# NPC: an eel
-
 ## Kill Log
 
 | Zone | Room | Count |

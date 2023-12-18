@@ -1,5 +1,3 @@
-# NPC: the construction engineer
-
 ## Kill Log
 
 | Zone | Room | Count |

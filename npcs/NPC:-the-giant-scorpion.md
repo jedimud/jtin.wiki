@@ -1,5 +1,3 @@
-# NPC: the giant scorpion
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Fabius Pugionis
-
 ## Kill Log
 
 | Zone | Room | Count |

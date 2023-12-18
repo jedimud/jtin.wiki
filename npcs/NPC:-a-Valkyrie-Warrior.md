@@ -1,5 +1,3 @@
-# NPC: a Valkyrie Warrior
-
 ## Kill Log
 
 | Zone | Room | Count |

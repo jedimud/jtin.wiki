@@ -1,5 +1,3 @@
-# NPC: the Paladin guild shopkeeper
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a caravan guard
-
 ## Kill Log
 
 | Zone | Room | Count |

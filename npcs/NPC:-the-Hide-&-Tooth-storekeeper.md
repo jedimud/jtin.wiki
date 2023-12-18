@@ -1,5 +1,3 @@
-# NPC: the Hide & Tooth storekeeper
-
 ## Kill Log
 
 | Zone | Room | Count |

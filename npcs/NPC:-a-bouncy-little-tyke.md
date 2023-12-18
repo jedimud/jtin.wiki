@@ -1,5 +1,3 @@
-# NPC: a bouncy little tyke
-
 ## Kill Log
 
 | Zone | Room | Count |

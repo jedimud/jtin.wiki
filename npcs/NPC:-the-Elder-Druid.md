@@ -1,5 +1,3 @@
-# NPC: the Elder Druid
-
 ## Kill Log
 
 | Zone | Room | Count |

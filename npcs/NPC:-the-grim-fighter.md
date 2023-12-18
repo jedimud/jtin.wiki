@@ -1,5 +1,3 @@
-# NPC: the grim fighter
-
 ## Kill Log
 
 | Zone | Room | Count |

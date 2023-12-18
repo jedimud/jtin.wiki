@@ -1,5 +1,3 @@
-# NPC: Zoe
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Goblin warrior
-
 ## Kill Log
 
 | Zone | Room | Count |

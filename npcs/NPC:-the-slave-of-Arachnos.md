@@ -1,5 +1,3 @@
-# NPC: the slave of Arachnos
-
 ## Kill Log
 
 | Zone | Room | Count |

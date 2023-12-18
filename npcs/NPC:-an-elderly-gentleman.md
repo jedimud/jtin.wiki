@@ -1,5 +1,3 @@
-# NPC: an elderly gentleman
-
 ## Kill Log
 
 | Zone | Room | Count |

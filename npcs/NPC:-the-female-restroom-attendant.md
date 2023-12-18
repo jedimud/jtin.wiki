@@ -1,5 +1,3 @@
-# NPC: the female restroom attendant
-
 ## Kill Log
 
 | Zone | Room | Count |

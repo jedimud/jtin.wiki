@@ -1,5 +1,3 @@
-# NPC: the grocer
-
 ## Kill Log
 
 | Zone | Room | Count |

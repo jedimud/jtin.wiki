@@ -1,5 +1,3 @@
-# NPC: Donatello
-
 ## Kill Log
 
 | Zone | Room | Count |

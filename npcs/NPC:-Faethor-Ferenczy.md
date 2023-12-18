@@ -1,5 +1,3 @@
-# NPC: Faethor Ferenczy
-
 ## Kill Log
 
 | Zone | Room | Count |

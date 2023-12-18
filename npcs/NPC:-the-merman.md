@@ -1,5 +1,3 @@
-# NPC: the merman
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Volse Pinescu
-
 ## Kill Log
 
 | Zone | Room | Count |

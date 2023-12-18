@@ -1,5 +1,3 @@
-# NPC: an insane ghost
-
 ## Kill Log
 
 | Zone | Room | Count |

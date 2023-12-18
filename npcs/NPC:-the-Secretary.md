@@ -1,5 +1,3 @@
-# NPC: the Secretary
-
 ## Kill Log
 
 | Zone | Room | Count |

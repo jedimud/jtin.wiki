@@ -1,5 +1,3 @@
-# NPC: the black monk
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Fear
-
 ## Kill Log
 
 | Zone | Room | Count |

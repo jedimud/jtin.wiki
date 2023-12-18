@@ -1,5 +1,3 @@
-# NPC: the Swedish Chef
-
 ## Kill Log
 
 | Zone | Room | Count |

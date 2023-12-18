@@ -1,5 +1,3 @@
-# NPC: the robber
-
 ## Kill Log
 
 | Zone | Room | Count |

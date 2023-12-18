@@ -1,5 +1,3 @@
-# NPC: the Townguard
-
 ## Kill Log
 
 | Zone | Room | Count |

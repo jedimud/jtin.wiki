@@ -1,5 +1,3 @@
-# NPC: the trog
-
 ## Kill Log
 
 | Zone | Room | Count |

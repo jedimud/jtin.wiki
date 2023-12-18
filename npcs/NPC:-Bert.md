@@ -1,5 +1,3 @@
-# NPC: Bert
-
 ## Kill Log
 
 | Zone | Room | Count |

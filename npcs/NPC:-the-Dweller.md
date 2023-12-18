@@ -1,5 +1,3 @@
-# NPC: the Dweller
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the cherubin
-
 ## Kill Log
 
 | Zone | Room | Count |

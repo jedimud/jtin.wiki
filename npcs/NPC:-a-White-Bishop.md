@@ -1,5 +1,3 @@
-# NPC: a White Bishop
-
 ## Kill Log
 
 | Zone | Room | Count |

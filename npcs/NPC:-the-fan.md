@@ -1,5 +1,3 @@
-# NPC: the fan
-
 ## Kill Log
 
 | Zone | Room | Count |

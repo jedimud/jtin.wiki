@@ -1,5 +1,3 @@
-# NPC: the greza patient
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a Rhyoden Guard
-
 ## Kill Log
 
 | Zone | Room | Count |

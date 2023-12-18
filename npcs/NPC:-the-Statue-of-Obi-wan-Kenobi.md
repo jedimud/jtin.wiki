@@ -1,5 +1,3 @@
-# NPC: the Statue of Obi-wan Kenobi
-
 ## Kill Log
 
 | Zone | Room | Count |

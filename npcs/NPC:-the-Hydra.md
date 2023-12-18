@@ -1,5 +1,3 @@
-# NPC: the Hydra
-
 ## Kill Log
 
 | Zone | Room | Count |

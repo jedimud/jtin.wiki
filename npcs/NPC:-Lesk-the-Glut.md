@@ -1,5 +1,3 @@
-# NPC: Lesk the Glut
-
 ## Kill Log
 
 | Zone | Room | Count |

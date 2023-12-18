@@ -1,5 +1,3 @@
-# NPC: the Black Rook
-
 ## Kill Log
 
 | Zone | Room | Count |

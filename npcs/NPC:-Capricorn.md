@@ -1,5 +1,3 @@
-# NPC: Capricorn
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the Sohei Guard
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a shadow guardian
-
 ## Kill Log
 
 | Zone | Room | Count |

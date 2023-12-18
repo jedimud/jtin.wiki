@@ -1,5 +1,3 @@
-# NPC: a worm
-
 ## Kill Log
 
 | Zone | Room | Count |

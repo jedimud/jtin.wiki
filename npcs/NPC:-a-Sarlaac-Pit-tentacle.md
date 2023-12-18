@@ -1,5 +1,3 @@
-# NPC: a Sarlaac Pit tentacle
-
 ## Kill Log
 
 | Zone | Room | Count |

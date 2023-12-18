@@ -1,5 +1,3 @@
-# NPC: the Giant Oyster
-
 ## Kill Log
 
 | Zone | Room | Count |

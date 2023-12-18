@@ -1,5 +1,3 @@
-# NPC: the black enfan
-
 ## Kill Log
 
 | Zone | Room | Count |

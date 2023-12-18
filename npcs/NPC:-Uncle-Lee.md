@@ -1,5 +1,3 @@
-# NPC: Uncle Lee
-
 ## Kill Log
 
 | Zone | Room | Count |

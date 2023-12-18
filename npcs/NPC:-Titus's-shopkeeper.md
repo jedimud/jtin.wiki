@@ -1,5 +1,3 @@
-# NPC: Titus's shopkeeper
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a sailor
-
 ## Kill Log
 
 | Zone | Room | Count |

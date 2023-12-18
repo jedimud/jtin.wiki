@@ -1,5 +1,3 @@
-# NPC: Mr. Hooper
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: Rebecca Howe
-
 ## Kill Log
 
 | Zone | Room | Count |

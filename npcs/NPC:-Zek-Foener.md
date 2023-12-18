@@ -1,5 +1,3 @@
-# NPC: Zek Foener
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the guardian of the wayhouse
-
 ## Kill Log
 
 | Zone | Room | Count |

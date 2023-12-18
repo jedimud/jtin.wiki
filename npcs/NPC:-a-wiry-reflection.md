@@ -1,5 +1,3 @@
-# NPC: a wiry reflection
-
 ## Kill Log
 
 | Zone | Room | Count |

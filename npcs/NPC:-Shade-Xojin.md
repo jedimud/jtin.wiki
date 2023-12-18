@@ -1,5 +1,3 @@
-# NPC: Shade Xojin
-
 ## Kill Log
 
 | Zone | Room | Count |

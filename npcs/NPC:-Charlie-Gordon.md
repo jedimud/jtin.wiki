@@ -1,5 +1,3 @@
-# NPC: Charlie Gordon
-
 ## Kill Log
 
 | Zone | Room | Count |

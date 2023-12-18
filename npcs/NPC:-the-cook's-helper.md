@@ -1,5 +1,3 @@
-# NPC: the cook's helper
-
 ## Kill Log
 
 | Zone | Room | Count |

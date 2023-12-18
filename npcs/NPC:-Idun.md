@@ -1,5 +1,3 @@
-# NPC: Idun
-
 ## Kill Log
 
 | Zone | Room | Count |

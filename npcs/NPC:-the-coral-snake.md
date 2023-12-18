@@ -1,5 +1,3 @@
-# NPC: the coral snake
-
 ## Kill Log
 
 | Zone | Room | Count |

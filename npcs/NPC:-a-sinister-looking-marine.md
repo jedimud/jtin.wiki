@@ -1,5 +1,3 @@
-# NPC: a sinister looking marine
-
 ## Kill Log
 
 | Zone | Room | Count |

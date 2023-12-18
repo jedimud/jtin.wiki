@@ -1,5 +1,3 @@
-# NPC: a brawny sailor
-
 ## Kill Log
 
 | Zone | Room | Count |

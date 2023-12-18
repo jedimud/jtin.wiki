@@ -1,5 +1,3 @@
-# NPC: Sir Kay
-
 ## Kill Log
 
 | Zone | Room | Count |

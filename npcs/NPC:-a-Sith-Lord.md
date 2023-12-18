@@ -1,5 +1,3 @@
-# NPC: a Sith Lord
-
 ## Kill Log
 
 | Zone | Room | Count |

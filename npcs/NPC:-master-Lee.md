@@ -1,5 +1,3 @@
-# NPC: master Lee
-
 ## Kill Log
 
 | Zone | Room | Count |

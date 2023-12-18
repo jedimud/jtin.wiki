@@ -1,5 +1,3 @@
-# NPC: Cerberus
-
 ## Kill Log
 
 | Zone | Room | Count |

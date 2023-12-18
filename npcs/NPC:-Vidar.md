@@ -1,5 +1,3 @@
-# NPC: Vidar
-
 ## Kill Log
 
 | Zone | Room | Count |

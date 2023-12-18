@@ -1,5 +1,3 @@
-# NPC: a citizen of Midgaard
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: the Spectral Captain
-
 ## Kill Log
 
 | Zone | Room | Count |

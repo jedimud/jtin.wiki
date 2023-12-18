@@ -1,5 +1,3 @@
-# NPC: the goblin slave
-
 ## Kill Log
 
 | Zone | Room | Count |

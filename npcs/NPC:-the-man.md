@@ -1,5 +1,3 @@
-# NPC: the man
-
 ## Kill Log
 
 | Zone | Room | Count |

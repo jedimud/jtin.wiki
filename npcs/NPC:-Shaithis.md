@@ -1,5 +1,3 @@
-# NPC: Shaithis
-
 ## Kill Log
 
 | Zone | Room | Count |

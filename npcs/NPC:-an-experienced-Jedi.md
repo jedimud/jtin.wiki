@@ -1,5 +1,3 @@
-# NPC: an experienced Jedi
-
 ## Kill Log
 
 | Zone | Room | Count |

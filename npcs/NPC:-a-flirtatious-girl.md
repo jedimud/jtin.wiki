@@ -1,5 +1,3 @@
-# NPC: a flirtatious girl
-
 ## Kill Log
 
 | Zone | Room | Count |

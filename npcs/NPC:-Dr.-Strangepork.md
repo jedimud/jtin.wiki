@@ -1,5 +1,3 @@
-# NPC: Dr. Strangepork
-
 ## Kill Log
 
 | Zone | Room | Count |

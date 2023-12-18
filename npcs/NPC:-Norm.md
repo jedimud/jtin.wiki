@@ -1,5 +1,3 @@
-# NPC: Norm
-
 ## Kill Log
 
 | Zone | Room | Count |

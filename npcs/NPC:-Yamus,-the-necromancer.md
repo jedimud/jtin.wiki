@@ -1,5 +1,3 @@
-# NPC: Yamus, the necromancer
-
 ## Kill Log
 
 | Zone | Room | Count |

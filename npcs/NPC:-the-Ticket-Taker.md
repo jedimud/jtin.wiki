@@ -1,5 +1,3 @@
-# NPC: the Ticket Taker
-
 ## Kill Log
 
 | Zone | Room | Count |

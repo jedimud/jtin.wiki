@@ -1,5 +1,3 @@
-# NPC: King Minos the Minotaur
-
 ## Kill Log
 
 | Zone | Room | Count |

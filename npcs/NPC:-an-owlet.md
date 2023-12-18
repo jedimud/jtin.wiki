@@ -1,5 +1,3 @@
-# NPC: an owlet
-
 ## Kill Log
 
 | Zone | Room | Count |

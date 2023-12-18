@@ -1,5 +1,3 @@
-# NPC: the Guardian demon
-
 ## Kill Log
 
 | Zone | Room | Count |

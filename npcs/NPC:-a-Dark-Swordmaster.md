@@ -1,5 +1,3 @@
-# NPC: a Dark Swordmaster
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: an ugly witch
-
 ## Kill Log
 
 | Zone | Room | Count |

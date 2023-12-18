@@ -1,5 +1,3 @@
-# NPC: a guardsman
-
 ## Kill Log
 
 | Zone | Room | Count |

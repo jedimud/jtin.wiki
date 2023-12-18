@@ -1,5 +1,3 @@
-# NPC: the hobgoblin
-
 ## Kill Log
 
 | Zone | Room | Count |

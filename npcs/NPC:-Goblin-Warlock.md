@@ -1,5 +1,3 @@
-# NPC: Goblin Warlock
-
 ## Kill Log
 
 | Zone | Room | Count |

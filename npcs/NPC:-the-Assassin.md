@@ -1,5 +1,3 @@
-# NPC: the assassin
-
 ## Kill Log
 
 | Zone | Room | Count |

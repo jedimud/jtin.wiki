@@ -1,5 +1,3 @@
-# NPC: the yellow enfan
-
 ## Kill Log
 
 | Zone | Room | Count |

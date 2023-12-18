@@ -1,5 +1,3 @@
-# NPC: the Alchemist
-
 ## Kill Log
 
 | Zone | Room | Count |

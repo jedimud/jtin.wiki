@@ -1,5 +1,3 @@
-# NPC: the shade of an unhappy lover
-
 ## Kill Log
 
 | Zone | Room | Count |

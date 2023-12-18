@@ -1,5 +1,3 @@
-# NPC: a slave
-
 ## Kill Log
 
 | Zone | Room | Count |

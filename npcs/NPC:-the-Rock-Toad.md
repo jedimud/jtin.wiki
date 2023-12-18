@@ -1,5 +1,3 @@
-# NPC: the Rock Toad
-
 ## Kill Log
 
 | Zone | Room | Count |

@@ -1,5 +1,3 @@
-# NPC: a large man dressed in yellow
-
 ## Kill Log
 
 | Zone | Room | Count |

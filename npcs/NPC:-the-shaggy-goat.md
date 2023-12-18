@@ -1,5 +1,3 @@
-# NPC: the shaggy goat
-
 ## Kill Log
 
 | Zone | Room | Count |

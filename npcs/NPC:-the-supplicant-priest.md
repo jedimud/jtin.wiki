@@ -1,5 +1,3 @@
-# NPC: the supplicant priest
-
 ## Kill Log
 
 | Zone | Room | Count |

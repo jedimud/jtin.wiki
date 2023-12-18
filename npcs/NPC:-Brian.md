@@ -1,5 +1,3 @@
-# NPC: Brian
-
 ## Kill Log
 
 | Zone | Room | Count |

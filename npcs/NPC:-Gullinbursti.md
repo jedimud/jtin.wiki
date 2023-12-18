@@ -1,5 +1,3 @@
-# NPC: Gullinbursti
-
 ## Kill Log
 
 | Zone | Room | Count |

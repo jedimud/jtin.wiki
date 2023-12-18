@@ -1,5 +1,3 @@
-# NPC: Mr. Kelly
-
 ## Kill Log
 
 | Zone | Room | Count |
