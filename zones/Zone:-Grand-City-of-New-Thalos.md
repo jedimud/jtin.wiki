@@ -1,6 +1,6 @@
 No description
 
-## Connected Zones:
+## Connected Zones
 
 - [Zone: Amusement Park](https://github.com/jedimud/jtin/wiki/Zone:-Amusement-Park)
 - [Zone: Andrus Toy Land](https://github.com/jedimud/jtin/wiki/Zone:-Andrus-Toy-Land)

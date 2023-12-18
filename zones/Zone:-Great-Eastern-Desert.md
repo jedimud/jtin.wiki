@@ -1,6 +1,6 @@
 No description
 
-## Connected Zones:
+## Connected Zones
 
 - [Zone: Drow City](https://github.com/jedimud/jtin/wiki/Zone:-Drow-City)
 - [Zone: Grand City of New Thalos](https://github.com/jedimud/jtin/wiki/Zone:-Grand-City-of-New-Thalos)

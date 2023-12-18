@@ -1,10 +1,10 @@
 ## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
-| 0 | `!rests` |  | `potion` | `[waterwalk, rejuvenate(x2)]` |
+| 0 | `!rests` |  | `potion` | `[rejuvenate(x2), waterwalk]` |
 
 ## Tag Line
-`a dark jug of white fluid: mL 0 !rests potion [waterwalk, rejuvenate(x2)]`
+`a dark jug of white fluid: mL 0 !rests potion [rejuvenate(x2), waterwalk]`
 
 ## Sac Line
 `a dark jug of white fluid: 0 sac`

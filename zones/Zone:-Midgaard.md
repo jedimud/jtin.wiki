@@ -8,7 +8,7 @@ Find the Grunting Boar Inn at the east end of the Central Square. Upstairs, you'
 
 Midgaard is the most populous of the hometowns on JediMUD and is strongly recommended for newbies.
 
-## Connected Zones:
+## Connected Zones
 
 - [Zone: Balor](https://github.com/jedimud/jtin/wiki/Zone:-Balor)
 - [Zone: Camelot](https://github.com/jedimud/jtin/wiki/Zone:-Camelot)

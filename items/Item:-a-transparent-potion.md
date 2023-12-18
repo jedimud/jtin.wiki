@@ -1,10 +1,10 @@
 ## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
-| 0 | `!rests` |  | `potion` | `[detect poison, detect alignment, detect magic]` |
+| 0 | `!rests` |  | `potion` | `[detect alignment, detect magic, detect poison]` |
 
 ## Tag Line
-`a transparent potion: mL 0 !rests potion [detect poison, detect alignment, detect magic]`
+`a transparent potion: mL 0 !rests potion [detect alignment, detect magic, detect poison]`
 
 ## Sac Line
 `a transparent potion: 0 sac`

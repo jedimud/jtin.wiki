@@ -1,6 +1,6 @@
 No description
 
-## Connected Zones:
+## Connected Zones
 
 - [Zone: Abandoned Ship and the Deep Forest](https://github.com/jedimud/jtin/wiki/Zone:-Abandoned-Ship-and-the-Deep-Forest)
 - [Zone: Area Near Skara Brae](https://github.com/jedimud/jtin/wiki/Zone:-Area-Near-Skara-Brae)

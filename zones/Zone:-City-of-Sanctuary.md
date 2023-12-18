@@ -1,6 +1,6 @@
 No description
 
-## Connected Zones:
+## Connected Zones
 
 - [Zone: Abandoned Cathedral](https://github.com/jedimud/jtin/wiki/Zone:-Abandoned-Cathedral)
 - [Zone: Dragon Sea](https://github.com/jedimud/jtin/wiki/Zone:-Dragon-Sea)

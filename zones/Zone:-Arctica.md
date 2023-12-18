@@ -1,6 +1,6 @@
 No description
 
-## Connected Zones:
+## Connected Zones
 
 - [Zone: Aralu](https://github.com/jedimud/jtin/wiki/Zone:-Aralu)
 - [Zone: Mahn-tor](https://github.com/jedimud/jtin/wiki/Zone:-Mahn-tor)

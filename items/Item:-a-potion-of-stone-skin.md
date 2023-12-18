@@ -1,10 +1,10 @@
 ## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
-| 0 | `!mctpanjsrb` |  | `potion(hold)` | `[cure light, stone skin, cause light]` |
+| 0 | `!mctpanjsrb` |  | `potion(hold)` | `[cause light, cure light, stone skin]` |
 
 ## Tag Line
-`a potion of stone skin: mL 0 !mctpanjsrb potion(hold) [cure light, stone skin, cause light]`
+`a potion of stone skin: mL 0 !mctpanjsrb potion(hold) [cause light, cure light, stone skin]`
 
 ## Sac Line
 `a potion of stone skin: 0 sac`

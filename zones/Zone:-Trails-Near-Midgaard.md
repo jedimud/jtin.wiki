@@ -1,6 +1,6 @@
 No description
 
-## Connected Zones:
+## Connected Zones
 
 - [Zone: Ant Hill](https://github.com/jedimud/jtin/wiki/Zone:-Ant-Hill)
 - [Zone: Enfan City](https://github.com/jedimud/jtin/wiki/Zone:-Enfan-City)

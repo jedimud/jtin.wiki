@@ -1,5 +1,5 @@
 No description
 
-## Connected Zones:
+## Connected Zones
 
 - [Zone: Dragon Sea](https://github.com/jedimud/jtin/wiki/Zone:-Dragon-Sea)

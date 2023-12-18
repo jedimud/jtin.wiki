@@ -1,10 +1,10 @@
 ## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
-| 0 | `!rests` |  | `potion(hold)` | `[sense life, detect magic, detect invisibility]` |
+| 0 | `!rests` |  | `potion(hold)` | `[detect invisibility, detect magic, sense life]` |
 
 ## Tag Line
-`a dark blue potion: mL 0 !rests potion(hold) [sense life, detect magic, detect invisibility]`
+`a dark blue potion: mL 0 !rests potion(hold) [detect invisibility, detect magic, sense life]`
 
 ## Sac Line
 `a dark blue potion: 0 sac`

@@ -1,4 +1,4 @@
 No description
 
-## Connected Zones:
+## Connected Zones
 

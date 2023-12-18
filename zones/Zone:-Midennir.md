@@ -1,6 +1,6 @@
 No description
 
-## Connected Zones:
+## Connected Zones
 
 - [Zone: Dark Haon-dor](https://github.com/jedimud/jtin/wiki/Zone:-Dark-Haon-dor)
 - [Zone: Dwarven Kingdom](https://github.com/jedimud/jtin/wiki/Zone:-Dwarven-Kingdom)

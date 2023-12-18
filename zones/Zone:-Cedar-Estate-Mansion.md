@@ -1,5 +1,5 @@
 No description
 
-## Connected Zones:
+## Connected Zones
 
 - [Zone: Hellas](https://github.com/jedimud/jtin/wiki/Zone:-Hellas)

@@ -1,6 +1,6 @@
 No description
 
-## Connected Zones:
+## Connected Zones
 
 - [Zone: Arachnos](https://github.com/jedimud/jtin/wiki/Zone:-Arachnos)
 - [Zone: Goblinsville](https://github.com/jedimud/jtin/wiki/Zone:-Goblinsville)

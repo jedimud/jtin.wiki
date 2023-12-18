@@ -1,6 +1,6 @@
 No description
 
-## Connected Zones:
+## Connected Zones
 
 - [Zone: Midgaard Sewers](https://github.com/jedimud/jtin/wiki/Zone:-Midgaard-Sewers)
 - [Zone: Midgaard](https://github.com/jedimud/jtin/wiki/Zone:-Midgaard)

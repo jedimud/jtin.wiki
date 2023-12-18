@@ -1,10 +1,10 @@
 ## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
-| 0 | `!rests` |  | `scroll(hold)` | `[group invisibility, enchant armor]` |
+| 0 | `!rests` |  | `scroll(hold)` | `[enchant armor, group invisibility]` |
 
 ## Tag Line
-`a faded scroll: mL 0 !rests scroll(hold) [group invisibility, enchant armor]`
+`a faded scroll: mL 0 !rests scroll(hold) [enchant armor, group invisibility]`
 
 ## Sac Line
 `a faded scroll: 0 sac`

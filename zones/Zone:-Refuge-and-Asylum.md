@@ -1,5 +1,5 @@
 No description
 
-## Connected Zones:
+## Connected Zones
 
 - [Zone: Floodland](https://github.com/jedimud/jtin/wiki/Zone:-Floodland)

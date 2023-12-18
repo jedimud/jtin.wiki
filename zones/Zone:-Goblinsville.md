@@ -1,5 +1,5 @@
 No description
 
-## Connected Zones:
+## Connected Zones
 
 - [Zone: Dark Haon-dor](https://github.com/jedimud/jtin/wiki/Zone:-Dark-Haon-dor)

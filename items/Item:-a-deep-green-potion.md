@@ -1,10 +1,10 @@
 ## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
-| 0 | `!rests` |  | `potion(hold)` | `[stone skin, blindness]` |
+| 0 | `!rests` |  | `potion(hold)` | `[blindness, stone skin]` |
 
 ## Tag Line
-`a deep-green potion: mL 0 !rests potion(hold) [stone skin, blindness]`
+`a deep-green potion: mL 0 !rests potion(hold) [blindness, stone skin]`
 
 ## Sac Line
 `a deep-green potion: 0 sac`
