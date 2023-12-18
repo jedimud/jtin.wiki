@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 10 | `!twnrb` | `+3int +12ac` | `armor(head)` |  |
 
-## Tag Line:
+## Tag Line
 `a wizard's hat: mL 10 !twnrb +12ac armor(head)`
 
-## Sac Line:
+## Sac Line
 `a wizard's hat: +3 sac (L)`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!c` | `1D5(3.0)` | `weapon(wield)` |  |
 
-## Tag Line:
+## Tag Line
 `a long serrated knife: mL 0 !c 1D5(3.0) weapon(wield)`
 
-## Sac Line:
+## Sac Line
 `a long serrated knife: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

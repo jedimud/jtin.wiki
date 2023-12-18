@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` |  | `food` |  |
 
-## Tag Line:
+## Tag Line
 `a moldy potato: mL 0 !rests food`
 
-## Sac Line:
+## Sac Line
 `a moldy potato: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

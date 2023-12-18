@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
-| 0 | `!rests` |  | `potion` | `[cure critic(x2), cure serious]` |
+| 0 | `!rests` |  | `potion` | `[cure serious, cure critic(x2)]` |
 
-## Tag Line:
-`a blue potion: mL 0 !rests potion [cure critic(x2), cure serious]`
+## Tag Line
+`a blue potion: mL 0 !rests potion [cure serious, cure critic(x2)]`
 
-## Sac Line:
+## Sac Line
 `a blue potion: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!mc` | `+4hpR` | `light` |  |
 
-## Tag Line:
+## Tag Line
 `the master's lantern: mL 0 !mc light`
 
-## Sac Line:
+## Sac Line
 `the master's lantern: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

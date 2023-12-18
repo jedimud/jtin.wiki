@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` |  | `trash` |  |
 
-## Tag Line:
+## Tag Line
 `an historical scroll: mL 0 !rests trash`
 
-## Sac Line:
+## Sac Line
 `an historical scroll: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

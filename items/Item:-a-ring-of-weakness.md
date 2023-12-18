@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` | `-5str -20mn` | `armor(ring)` |  |
 
-## Tag Line:
+## Tag Line
 `a ring of weakness: mL 0 !rests armor(ring)`
 
-## Sac Line:
+## Sac Line
 `a ring of weakness: -25 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

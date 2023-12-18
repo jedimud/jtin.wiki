@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` | `+30ac` | `armor(on body)` |  |
 
-## Tag Line:
+## Tag Line
 `a black leather uniform: mL 0 !rests +30ac armor(on body)`
 
-## Sac Line:
+## Sac Line
 `a black leather uniform: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

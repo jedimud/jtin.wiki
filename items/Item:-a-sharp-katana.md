@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 3 | `!mctwpajsrb` | `5D3(10.0) +1con` | `weapon(wield)` |  |
 
-## Tag Line:
+## Tag Line
 `a sharp katana: mL 3 !mctwpajsrb 5D3(10.0) weapon(wield)`
 
-## Sac Line:
+## Sac Line
 `a sharp katana: +1 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

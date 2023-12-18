@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 10 | `!rests` | `+5ac` | `armor` |  |
 
-## Tag Line:
+## Tag Line
 `a demon-faced talisman: mL 10 !rests +5ac armor`
 
-## Sac Line:
+## Sac Line
 `a demon-faced talisman: +1 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!mctwnb` | `3D3(6.0)` | `weapon(wield, hold)` |  |
 
-## Tag Line:
+## Tag Line
 `a trident: mL 0 !mctwnb 3D3(6.0) weapon(wield, hold)`
 
-## Sac Line:
+## Sac Line
 `a trident: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

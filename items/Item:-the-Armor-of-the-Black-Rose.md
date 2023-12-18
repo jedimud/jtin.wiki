@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` | `+15hp +1con` | `armor(on body)` |  |
 
-## Tag Line:
+## Tag Line
 `the armor of the black rose: mL 0 !rests armor(on body)`
 
-## Sac Line:
+## Sac Line
 `the armor of the black rose: +16 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

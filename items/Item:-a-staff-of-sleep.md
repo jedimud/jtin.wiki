@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!twn` |  | `staff(hold)` | `[sleep(x2)]` |
 
-## Tag Line:
+## Tag Line
 `a staff of sleep: mL 0 !twn staff(hold) [sleep(x2)]`
 
-## Sac Line:
+## Sac Line
 `a staff of sleep: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

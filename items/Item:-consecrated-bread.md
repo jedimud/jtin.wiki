@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!mctwanjsrb G!` |  | `food(hold)` |  |
 
-## Tag Line:
+## Tag Line
 `consecrated bread: mL 0 !mctwanjsrb G! food(hold)`
 
-## Sac Line:
+## Sac Line
 `consecrated bread: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

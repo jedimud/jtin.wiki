@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` |  | `treasure` |  |
 
-## Tag Line:
+## Tag Line
 `a glittering diamond: mL 0 !rests treasure`
 
-## Sac Line:
+## Sac Line
 `a glittering diamond: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

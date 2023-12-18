@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!twn` |  | `wand(hold)` | `[fireball(x4)]` |
 
-## Tag Line:
+## Tag Line
 `a magical wand: mL 0 !twn wand(hold) [fireball(x4)]`
 
-## Sac Line:
+## Sac Line
 `a magical wand: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

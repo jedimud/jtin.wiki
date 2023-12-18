@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` |  | `trash(hold)` |  |
 
-## Tag Line:
+## Tag Line
 `a broom: mL 0 !rests trash(hold)`
 
-## Sac Line:
+## Sac Line
 `a broom: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

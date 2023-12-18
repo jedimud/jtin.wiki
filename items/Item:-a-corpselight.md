@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 8 | `!pjb !G` | `+1dam -3hp` | `light` |  |
 
-## Tag Line:
+## Tag Line
 `a corpselight: mL 8 !pjb !G light`
 
-## Sac Line:
+## Sac Line
 `a corpselight: -2 sac (L)`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

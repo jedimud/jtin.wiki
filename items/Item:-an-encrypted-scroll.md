@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
-| 0 | `!rests` |  | `scroll(hold)` | `[remove poison, remove curse, cure blind]` |
+| 0 | `!rests` |  | `scroll(hold)` | `[cure blind, remove poison, remove curse]` |
 
-## Tag Line:
-`an encrypted scroll: mL 0 !rests scroll(hold) [remove poison, remove curse, cure blind]`
+## Tag Line
+`an encrypted scroll: mL 0 !rests scroll(hold) [cure blind, remove poison, remove curse]`
 
-## Sac Line:
+## Sac Line
 `an encrypted scroll: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

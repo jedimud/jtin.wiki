@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` | `+1cha` | `worn(head, hold)` |  |
 
-## Tag Line:
+## Tag Line
 `wild flowers: mL 0 !rests worn(head, hold)`
 
-## Sac Line:
+## Sac Line
 `wild flowers: +1 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

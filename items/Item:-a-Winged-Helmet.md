@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 8 | `!mcnsb !N` | `+4mvR` | `worn(head)` |  |
 
-## Tag Line:
+## Tag Line
 `a winged helmet: mL 8 !mcnsb !N worn(head)`
 
-## Sac Line:
+## Sac Line
 `a winged helmet: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

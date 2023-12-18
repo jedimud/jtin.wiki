@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` |  | `potion(hold)` | `[armor]` |
 
-## Tag Line:
+## Tag Line
 `a red potion of armor: mL 0 !rests potion(hold) [armor]`
 
-## Sac Line:
+## Sac Line
 `a red potion of armor: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

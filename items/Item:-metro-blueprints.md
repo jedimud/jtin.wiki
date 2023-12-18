@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!wpan` | `+1int` | `other(hold)` |  |
 
-## Tag Line:
+## Tag Line
 `metro blueprints: mL 0 !wpan other(hold)`
 
-## Sac Line:
+## Sac Line
 `metro blueprints: +1 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

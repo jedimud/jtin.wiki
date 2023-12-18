@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 20 | `!mctwpanjsr` |  | `instrument(wield)` |  |
 
-## Tag Line:
+## Tag Line
 `a bardic harp: mL 20 !mctwpanjsr instrument(wield)`
 
-## Sac Line:
+## Sac Line
 `a bardic harp: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` | `+1con +6ac` | `armor(head)` |  |
 
-## Tag Line:
+## Tag Line
 `the crown of divinity: mL 0 !rests +6ac armor(head)`
 
-## Sac Line:
+## Sac Line
 `the crown of divinity: +1 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

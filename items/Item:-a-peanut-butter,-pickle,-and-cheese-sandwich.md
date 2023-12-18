@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!mctwpanjsrb` |  | `food` |  |
 
-## Tag Line:
+## Tag Line
 `a peanut butter, pickle, and cheese sandwich: mL 0 !mctwpanjsrb food`
 
-## Sac Line:
+## Sac Line
 `a peanut butter, pickle, and cheese sandwich: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

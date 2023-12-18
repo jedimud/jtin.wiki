@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
-| 0 | `!rests` |  | `potion(hold)` | `[sanctuary, web]` |
+| 0 | `!rests` |  | `potion(hold)` | `[web, sanctuary]` |
 
-## Tag Line:
-`a crystal vial: mL 0 !rests potion(hold) [sanctuary, web]`
+## Tag Line
+`a crystal vial: mL 0 !rests potion(hold) [web, sanctuary]`
 
-## Sac Line:
+## Sac Line
 `a crystal vial: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

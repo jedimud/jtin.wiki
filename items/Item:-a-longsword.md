@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!mc` | `1D8(4.5)` | `weapon(wield)` |  |
 
-## Tag Line:
+## Tag Line
 `a longsword: mL 0 !mc 1D8(4.5) weapon(wield)`
 
-## Sac Line:
+## Sac Line
 `a longsword: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

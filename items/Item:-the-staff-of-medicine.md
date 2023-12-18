@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 10 | `!mtwpanjsrb !E` |  | `treasure(hold)` |  |
 
-## Tag Line:
+## Tag Line
 `the staff of medicine: mL 10 !mtwpanjsrb !E treasure(hold)`
 
-## Sac Line:
+## Sac Line
 `the staff of medicine: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

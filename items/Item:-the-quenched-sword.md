@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!mctn` | `3D4(7.5)` | `weapon(wield, hold)` |  |
 
-## Tag Line:
+## Tag Line
 `the quenched sword: mL 0 !mctn 3D4(7.5) weapon(wield, hold)`
 
-## Sac Line:
+## Sac Line
 `the quenched sword: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

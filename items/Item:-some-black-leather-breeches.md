@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` | `+10mn +1cha` | `worn(legs)` |  |
 
-## Tag Line:
+## Tag Line
 `some black leather breeches: mL 0 !rests worn(legs)`
 
-## Sac Line:
+## Sac Line
 `some black leather breeches: +11 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

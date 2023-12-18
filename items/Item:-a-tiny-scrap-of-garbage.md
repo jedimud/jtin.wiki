@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` |  | `device` |  |
 
-## Tag Line:
+## Tag Line
 `a tiny scrap of garbage: mL 0 !rests device`
 
-## Sac Line:
+## Sac Line
 `a tiny scrap of garbage: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

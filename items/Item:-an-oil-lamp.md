@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` |  | `light` |  |
 
-## Tag Line:
+## Tag Line
 `an oil lamp: mL 0 !rests light`
 
-## Sac Line:
+## Sac Line
 `an oil lamp: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

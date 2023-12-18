@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 8 | `!mctwpajsrb` |  | `worn` |  |
 
-## Tag Line:
+## Tag Line
 `a gold ryo coin on a rawhide string: mL 8 !mctwpajsrb worn`
 
-## Sac Line:
+## Sac Line
 `a gold ryo coin on a rawhide string: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

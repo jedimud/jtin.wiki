@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` |  | `key(hold)` |  |
 
-## Tag Line:
+## Tag Line
 `an engraved ebony seal: mL 0 !rests key(hold)`
 
-## Sac Line:
+## Sac Line
 `an engraved ebony seal: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!E` |  | `light` |  |
 
-## Tag Line:
+## Tag Line
 `the heart of a star: mL 0 !E light`
 
-## Sac Line:
+## Sac Line
 `the heart of a star: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

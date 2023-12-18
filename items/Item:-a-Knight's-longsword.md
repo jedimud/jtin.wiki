@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 3 | `!mctnjsb` | `5D3(10.0) +5hpR` | `weapon(wield)` |  |
 
-## Tag Line:
+## Tag Line
 `a knight's longsword: mL 3 !mctnjsb 5D3(10.0) weapon(wield)`
 
-## Sac Line:
+## Sac Line
 `a knight's longsword: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

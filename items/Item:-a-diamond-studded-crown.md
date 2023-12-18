@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 5 | `!tansr !E` | `+2str` | `armor(head)` |  |
 
-## Tag Line:
+## Tag Line
 `a diamond studded crown: mL 5 !tansr !E armor(head)`
 
-## Sac Line:
+## Sac Line
 `a diamond studded crown: +2 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

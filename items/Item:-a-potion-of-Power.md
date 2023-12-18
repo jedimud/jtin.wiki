@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` |  | `potion(hold)` | `[strength]` |
 
-## Tag Line:
+## Tag Line
 `a potion of power: mL 0 !rests potion(hold) [strength]`
 
-## Sac Line:
+## Sac Line
 `a potion of power: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

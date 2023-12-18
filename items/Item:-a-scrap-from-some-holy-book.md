@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` |  | `note` |  |
 
-## Tag Line:
+## Tag Line
 `a scrap from some holy book: mL 0 !rests note`
 
-## Sac Line:
+## Sac Line
 `a scrap from some holy book: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

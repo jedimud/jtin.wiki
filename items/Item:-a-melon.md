@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` |  | `food` |  |
 
-## Tag Line:
+## Tag Line
 `a melon: mL 0 !rests food`
 
-## Sac Line:
+## Sac Line
 `a melon: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

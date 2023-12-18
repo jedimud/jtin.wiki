@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!m !G` | `-2arm +1con +14ac` | `armor(on body)` |  |
 
-## Tag Line:
+## Tag Line
 `the black rook armor: mL 0 !m !G +14ac armor(on body)`
 
-## Sac Line:
+## Sac Line
 `the black rook armor: +1 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

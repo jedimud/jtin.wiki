@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` |  | `container(+75)` |  |
 
-## Tag Line:
+## Tag Line
 `a large wooden cheese crate: mL 0 !rests container(+75)`
 
-## Sac Line:
+## Sac Line
 `a large wooden cheese crate: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

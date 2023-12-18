@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 3 | `!rests` | `+3ac` | `armor(about body)` |  |
 
-## Tag Line:
+## Tag Line
 `tattered clerical robe: mL 3 !rests +3ac armor(about body)`
 
-## Sac Line:
+## Sac Line
 `tattered clerical robe: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

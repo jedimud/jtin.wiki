@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 7 | `!twpn E!` | `+5mn +10mv +2ac` | `armor(head)` |  |
 
-## Tag Line:
+## Tag Line
 `a feathered headband: mL 7 !twpn E! +2ac armor(head)`
 
-## Sac Line:
+## Sac Line
 `a feathered headband: +15 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

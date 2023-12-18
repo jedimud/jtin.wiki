@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 7 | `!mcwpanjsrb` | `+2con +3hpR` | `worn(about body)` |  |
 
-## Tag Line:
+## Tag Line
 `a soft black cloak: mL 7 !mcwpanjsrb worn(about body)`
 
-## Sac Line:
+## Sac Line
 `a soft black cloak: +2 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

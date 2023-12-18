@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 10 | `!b N!` | `+10mn +1hit` | `worn(neck)` |  |
 
-## Tag Line:
+## Tag Line
 `dark spiked collar: mL 10 !b N! worn(neck)`
 
-## Sac Line:
+## Sac Line
 `dark spiked collar: +11 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

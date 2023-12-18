@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` | `+15mv +5age` | `light` |  |
 
-## Tag Line:
+## Tag Line
 `the map maker's compass: mL 0 !rests light`
 
-## Sac Line:
+## Sac Line
 `the map maker's compass: +15 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

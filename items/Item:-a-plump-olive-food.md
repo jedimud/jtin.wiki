@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` |  | `food` |  |
 
-## Tag Line:
+## Tag Line
 `a plump olive food: mL 0 !rests food`
 
-## Sac Line:
+## Sac Line
 `a plump olive food: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

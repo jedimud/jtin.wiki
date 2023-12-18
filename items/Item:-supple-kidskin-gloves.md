@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 7 | `!mcwpanjsrb` | `+2dex +3hpR +2ac` | `armor(hands)` |  |
 
-## Tag Line:
+## Tag Line
 `supple kidskin gloves: mL 7 !mcwpanjsrb +2ac armor(hands)`
 
-## Sac Line:
+## Sac Line
 `supple kidskin gloves: +2 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

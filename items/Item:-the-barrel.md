@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` |  | `liq-container(+50)` |  |
 
-## Tag Line:
+## Tag Line
 `the barrel: mL 0 !rests liq-container(+50)`
 
-## Sac Line:
+## Sac Line
 `the barrel: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

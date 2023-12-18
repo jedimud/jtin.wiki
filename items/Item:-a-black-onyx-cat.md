@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 10 | `!rests` | `+2cha` | `light` |  |
 
-## Tag Line:
+## Tag Line
 `a black onyx cat: mL 10 !rests light`
 
-## Sac Line:
+## Sac Line
 `a black onyx cat: +2 sac (L)`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

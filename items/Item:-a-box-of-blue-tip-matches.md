@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` |  | `light` |  |
 
-## Tag Line:
+## Tag Line
 `a box of blue tip matches: mL 0 !rests light`
 
-## Sac Line:
+## Sac Line
 `a box of blue tip matches: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

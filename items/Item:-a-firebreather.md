@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 0 | `!rests` |  | `liq-container(+8)` |  |
 
-## Tag Line:
+## Tag Line
 `a firebreather: mL 0 !rests liq-container(+8)`
 
-## Sac Line:
+## Sac Line
 `a firebreather: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder

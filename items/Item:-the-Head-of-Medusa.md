@@ -1,13 +1,13 @@
-## Details:
+## Details
 | ML | Rests | Affects | Type | Spells |
 | -: | :---- | :------ | :--- | :----- |
 | 15 | `!rests` |  | `wand(hold)` | `[petrification(x2)]` |
 
-## Tag Line:
+## Tag Line
 `the head of medusa: mL 15 !rests wand(hold) [petrification(x2)]`
 
-## Sac Line:
+## Sac Line
 `the head of medusa: 0 sac`
 
-## Loot Log:
+## Loot Log
 Loot Log Placeholder
