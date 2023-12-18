@@ -1,0 +1,13 @@
+# NPC: a carrier pigeon
+
+## Kill Log
+
+| Zone | Room | Count |
+| :--- | :--- | ----: |
+| [Monastery](https://github.com/jedimud/jtin/wiki/Zone:-Monastery) | 5860 - In the abbot's study | 2 |
+
+## Loot Log
+
+| Item | Zone | Room | Count |
+| ---- | :--- | :--- | ----: |
+
