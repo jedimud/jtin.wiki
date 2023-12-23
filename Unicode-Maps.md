@@ -94,7 +94,7 @@ Map features can be called with `room` or `map` aliases.
 
 # Status
 
-Total: **129** maps, **8889** Rooms, **16164** paths
+Total: **129** maps, **8959** Rooms, **16318** paths
 
 | Zone | Map | Status |
 | :--- | :-- | :----- |
@@ -108,7 +108,7 @@ Total: **129** maps, **8889** Rooms, **16164** paths
 | Arachnos | `Arachnos.map` | :o: |
 | Aralu | `Aralu.map` | :white_check_mark: |
 | Arcadia | `Arcadia.map` | :o: |
-| Arctic Empire | `the Arctic Empire.map` | :o: |
+| Arctic Empire | `the Arctic Empire.map` | :white_check_mark: |
 | Arctica | `Arctica.map` | :white_check_mark: |
 | Area Near Skara Brae | `the area near Skara Brae.map` | :white_check_mark: |
 | Balor | `the Balor.map` | :white_check_mark: |
