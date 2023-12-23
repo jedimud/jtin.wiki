@@ -8,3 +8,8 @@ No description
 - [Floodland](https://github.com/jedimud/jtin/wiki/Zone:-Floodland)
 - [Sieged Castle](https://github.com/jedimud/jtin/wiki/Zone:-Sieged-Castle)
 - [Skara Brae](https://github.com/jedimud/jtin/wiki/Zone:-Skara-Brae)
+
+## NPCs
+
+| Name | Room | Drop |
+| :--- | :--- | :--- |

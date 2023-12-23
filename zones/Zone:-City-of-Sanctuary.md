@@ -7,3 +7,8 @@ No description
 - [Floodland](https://github.com/jedimud/jtin/wiki/Zone:-Floodland)
 - [Mahn-tor](https://github.com/jedimud/jtin/wiki/Zone:-Mahn-tor)
 - [Watch Tower](https://github.com/jedimud/jtin/wiki/Zone:-Watch-Tower)
+
+## NPCs
+
+| Name | Room | Drop |
+| :--- | :--- | :--- |

@@ -7,3 +7,8 @@ No description
 - [Midennir](https://github.com/jedimud/jtin/wiki/Zone:-Midennir)
 - [Midgaard](https://github.com/jedimud/jtin/wiki/Zone:-Midgaard)
 - [Moria](https://github.com/jedimud/jtin/wiki/Zone:-Moria)
+
+## NPCs
+
+| Name | Room | Drop |
+| :--- | :--- | :--- |

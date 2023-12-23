@@ -6,3 +6,8 @@ No description
 - [Midgaard](https://github.com/jedimud/jtin/wiki/Zone:-Midgaard)
 - [Northern Plains](https://github.com/jedimud/jtin/wiki/Zone:-Northern-Plains)
 - [Shire Village](https://github.com/jedimud/jtin/wiki/Zone:-Shire-Village)
+
+## NPCs
+
+| Name | Room | Drop |
+| :--- | :--- | :--- |

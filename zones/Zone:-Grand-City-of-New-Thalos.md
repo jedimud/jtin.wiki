@@ -19,3 +19,8 @@ No description
 - [Straight Path](https://github.com/jedimud/jtin/wiki/Zone:-Straight-Path)
 - [Valhalla](https://github.com/jedimud/jtin/wiki/Zone:-Valhalla)
 - [Wamphyri Aerie](https://github.com/jedimud/jtin/wiki/Zone:-Wamphyri-Aerie)
+
+## NPCs
+
+| Name | Room | Drop |
+| :--- | :--- | :--- |

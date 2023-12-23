@@ -11,3 +11,8 @@ No description
 - [Star Wars](https://github.com/jedimud/jtin/wiki/Zone:-Star-Wars)
 - [Trog Caves and Outpost](https://github.com/jedimud/jtin/wiki/Zone:-Trog-Caves-and-Outpost)
 - [Wayhouse](https://github.com/jedimud/jtin/wiki/Zone:-Wayhouse)
+
+## NPCs
+
+| Name | Room | Drop |
+| :--- | :--- | :--- |

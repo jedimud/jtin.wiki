@@ -10,3 +10,8 @@ No description
 - [Midennir](https://github.com/jedimud/jtin/wiki/Zone:-Midennir)
 - [River Island Of Minos](https://github.com/jedimud/jtin/wiki/Zone:-River-Island-Of-Minos)
 - [Underworld](https://github.com/jedimud/jtin/wiki/Zone:-Underworld)
+
+## NPCs
+
+| Name | Room | Drop |
+| :--- | :--- | :--- |
