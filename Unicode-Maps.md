@@ -94,30 +94,30 @@ Map features can be called with `room` or `map` aliases.
 
 # Status
 
-Total: **129** maps, **6738** Rooms, **14496** paths
+Total: **129** maps, **8684** Rooms, **15817** paths
 
 | Zone | Map | Status |
 | :--- | :-- | :----- |
 | Abandoned Cathedral | `The Abandoned Cathedral.map` | :o: |
 | Abandoned Ship and the Deep Forest | `The Abandoned Ship and the Deep Forest.map` | :white_check_mark: |
-| Abyss | `the Abyss.map` | :o: |
+| Abyss | `the Abyss.map` | :white_check_mark: |
 | Amber Forest | `the Amber Forest.map` | :o: |
 | Amusement Park | `Amusement Park.map` | :white_check_mark: |
-| Andrus Toy Land | `Andrus Toy Land.map` | :o: |
+| Andrus Toy Land | `Andrus Toy Land.map` | :white_check_mark: |
 | Ant Hill | `The Ant Hill.map` | :o: |
 | Arachnos | `Arachnos.map` | :o: |
-| Aralu | `Aralu.map` | :link: |
+| Aralu | `Aralu.map` | :white_check_mark: |
 | Arcadia | `Arcadia.map` | :o: |
 | Arctic Empire | `the Arctic Empire.map` | :o: |
-| Arctica | `Arctica.map` | :o: |
+| Arctica | `Arctica.map` | :white_check_mark: |
 | Area Near Skara Brae | `the area near Skara Brae.map` | :white_check_mark: |
 | Balor | `the Balor.map` | :white_check_mark: |
 | Bardic Colleges | `The Bardic Colleges.map` | :white_check_mark: |
-| Camelot | `Camelot.map` | :o: |
+| Camelot | `Camelot.map` | :white_check_mark: |
 | Castle Mistamere | `Castle Mistamere.map` | :link: |
 | Cedar Estate Mansion | `Cedar Estate Mansion.map` | :o: |
 | Cheers | `Cheers.map` | :white_check_mark: |
-| Chess Board | `The Chess Board.map` | :o: |
+| Chess Board | `The Chess Board.map` | :white_check_mark: |
 | City of Sanctuary | `the city of Sanctuary.map` | :o: |
 | Corsair Citadel | `The Corsair Citadel.map` | :white_check_mark: |
 | Crystal Caves | `the Crystal Caves.map` | :white_check_mark: |
@@ -133,7 +133,7 @@ Total: **129** maps, **6738** Rooms, **14496** paths
 | Enfan City | `Enfan City.map` | :white_check_mark: |
 | Floodland | `Floodland.map` | :o: |
 | Frobozs Factory | `Frobozs Factory.map` | :white_check_mark: |
-| Galaxy | `the Galaxy.map` | :o: |
+| Galaxy | `the Galaxy.map` | :white_check_mark: |
 | Goblinsville | `Goblinsville.map` | :white_check_mark: |
 | God Complex | `the God Complex.map` | :link: |
 | Grand City of New Thalos | `the grand city of New Thalos.map` <br> `the grand city of New Thalos - Anti-Paladin Guild.map` <br> `the grand city of New Thalos - Bard Guild.map` <br> `the grand city of New Thalos - Cleric Guild.map` <br> `the grand city of New Thalos - Jails.map` <br> `the grand city of New Thalos - Jedi Guild.map` <br> `the grand city of New Thalos - Mage Guild.map` <br> `the grand city of New Thalos - Ninja Guild.map` <br> `the grand city of New Thalos - Palace.map` <br> `the grand city of New Thalos - Paladin Guild.map` <br> `the grand city of New Thalos - Sohei Guild.map` <br> `the grand city of New Thalos - Thief Guild.map` <br> `the grand city of New Thalos - Warrior Guild.map` | :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :o: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: |
@@ -150,13 +150,13 @@ Total: **129** maps, **6738** Rooms, **14496** paths
 | Lost City of Old Thalos | `the lost city of Old Thalos.map` | :white_check_mark: |
 | Lost Isle of Shaedar | `Lost Isle of Shaedar.map` | :white_check_mark: |
 | Lower Moria | `Lower Moria.map` | :o: |
-| Mahn-tor | `Mahn-Tor.map` | :o: |
+| Mahn-tor | `Mahn-Tor.map` | :white_check_mark: |
 | Metro | `The Metro.map` | :white_check_mark: |
 | Midennir | `MidenNir.map` | :white_check_mark: |
 | Midennir Extension | `MidenNir Extension.map` | :white_check_mark: |
 | Midgaard | `Midgaard.map` <br> `Midgaard - Anti-Paladin Guild.map` <br> `Midgaard - Bard Guild.map` <br> `Midgaard - Cleric Guild.map` <br> `Midgaard - Jedi Guild.map` <br> `Midgaard - Mage Guild.map` <br> `Midgaard - Ninja Guild.map` <br> `Midgaard - Paladin Guild.map` <br> `Midgaard - Sohei Guild.map` <br> `Midgaard - Thief Guild.map` <br> `Midgaard - Warrior Guild.map` | :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: |
 | Midgaard Sewers | `The Midgaard Sewers.map` | :white_check_mark: |
-| Midgaard Temple | `the Midgaard Temple.map` | :o: |
+| Midgaard Temple | `the Midgaard Temple.map` | :white_check_mark: |
 | Midgaard Zoo | `the Midgaard Zoo.map` | :white_check_mark: |
 | Monastery | `The Monastery.map` | :white_check_mark: |
 | Moria | `Moria.map` | :o: |

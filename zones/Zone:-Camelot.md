@@ -2,6 +2,7 @@ No description
 
 ## Connected Zones
 
+- [Great Eastern Desert](https://github.com/jedimud/jtin/wiki/Zone:-Great-Eastern-Desert)
 - [Midgaard](https://github.com/jedimud/jtin/wiki/Zone:-Midgaard)
 
 ## NPCs
