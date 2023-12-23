@@ -94,7 +94,7 @@ Map features can be called with `room` or `map` aliases.
 
 # Status
 
-Total: **130** maps, **9390** Rooms, **17345** paths
+Total: **130** maps, **9581** Rooms, **17805** paths
 
 | Zone | Map | Status |
 | :--- | :-- | :----- |
@@ -181,7 +181,7 @@ Total: **130** maps, **9390** Rooms, **17345** paths
 | Trails Around Midgaard | `the trails around Midgaard.map` | :white_check_mark: |
 | Trails Near Midgaard | `the trails near Midgaard.map` | :white_check_mark: |
 | Training Grounds | `The Training Grounds.map` | :white_check_mark: |
-| Trog Caves and Outpost | `the Trog Caves and Outpost.map` | :o: |
+| Trog Caves and Outpost | `the Trog Caves and Outpost.map` | :white_check_mark: |
 | Underworld | `The Underworld.map` | :white_check_mark: |
 | Valhalla | `Valhalla.map` | :o: |
 | Wamphyri Aerie | `Wamphyri Aerie.map` | :white_check_mark: |
