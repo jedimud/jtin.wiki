@@ -94,7 +94,7 @@ Map features can be called with `room` or `map` aliases.
 
 # Status
 
-Total: **129** maps, **8762** Rooms, **16013** paths
+Total: **129** maps, **8889** Rooms, **16164** paths
 
 | Zone | Map | Status |
 | :--- | :-- | :----- |
@@ -131,7 +131,7 @@ Total: **129** maps, **8762** Rooms, **16013** paths
 | Dwarven Kingdom | `the Dwarven Kingdom.map` | :white_check_mark: |
 | Emerald Maze | `The Emerald Maze.map` | :link: |
 | Enfan City | `Enfan City.map` | :white_check_mark: |
-| Floodland | `Floodland.map` | :o: |
+| Floodland | `Floodland.map` | :white_check_mark: |
 | Frobozs Factory | `Frobozs Factory.map` | :white_check_mark: |
 | Galaxy | `the Galaxy.map` | :white_check_mark: |
 | Goblinsville | `Goblinsville.map` | :white_check_mark: |
@@ -166,7 +166,7 @@ Total: **129** maps, **8762** Rooms, **16013** paths
 | Owlery | `the Owlery.map` | :o: |
 | Players Keeps | `The Players Keeps.map` | :o: |
 | Pyramid of Doom! | `Pyramid of DOOM!.map` | :o: |
-| Refuge and Asylum | `Refuge and Asylum.map` | :link: |
+| Refuge and Asylum | `Refuge and Asylum.map` | :white_check_mark: |
 | River Island Of Minos | `River Island Of Minos.map` <br> `River Island Of Minos - The Sea of Dreams.map` | :white_check_mark: <br> :link: |
 | Rome | `Rome.map` | :white_check_mark: |
 | Sesame Street and Muppet Theatre | `Sesame Street and Muppet Theatre.map` | :white_check_mark: |
@@ -176,7 +176,7 @@ Total: **129** maps, **8762** Rooms, **16013** paths
 | Southern Part of Midgaard | `the southern part of Midgaard.map` | :white_check_mark: |
 | Star Wars | `Star Wars.map` | :o: |
 | Straight Path | `The Straight Path.map` | :white_check_mark: |
-| Three of Swords | `Three of Swords.map` | :o: |
+| Three of Swords | `Three of Swords.map` | :white_check_mark: |
 | Trails Around Midgaard | `the trails around Midgaard.map` | :white_check_mark: |
 | Trails Near Midgaard | `the trails near Midgaard.map` | :white_check_mark: |
 | Training Grounds | `The Training Grounds.map` | :white_check_mark: |
