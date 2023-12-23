@@ -94,7 +94,7 @@ Map features can be called with `room` or `map` aliases.
 
 # Status
 
-Total: **129** maps, **9145** Rooms, **16721** paths
+Total: **129** maps, **9315** Rooms, **17231** paths
 
 | Zone | Map | Status |
 | :--- | :-- | :----- |
@@ -136,7 +136,7 @@ Total: **129** maps, **9145** Rooms, **16721** paths
 | Galaxy | `the Galaxy.map` | :white_check_mark: |
 | Goblinsville | `Goblinsville.map` | :white_check_mark: |
 | God Complex | `the God Complex.map` | :link: |
-| Grand City of New Thalos | `the grand city of New Thalos.map` <br> `the grand city of New Thalos - Anti-Paladin Guild.map` <br> `the grand city of New Thalos - Bard Guild.map` <br> `the grand city of New Thalos - Cleric Guild.map` <br> `the grand city of New Thalos - Jails.map` <br> `the grand city of New Thalos - Jedi Guild.map` <br> `the grand city of New Thalos - Mage Guild.map` <br> `the grand city of New Thalos - Ninja Guild.map` <br> `the grand city of New Thalos - Palace.map` <br> `the grand city of New Thalos - Paladin Guild.map` <br> `the grand city of New Thalos - Sohei Guild.map` <br> `the grand city of New Thalos - Thief Guild.map` <br> `the grand city of New Thalos - Warrior Guild.map` | :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :o: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: |
+| Grand City of New Thalos | `the grand city of New Thalos.map` <br> `the grand city of New Thalos - Anti-Paladin Guild.map` <br> `the grand city of New Thalos - Bard Guild.map` <br> `the grand city of New Thalos - Cleric Guild.map` <br> `the grand city of New Thalos - Jails.map` <br> `the grand city of New Thalos - Jedi Guild.map` <br> `the grand city of New Thalos - Mage Guild.map` <br> `the grand city of New Thalos - Ninja Guild.map` <br> `the grand city of New Thalos - Palace.map` <br> `the grand city of New Thalos - Paladin Guild.map` <br> `the grand city of New Thalos - Sohei Guild.map` <br> `the grand city of New Thalos - Thief Guild.map` <br> `the grand city of New Thalos - Warrior Guild.map` | :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: |
 | Great Eastern Desert | `the Great Eastern Desert.map` | :white_check_mark: |
 | Great Pyramid | `The Great Pyramid.map` | :white_check_mark: |
 | Gyles Keep | `Gyles Keep.map` | :white_check_mark: |
@@ -174,7 +174,7 @@ Total: **129** maps, **9145** Rooms, **16721** paths
 | Sieged Castle | `the Sieged Castle.map` | :white_check_mark: |
 | Skara Brae | `Skara Brae.map` <br> `Skara Brae - Anti-Paladin Guild.map` <br> `Skara Brae - Bard Guild.map` <br> `Skara Brae - Cleric Guild.map` <br> `Skara Brae - Green Lung Bar.map` <br> `Skara Brae - Jedi Guild.map` <br> `Skara Brae - Mage Guild.map` <br> `Skara Brae - Ninja Guild.map` <br> `Skara Brae - Paladin Guild.map` <br> `Skara Brae - Sohei Guild.map` <br> `Skara Brae - Thief Guild.map` <br> `Skara Brae - Warrior Guild.map` <br> `Skara Brae - Welcome Center.map` | :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: |
 | Southern Part of Midgaard | `the southern part of Midgaard.map` | :white_check_mark: |
-| Star Wars | `Star Wars.map` | :o: |
+| Star Wars | `Star Wars.map` | :white_check_mark: |
 | Straight Path | `The Straight Path.map` | :white_check_mark: |
 | Three of Swords | `Three of Swords.map` | :white_check_mark: |
 | Trails Around Midgaard | `the trails around Midgaard.map` | :white_check_mark: |
