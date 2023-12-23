@@ -94,7 +94,7 @@ Map features can be called with `room` or `map` aliases.
 
 # Status
 
-Total: **129** maps, **9315** Rooms, **17231** paths
+Total: **130** maps, **9390** Rooms, **17345** paths
 
 | Zone | Map | Status |
 | :--- | :-- | :----- |
@@ -105,7 +105,7 @@ Total: **129** maps, **9315** Rooms, **17231** paths
 | Amusement Park | `Amusement Park.map` | :white_check_mark: |
 | Andrus Toy Land | `Andrus Toy Land.map` | :white_check_mark: |
 | Ant Hill | `The Ant Hill.map` | :o: |
-| Arachnos | `Arachnos.map` | :o: |
+| Arachnos | `Arachnos.map` | :white_check_mark: |
 | Aralu | `Aralu.map` | :white_check_mark: |
 | Arcadia | `Arcadia.map` | :o: |
 | Arctic Empire | `the Arctic Empire.map` | :white_check_mark: |
@@ -141,6 +141,7 @@ Total: **129** maps, **9315** Rooms, **17231** paths
 | Great Pyramid | `The Great Pyramid.map` | :white_check_mark: |
 | Gyles Keep | `Gyles Keep.map` | :white_check_mark: |
 | Haon-dor | `Haon-Dor.map` | :white_check_mark: |
+| Hell | `Hell.map` | :white_check_mark: |
 | Hellas | `Hellas.map` | :o: |
 | High Tower of Sorcery | `the High Tower of Sorcery.map` | :o: |
 | Imperial Ravenna | `Imperial Ravenna.map` | :white_check_mark: |

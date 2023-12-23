@@ -3,6 +3,7 @@ No description
 ## Connected Zones
 
 - [Dark Haon-dor](https://github.com/jedimud/jtin/wiki/Zone:-Dark-Haon-dor)
+- [Hell](https://github.com/jedimud/jtin/wiki/Zone:-Hell)
 
 ## NPCs
 
