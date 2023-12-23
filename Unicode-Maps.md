@@ -94,7 +94,7 @@ Map features can be called with `room` or `map` aliases.
 
 # Status
 
-Total: **130** maps, **9743** Rooms, **17960** paths
+Total: **130** maps, **9848** Rooms, **18132** paths
 
 | Zone | Map | Status |
 | :--- | :-- | :----- |
@@ -150,7 +150,7 @@ Total: **130** maps, **9743** Rooms, **17960** paths
 | Limbo | `Limbo.map` | :white_check_mark: |
 | Lost City of Old Thalos | `the lost city of Old Thalos.map` | :white_check_mark: |
 | Lost Isle of Shaedar | `Lost Isle of Shaedar.map` | :white_check_mark: |
-| Lower Moria | `Lower Moria.map` | :o: |
+| Lower Moria | `Lower Moria.map` | :white_check_mark: |
 | Mahn-tor | `Mahn-Tor.map` | :white_check_mark: |
 | Metro | `The Metro.map` | :white_check_mark: |
 | Midennir | `MidenNir.map` | :white_check_mark: |
@@ -160,7 +160,7 @@ Total: **130** maps, **9743** Rooms, **17960** paths
 | Midgaard Temple | `the Midgaard Temple.map` | :white_check_mark: |
 | Midgaard Zoo | `the Midgaard Zoo.map` | :white_check_mark: |
 | Monastery | `The Monastery.map` | :white_check_mark: |
-| Moria | `Moria.map` | :o: |
+| Moria | `Moria.map` | :white_check_mark: |
 | Nightmire | `The Nightmire.map` | :white_check_mark: |
 | Northern Plains | `the northern plains.map` | :white_check_mark: |
 | Old Elven Village | `The Old Elven Village.map` | :white_check_mark: |

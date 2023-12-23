@@ -3,6 +3,7 @@ No description
 ## Connected Zones
 
 - [Arctica](https://github.com/jedimud/jtin/wiki/Zone:-Arctica)
+- [Lower Moria](https://github.com/jedimud/jtin/wiki/Zone:-Lower-Moria)
 - [Trails Near Midgaard](https://github.com/jedimud/jtin/wiki/Zone:-Trails-Near-Midgaard)
 
 ## NPCs

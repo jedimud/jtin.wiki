@@ -2,6 +2,7 @@ No description
 
 ## Connected Zones
 
+- [Moria](https://github.com/jedimud/jtin/wiki/Zone:-Moria)
 
 ## NPCs
 
