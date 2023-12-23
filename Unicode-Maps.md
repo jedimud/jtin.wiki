@@ -94,7 +94,7 @@ Map features can be called with `room` or `map` aliases.
 
 # Status
 
-Total: **129** maps, **8684** Rooms, **15817** paths
+Total: **129** maps, **8759** Rooms, **16007** paths
 
 | Zone | Map | Status |
 | :--- | :-- | :----- |
@@ -143,7 +143,7 @@ Total: **129** maps, **8684** Rooms, **15817** paths
 | Haon-dor | `Haon-Dor.map` | :white_check_mark: |
 | Hellas | `Hellas.map` | :o: |
 | High Tower of Sorcery | `the High Tower of Sorcery.map` | :o: |
-| Imperial Ravenna | `Imperial Ravenna.map` | :o: |
+| Imperial Ravenna | `Imperial Ravenna.map` | :white_check_mark: |
 | King Welmars Castle | `King Welmars Castle.map` | :white_check_mark: |
 | Lichs Tower | `the Lichs Tower.map` | :white_check_mark: |
 | Limbo | `Limbo.map` | :white_check_mark: |
