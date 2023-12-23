@@ -94,11 +94,11 @@ Map features can be called with `room` or `map` aliases.
 
 # Status
 
-Total: **129** maps, **8959** Rooms, **16318** paths
+Total: **129** maps, **9145** Rooms, **16721** paths
 
 | Zone | Map | Status |
 | :--- | :-- | :----- |
-| Abandoned Cathedral | `The Abandoned Cathedral.map` | :o: |
+| Abandoned Cathedral | `The Abandoned Cathedral.map` | :white_check_mark: |
 | Abandoned Ship and the Deep Forest | `The Abandoned Ship and the Deep Forest.map` | :white_check_mark: |
 | Abyss | `the Abyss.map` | :white_check_mark: |
 | Amber Forest | `the Amber Forest.map` | :o: |
@@ -125,7 +125,7 @@ Total: **129** maps, **8959** Rooms, **16318** paths
 | Darkspine Mountains | `The Darkspine Mountains.map` | :white_check_mark: |
 | Donners Den of Iniquity | `Donners Den of Iniquity.map` | :white_check_mark: |
 | Dragon City | `Dragon City.map` | :link: |
-| Dragon Sea | `the Dragon Sea.map` | :o: |
+| Dragon Sea | `the Dragon Sea.map` | :white_check_mark: |
 | Drake Isle | `Drake Isle.map` <br> `Drake Isle - Fortress.map` <br> `Drake Isle - Interior.map` | :white_check_mark: <br> :white_check_mark: <br> :link: |
 | Drow City | `Drow City.map` | :white_check_mark: |
 | Dwarven Kingdom | `the Dwarven Kingdom.map` | :white_check_mark: |
@@ -138,7 +138,7 @@ Total: **129** maps, **8959** Rooms, **16318** paths
 | God Complex | `the God Complex.map` | :link: |
 | Grand City of New Thalos | `the grand city of New Thalos.map` <br> `the grand city of New Thalos - Anti-Paladin Guild.map` <br> `the grand city of New Thalos - Bard Guild.map` <br> `the grand city of New Thalos - Cleric Guild.map` <br> `the grand city of New Thalos - Jails.map` <br> `the grand city of New Thalos - Jedi Guild.map` <br> `the grand city of New Thalos - Mage Guild.map` <br> `the grand city of New Thalos - Ninja Guild.map` <br> `the grand city of New Thalos - Palace.map` <br> `the grand city of New Thalos - Paladin Guild.map` <br> `the grand city of New Thalos - Sohei Guild.map` <br> `the grand city of New Thalos - Thief Guild.map` <br> `the grand city of New Thalos - Warrior Guild.map` | :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :o: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: |
 | Great Eastern Desert | `the Great Eastern Desert.map` | :white_check_mark: |
-| Great Pyramid | `The Great Pyramid.map` | :o: |
+| Great Pyramid | `The Great Pyramid.map` | :white_check_mark: |
 | Gyles Keep | `Gyles Keep.map` | :white_check_mark: |
 | Haon-dor | `Haon-Dor.map` | :white_check_mark: |
 | Hellas | `Hellas.map` | :o: |
@@ -160,11 +160,11 @@ Total: **129** maps, **8959** Rooms, **16318** paths
 | Midgaard Zoo | `the Midgaard Zoo.map` | :white_check_mark: |
 | Monastery | `The Monastery.map` | :white_check_mark: |
 | Moria | `Moria.map` | :o: |
-| Nightmire | `The Nightmire.map` | :o: |
+| Nightmire | `The Nightmire.map` | :white_check_mark: |
 | Northern Plains | `the northern plains.map` | :white_check_mark: |
-| Old Elven Village | `The Old Elven Village.map` | :o: |
+| Old Elven Village | `The Old Elven Village.map` | :white_check_mark: |
 | Owlery | `the Owlery.map` | :o: |
-| Players Keeps | `The Players Keeps.map` | :o: |
+| Players Keeps | `The Players Keeps.map` | :white_check_mark: |
 | Pyramid of Doom! | `Pyramid of DOOM!.map` | :o: |
 | Refuge and Asylum | `Refuge and Asylum.map` | :white_check_mark: |
 | River Island Of Minos | `River Island Of Minos.map` <br> `River Island Of Minos - The Sea of Dreams.map` | :white_check_mark: <br> :link: |
@@ -187,6 +187,6 @@ Total: **129** maps, **8959** Rooms, **16318** paths
 | Wandering Ship | `the Wandering Ship.map` | :white_check_mark: |
 | Watch Tower | `the watch tower.map` | :white_check_mark: |
 | Wayhouse | `the Wayhouse.map` | :white_check_mark: |
-| Wedding Shops | `the Wedding Shops.map` | :o: |
+| Wedding Shops | `the Wedding Shops.map` | :white_check_mark: |
 | Weeden Underground | `Weeden Underground.map` | :white_check_mark: |
 | Weeden and the Western Forest | `Weeden and the Western Forest.map` | :white_check_mark: |
