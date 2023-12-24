@@ -94,7 +94,7 @@ Map features can be called with `room` or `map` aliases.
 
 # Status
 
-Total: **130** maps, **9921** Rooms, **18353** paths
+Total: **130** maps, **9931** Rooms, **18369** paths
 
 | Zone | Map | Status |
 | :--- | :-- | :----- |
@@ -186,7 +186,7 @@ Total: **130** maps, **9921** Rooms, **18353** paths
 | Valhalla | `Valhalla.map` | :o: |
 | Wamphyri Aerie | `Wamphyri Aerie.map` | :white_check_mark: |
 | Wandering Ship | `the Wandering Ship.map` | :white_check_mark: |
-| Watch Tower | `the watch tower.map` | :white_check_mark: |
+| Watch Tower | `the watch tower.map` | :o: |
 | Wayhouse | `the Wayhouse.map` | :white_check_mark: |
 | Wedding Shops | `the Wedding Shops.map` | :white_check_mark: |
 | Weeden Underground | `Weeden Underground.map` | :white_check_mark: |
