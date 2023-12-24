@@ -94,7 +94,7 @@ Map features can be called with `room` or `map` aliases.
 
 # Status
 
-Total: **130** maps, **9848** Rooms, **18132** paths
+Total: **130** maps, **9921** Rooms, **18353** paths
 
 | Zone | Map | Status |
 | :--- | :-- | :----- |
@@ -126,7 +126,7 @@ Total: **130** maps, **9848** Rooms, **18132** paths
 | Donners Den of Iniquity | `Donners Den of Iniquity.map` | :white_check_mark: |
 | Dragon City | `Dragon City.map` | :link: |
 | Dragon Sea | `the Dragon Sea.map` | :white_check_mark: |
-| Drake Isle | `Drake Isle.map` <br> `Drake Isle - Fortress.map` <br> `Drake Isle - Interior.map` | :white_check_mark: <br> :white_check_mark: <br> :link: |
+| Drake Isle | `Drake Isle.map` <br> `Drake Isle - Fortress.map` <br> `Drake Isle - Interior.map` | :white_check_mark: <br> :white_check_mark: <br> :white_check_mark: |
 | Drow City | `Drow City.map` | :white_check_mark: |
 | Dwarven Kingdom | `the Dwarven Kingdom.map` | :white_check_mark: |
 | Emerald Maze | `The Emerald Maze.map` | :link: |
