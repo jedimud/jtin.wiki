@@ -1,4 +1,3 @@
-No description
 
 ## Connected Zones
 

@@ -8,7 +8,7 @@ No description
 - [Haon-dor](https://github.com/jedimud/jtin/wiki/Zone:-Haon-dor)
 - [High Tower of Sorcery](https://github.com/jedimud/jtin/wiki/Zone:-High-Tower-of-Sorcery)
 - [Midennir](https://github.com/jedimud/jtin/wiki/Zone:-Midennir)
-- [River Island Of Minos](https://github.com/jedimud/jtin/wiki/Zone:-River-Island-Of-Minos)
+- [River Island of Minos](https://github.com/jedimud/jtin/wiki/Zone:-River-Island-of-Minos)
 - [Underworld](https://github.com/jedimud/jtin/wiki/Zone:-Underworld)
 
 ## NPCs

@@ -1,4 +1,4 @@
-No description
+In the ravines and the mountains east of Midgaard, the industrious dwarves have carved out of the rock a bustling city. Mining riches from the raw earth, they have traded with the Midgaardians and others and have become extremely wealthy. However, puzzling reports from the merchants who trade regularly with the dwarves indicate things are not all well in the mountains, and that the queen is in dire need of assistance from some worthy adventurers. It is certain she would reward her saviors well... 
 
 ## Connected Zones
 

@@ -1,4 +1,4 @@
-No description
+King DeGrance's stronghold deep in the heart of the forests near Skara Brae has been bombarded by assaults of the worst kind. All efforts at a diplomatic solution have failed, and the force sent across the Great Sea to return with reinforcements has never returned. In the bowels of the castle, the wisest of men practice their arcane arts in hopes of saving their king, and immortalizing themselves.
 
 ## Connected Zones
 
